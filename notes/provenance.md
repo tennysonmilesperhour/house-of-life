@@ -4,7 +4,7 @@
 
 An ancient inscription describes what a composition says or depicts. Its religious promise is evidence of the promise made to its audience. A modern translation is an editor’s reading of it. An initiatory interpretation assigns a further use or meaning to that material. Archaeoacoustic measurements describe how a room responds to sound. Evidence for any of these propositions should be evaluated against that particular proposition.
 
-In the main example, Tyler Engle explicitly names Graham Hancock and John Anthony West as influences. He attributes an optical comparison to Clay Taylor. His proposal about transmission of consciousness is a further inference. The exact ancient object shown in the interview remains unidentified here. There is no verified glyph-to-pitch lookup table in this collection. The guide ranks the material by relevance to a question.
+Tyler Engle credits Graham Hancock, John Anthony West and Clay Taylor in recorded discussions. The visual match identifies Queen Nedjmet’s papyrus EA 10490,5 and EA 10490,3. The indexed captions and selected timeline frames establish what was presented. Sneddon’s photographs, Lenzo’s plates and a panorama made from British Museum photographs identify the ancient images. See the [illustrated video research](video-source-trails.md).
 
 ## How the catalogues were collected
 
@@ -27,3 +27,5 @@ The Epigraphic Survey’s *Festival Procession of Opet* and *Medinet Habu VI*, A
 Daniel A. Werning’s 2019 edition of the Book of Caverns in TT33 is provided as an unmodified publication under CC BY-NC 3.0. The older publications also have offline facsimiles. Catalogue metadata about third-party models or photographs does not transfer the rights to those images. [Werning’s publisher page](https://edition-topoi.org/book/1567-das-hohlenbuch-im-grab-des-petamenophis) · [Detailed collection audit](coverage.md)
 
 Modern commercial texts, videos and courses generally appear as bibliographical records, links and original research notes. Licenses attached to an individual item apply to that item only. The Qwen3-4B-Instruct-2507 model and the llama.cpp inference program are third-party software downloaded separately from pinned releases. [Model card](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) · [GGUF distribution](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF) · [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b8180)
+
+The complete November 2010 issue of *British Museum Studies in Ancient Egypt and Sudan* is included unchanged under the museum repository’s CC BY-NC-SA 4.0 licence. Credits for individual images appear on the printed pages. PDF pages 79 and 81 contain Lenzo’s paired figures. PDF pages 261–272 contain Régen’s article. [British Museum record](https://britishmuseum.iro.bl.uk/entities/publication/42a612d0-7cd4-4a03-94d3-d2e2c05583b1) · [Licence](https://creativecommons.org/licenses/by-nc-sa/4.0/)

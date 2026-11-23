@@ -2,6 +2,14 @@
 
 A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Research through November 23, 2026. The companion scene catalogue ranks individual artworks within each research question.
 
+## Choose a first session
+
+- **To start where BassForge points**, open lesson **8.1**. Compare the recording with the scarab, disk and towing figures on sheet 3 of Queen Nedjmet’s papyrus. A separate recording names the queen while showing the same image. [Illustrated investigation](video-source-trails.md) · [The frame at 14:22](https://www.youtube.com/watch?v=hXqbovG_VAo&t=862s)
+- **To start with an ancient instruction that survived an excavation**, open lesson **8.4**. Draw the four directions in Book of the Dead spell 151 and check the eastern niche against Carter’s notes for Tutankhamun. [Scholarly study, PDF page 262](../library/plates/BMSAES-15-Book-of-the-Dead.pdf#page=262) · [Original field notes](https://tutankhamun.griffith.ox.ac.uk/scientific-notes/taa-i316-magical-figures/taa-i3162)
+- **To start with a living-initiation interpretation**, open lesson **8.3**. Listen to Hancock identify Thutmose III’s tomb, then follow the fourth-hour route around its doorway. For a book that gives an explicit sequence, start with Guilmot in the reading room. [Hancock at 33:40](https://www.youtube.com/watch?v=xc4B9PGnGtg&t=2020s) · [Roehrig’s drawing](https://isac-assets.s3.amazonaws.com/isac-publications/saoc61.pdf#page=149) · [Public reading room](reading-room.md)
+
+The rankings reflect how precisely you can identify a picture, read its accompanying words and check a proposed use. The exercises are modern ways to study the material. No experiment in the reviewed sources demonstrated that a specific hieroglyph transmits independently verifiable information to a viewer in an altered state.
+
 ## Where the theory appears most clearly
 
 **Tyler Engle gives the closest match to the whole proposition. Jeremy Naydler gives the most precise earlier argument for a living person leaving the body. Josephine McCarthy gives the most detailed modern reading of successive scenes as instructions for an initiate.** Hancock provides an important link between the Egyptian afterlife texts, a proposed built model of the underworld, and a modern tradition of interpreting visionary art.
@@ -20,7 +28,7 @@ The ancient evidence is uneven in an informative way. Egyptian texts can explici
 | Same interview | Around 1:26:07–1:28:17 | Engle credits **Clay Taylor** for an optical comparison. He sees the geometry of light refracting through a sphere in an Egyptian illustration and infers that the solar disk transmits divine knowledge. The visible resemblance is his evidence. The proposed transmission is his explanation. [Play this passage](https://www.youtube.com/watch?v=ruVJE9po3-U&t=5167s) |
 | Matt Beall Podcast | 55:59, 1:03:39, and approximately 2:26 | The program identifies the first two sections as ancient temple experience and the Osirion. In the closing discussion Engle explicitly links the choice of an icon in a particular chamber to resonant frequencies. This is the best companion to the Rogan passage for the room-specific claim. [Recording](https://www.youtube.com/watch?v=vXmE_PSHEzY) · [Host’s chapter list](https://podcasts.apple.com/gb/podcast/the-tyler-engle-bassforge-interview-matt-beall-podcast/id1712917413?i=1000791479186) |
 
-Times follow the YouTube captions or the host’s chapter list and may shift in other podcast editions. The discussion moves among search results, a tentative tomb number, a scroll, and a shared graphic. The graphic’s ancient exemplar, owner, and catalogue number remain unverified. It would be premature to label that graphic a photograph of a particular wall. Taylor receives credit for the optical analysis. The additional inference about divine consciousness is attributable here to Engle. [Timestamped captions](https://arcmira.com/watch?v=ruVJE9po3-U)
+Times follow the linked editions. Close visual comparison identifies the two images shown on Rogan as Queen Nedjmet’s EA 10490,5 and EA 10490,3. The later composite pairs the closing scene on sheet 3 with a modern sphere diagram. Engle credits Taylor for the optical study and proposes the link to consciousness. See the [illustrated video research](video-source-trails.md) for the photographs, recorded passages and parallel tomb drawings.
 
 ### Which parts of Engle’s catalogue to prioritize
 
@@ -69,4 +77,4 @@ The catalogue is selective. The interviews were researched through their public 
 
 ## Further research in the archive
 
-The [expanded research guide](expanded-research.md) follows the ninth-hour rubric, temple versions of mortuary texts, documented visionary practices, modern optical claims and a possible comparison for the royal papyrus. The [coverage ledger](coverage.md) records which inventories reached their published endpoints.
+The [expanded research guide](expanded-research.md) traces underworld texts, knowledge rubrics, dream reports and archaeological evidence. The [illustrated video research](video-source-trails.md) identifies the papyrus and checks the two creators’ spoken claims. The [coverage ledger](coverage.md) gives the limits of the inventories.

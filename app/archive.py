@@ -40,6 +40,9 @@ def make_index():
         put('TT33 · Book of Caverns scene '+r['Scene']+' ('+r['Printed numeral']+')',r['Editorial note']+' PDF diagram labels on pages '+(r['PDF pages with diagram label'] or 'unavailable')+'. Daniel A. Werning, tomb of Petamenophis.', 'Excavation edition locator',r['Edition locator'],'library/plates/TT33-Book-of-Caverns-BSA66.pdf',r['DataCite scene DOI'],tier='locator')
     for r in records('video-chapters.csv'):
         put(r['Creator chapter label']+' · '+r['Video title'],r['Channel']+' chapter at '+r['Time in creator description']+'. Label and time are from the upload description.', 'Creator chapter locator',r['Timestamped video'],tier='locator')
+    for r in records('public-reading-room.csv'):
+        put(r['Book']+' · '+r['Author'],r['Approach']+'. '+r['Access']+'. '+r['Where to begin']+' See lesson '+r['Lesson']+'.',
+            'Free full text · reading guide',r['Read'],extra=r['Read alongside'],tier='reading')
     for r in records('video-source-index.csv'):
         put(r['Title'],r['Channel']+'. '+r['Access']+'. Topics matched in the description: '+(r['Description topic matches'] or 'none of the selected terms')+'. Publication date '+r['Publication date']+'.', 'Channel bibliography',r['Video'],tier='lead')
     for r in records('full-texts.csv'):
@@ -89,6 +92,8 @@ def context(q,mode,history):
         query+=' '+history[-1]['q']
     if mode=='Wisdom teacher' and not re.search('Nefertari|gate|resonan|BassForge',query,re.I):query+=' Ptahhotep'
     queries=[(query,'evidence',3),(query,'text',2),(query,'plate',1)]
+    if re.search(r'\b(book[s]?|reading|read|full text|free|public access)\b',q,re.I):
+        queries.insert(0,(query,'reading',3))
     if re.search(r'\b(book[s]?|papers?|videos?|wrote|watch|read|article[s]?|bibliography|published)\b',q,re.I):
         queries.append((query,'lead',2))
     # Keep exact identifiers together so a room number or an utterance cannot match a different record.
@@ -114,6 +119,14 @@ def context(q,mode,history):
              'mccarthy':'Josephine McCarthy','hancock':'Graham Hancock and Santha Faiia',
              'letters to the dead':'Consulting ancestors through letters','clay taylor':'Clay Taylor and the optical analogy'}
     chosen=[title for name,title in anchors.items() if name in query.lower()]
+    passage_topics=[
+        (r'nedjmet|(?:bassforge|engle|rogan|optical|sphere).*?(?:papyrus|sheet|optical|illustration)|papyrus.*?(?:bassforge|engle|rogan|optical)', 'Nedjmet and BassForge'),
+        (r'osir(?:ei|i)on.*?(?:sound|acoustic|frequen|hertz|pitch|resonan)|(?:sound|acoustic|frequen|hertz|pitch|resonan).*?osir(?:ei|i)on', 'BassForge Osireion acoustic ranges'),
+        (r'hancock.*?(?:great pyramid|kv34|thutmose)|(?:great pyramid|kv34|thutmose).*?hancock', 'Hancock names Thutmose III'),
+        (r'\bmendes\b', 'Mendes naos · proposed information download'),
+        (r'(?:farr|wiedemann).*?(?:ka\b|hatshepsut|crown|plate|obelisk)', 'Farr, Wiedemann and Hatshepsut'),
+    ]
+    chosen[:0]=[title for pattern,title in passage_topics if re.search(pattern,query,re.I)]
     if 'ptahhotep' in query.lower() and re.search('disagre|conflict|argu|listen|speak',query,re.I):
         chosen.insert(0,'Ptahhotep on conflict, speech and a council')
     with LOCK:

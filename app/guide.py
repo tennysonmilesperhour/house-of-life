@@ -70,6 +70,17 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
             return {'answer':lesson['context']+' [1]\n\nIn this modern exercise, '+lesson['practice'][0].lower()+lesson['practice'][1:]+' [1]\n\n'+lesson['check'],
                     'sources':[{k:r[k] for k in ('id','title','kind','body','url','extra','local')} for r in refs],'notice':None}
     if not refs:return {'answer':'I could not find a matching passage. Try a named person, text, temple or scene.','sources':[]}
+    if not focus and not lesson_id:
+        # A location or measurement already checked against the recording can be quoted directly.
+        lookups = {
+            'Nedjmet and BassForge': r'\b(?:which|what|identify)\b.*?\b(?:sheet|picture|papyrus|image|scene)\b',
+            'BassForge Osireion acoustic ranges': r'\b(?:which|what|give|list)\b.*?(?:frequenc|pitch|range|hertz)',
+            'Hancock names Thutmose III': r'\b(?:which|what|where)\b.*?\b(?:wall|tomb|room|chamber)\b',
+            'Mendes naos ·': r'\b(?:which|what|who)\b.*?\b(?:shrine|god|deity|naos)\b',
+        }
+        first=refs[0]
+        if any(first['title'].startswith(title) and re.search(pattern,q,re.I) for title,pattern in lookups.items()):
+            return {'answer':first['body']+' [1]', 'sources':[first], 'notice':None}
     # A request for the wording of an identified rubric can be answered from its checked edition note.
     # Keep other copies out of that attribution unless the reader requests a comparison.
     if not focus and not lesson_id and re.search(r'\bamduat\b', q, re.I) and not re.search(r'compar|differ|bassforge|hancock|versus', q, re.I):

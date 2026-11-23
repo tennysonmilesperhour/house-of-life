@@ -37,7 +37,7 @@ function teach(id, message='') {
     if (firstImage) {
         const f=document.createElement('figure'), a=link('', '/'+firstImage[2]), img=new Image();
         img.alt=firstImage[0]; img.src='/'+firstImage[2]; a.append(img);
-        f.append(a,element('figcaption', firstImage[0]+' · Museo Egizio, Torino')); card.append(f);
+        f.append(a,element('figcaption', firstImage[0]+' · '+(step.imageCredit || 'Museo Egizio, Torino'))); card.append(f);
     }
     const sources=document.createElement('ul');
     for (const [label,url,path] of step.sources) {
@@ -89,11 +89,11 @@ function teach(id, message='') {
     });
     window.scrollTo(0,0);
 }
-const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7};
+const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8};
 function routeCommand(raw) {
     let q=raw.toLowerCase().trim().replace(/[.!?]+$/,'').replace(/sub[- ]phase/g,'subphase');
-    q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh) (phase|subphase)\b/g,'$2 $1');
-    q=q.replace(/\b(one|two|three|four|five|six|seven|first|second|third|fourth|fifth|sixth|seventh)\b/g,w=>numbers[w]);
+    q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh|eighth) (phase|subphase)\b/g,'$2 $1');
+    q=q.replace(/\b(one|two|three|four|five|six|seven|eight|first|second|third|fourth|fifth|sixth|seventh|eighth)\b/g,w=>numbers[w]);
     q=q.replace(/(\d) point (\d)/g,'$1.$2');
     const match=q.match(/^(?:(?:please |can you |could you |initiate me into |guide me through |i am ready for |i want to |i'd like to |let's |take me (?:to |into )?|go to |begin |start |show me |open |continue (?:to )?|jump to |enter |the )*)(?:phase|lesson|step)\s+(\d+)(?:\s*(?:\.|,?\s*(?:subphase|step|lesson|part))\s*(\d+))?$/);
     if(match){
@@ -118,3 +118,5 @@ function routeCommand(raw) {
 by('pathTab').onclick=by('beginPath').onclick=()=>teach(current||'1.1');
 if(current)by('beginPath').textContent='Resume the guided path';
 if(location.hash==='#path')teach(current||'1.1');
+const linkedLesson = location.hash.match(/^#lesson-(\d+\.\d+)$/);
+if (linkedLesson && valid(linkedLesson[1])) teach(linkedLesson[1]);
