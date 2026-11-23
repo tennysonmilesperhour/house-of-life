@@ -23,3 +23,10 @@ class LocatorTests(unittest.TestCase):
     def test_all_amduat_hours_and_ucl_core_numbers_have_locators(self):
         self.assertEqual([int(r['Hour']) for r in records('amduat-hours.csv')], list(range(1, 13)))
         self.assertEqual([int(r['Number']) for r in records('book-of-dead-numbers.csv')], list(range(1, 191)))
+
+    def test_ninth_hour_rubric_is_attributed_to_its_edition(self):
+        from guide import answer
+        reply = answer('What did the ninth hour of the Amduat say to know while on earth?', 'Archivist', [])
+        self.assertEqual(len(reply['sources']), 1)
+        self.assertIn('PDF pages 199–200', reply['answer'])
+        self.assertIn('Budge', reply['answer'])
