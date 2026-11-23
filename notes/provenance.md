@@ -1,0 +1,27 @@
+# Source coverage and attribution
+
+## Reading evidence
+
+An ancient inscription describes what a composition says or depicts. Its religious promise is evidence of the promise made to its audience. A modern translation is an editor’s reading of it. An initiatory interpretation assigns a further use or meaning to that material. Archaeoacoustic measurements describe how a room responds to sound. Evidence for any of these propositions should be evaluated against that particular proposition.
+
+In the main example, Tyler Engle explicitly names Graham Hancock and John Anthony West as influences. He attributes an optical comparison to Clay Taylor. His proposal about transmission of consciousness is a further inference. The exact ancient object shown in the interview remains unidentified here. There is no verified glyph-to-pitch lookup table in this collection. The guide ranks the material by relevance to a question.
+
+## How the catalogues were collected
+
+- BassForge and Graham Hancock video metadata came from their official public YouTube channel tabs. The BassForge list includes 44 videos, 193 shorts and 3 live records. Selected guest appearances appear separately with locators and timestamps. No audiovisual files are redistributed.
+- Hancock’s books and audio editions came from his official books page. The website-post index uses the same WordPress account ID as his signed *Awakening Osiris* post. An account association does not settle the byline on every entry.
+- The public Josephine McCarthy posts, Magical Egypt site map and Taylor article-page map provide additional discovery records. A page label inferred from a URL is marked accordingly.
+- Open Library author matches were checked against names and representative titles. The selected records were paged through their works listings. The author URL for each entry allows an independent catalogue lookup. Omissions and catalogue errors are possible. A particularly important exclusion was the unrelated Tyler Engle bibliography whose leading work was a summary of a data-management book. His creator catalogue supplies his publication entries here.
+- OpenAlex was searched for up to 15 records per topic. Each row preserves its query and identifier. The same publication can match more than one topic. These results are distinct from the manually selected core references and cannot be counted as independent confirmations.
+- The Museo Egizio photo listing supplied plate IDs, individual image URLs, captions, and records. A plate represents one photograph, not necessarily one artwork. The full-text historical scans were retrieved from the Internet Archive. OCR may split names, misread hieroglyphs, or interleave footnotes. Verify wording against the linked page scans.
+- The Chicago publications are original publisher PDFs. Local page search reads their existing text layer and does not recognize or translate hieroglyphs in photographs. Page numbering in the search interface follows the PDF viewer.
+
+## Rights and editions
+
+The Museo Egizio, Torino, releases the public-domain digital reproductions in its photographic archive under CC0. The original catalogue credit and URL accompany every image. [Museum reuse policy](https://archiviofotografico.museoegizio.it/en/section/How-to-use-the-Archive/Policy-on-access-and-use)
+
+The historical printed editions in the text library predate 1931. Their offline OCR is provided as a historical witness. An early translation can preserve scholarly assumptions and terminology that later work revised. The facsimile and contributor fields preserve the source edition and date. [Edition records](../catalogues/full-texts.csv)
+
+The Epigraphic Survey’s *Festival Procession of Opet*, Adriaan de Buck’s *Egyptian Coffin Texts VII*, and Foy Scalf’s edited *Book of the Dead* are provided as unmodified University of Chicago PDFs under the CC BY-NC-ND 4.0 terms linked on their respective publisher pages. Reuse of those volumes is subject to attribution, noncommercial use, and the restriction on distributing adaptations. Third-party credits in the editions remain applicable. [Publisher and license links](../catalogues/plate-editions.csv)
+
+Modern commercial texts, videos and courses generally appear as bibliographical records, links and original research notes. Licenses attached to an individual item apply to that item only. The Qwen3-4B-Instruct-2507 model and the llama.cpp inference program are third-party software downloaded separately from pinned releases. [Model card](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) · [GGUF distribution](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF) · [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b8180)
