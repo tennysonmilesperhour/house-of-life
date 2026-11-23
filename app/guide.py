@@ -73,7 +73,8 @@ def answer(q,mode,hist,focus=None):
     if focus and refs[0]['tier']=='plate' and re.search(r'where|locat|what (?:is|does).*?(?:wall|show|depict)',q,re.I) and not re.search(r'compar|differ|bassforge|hancock',q,re.I):
         first=refs[0]
         message=first['title']+'. '+first['body']+' [1]'
-        if len(refs)>1:message+='\n\n'+refs[1]['body']+' [2]'
+        note=next(((i,r) for i,r in enumerate(refs[1:],2) if r['kind']=='Ancient wall and archive photograph'),None)
+        if note:message+='\n\n'+note[1]['body']+' ['+str(note[0])+']'
         sources=[{k:r[k] for k in ('id','title','kind','body','url','extra','local')} for r in refs]
         return {'answer':message,'sources':sources,'notice':None}
     try:

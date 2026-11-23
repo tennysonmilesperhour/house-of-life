@@ -10,7 +10,9 @@ class ProvenanceTest(unittest.TestCase):
         records=focused_context(plate,'Where is this wall?', 'Keeper of the gates', [])
         self.assertIn('Valley of the Queens',records[0]['title'])
         self.assertIn('south-west corner',records[0]['body'])
-        for r in records:self.assertNotIn('Medinet Habu',r['body'])
+        for r in records:
+            self.assertNotIn('Medinet Habu',r['body'])
+            self.assertNotIn('scene 33',r['body'])
         self.assertTrue(all('nefertari' in (r['title']+r['body']).lower() for r in records))
 
     def test_modern_comparison_keeps_both_sides(self):

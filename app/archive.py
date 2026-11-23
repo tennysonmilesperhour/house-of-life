@@ -111,7 +111,9 @@ def focused_context(record,q,mode,history):
     selected=[record]
     for r in search(key,16,'evidence'):
         if 'nefertari' not in (r['title']+r['body']).lower():continue
-        if spell and not re.search(r'\b'+spell[1]+r'\b',r['title']+' '+r['body']):continue
+        if spell:
+            mentioned=re.findall(r'(?:Book of the Dead|Spell|Chapter)\s+(\d+)',r['title']+' '+r['body'],re.I)
+            if not mentioned or mentioned[0]!=spell[1]:continue
         if r['title'] not in [v['title'] for v in selected]:selected.append(r)
         if len(selected)>=3:break
     for name in ('BassForge','Hancock','McCarthy','Naydler','Dendera','Unas','Ptahhotep'):
