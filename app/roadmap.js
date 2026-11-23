@@ -42,7 +42,7 @@ function teach(id, message='') {
     const sources=document.createElement('ul');
     for (const [label,url,path] of step.sources) {
         const item=document.createElement('li'); item.append(link(label,url));
-        if(path)item.append(link('Open local copy','/'+path)); sources.append(item);
+        if(path)item.append(link('Open local copy','/'+path+(path.endsWith('.pdf') ? (url.match(/#page=\d+$/)||[''])[0] : ''))); sources.append(item);
     }
     card.append(sources);
     const practice=element('section','','panel');
@@ -89,11 +89,11 @@ function teach(id, message='') {
     });
     window.scrollTo(0,0);
 }
-const numbers={one:1,two:2,three:3,four:4,five:5,six:6,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6};
+const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7};
 function routeCommand(raw) {
     let q=raw.toLowerCase().trim().replace(/[.!?]+$/,'').replace(/sub[- ]phase/g,'subphase');
-    q=q.replace(/\b(first|second|third|fourth|fifth|sixth) (phase|subphase)\b/g,'$2 $1');
-    q=q.replace(/\b(one|two|three|four|five|six|first|second|third|fourth|fifth|sixth)\b/g,w=>numbers[w]);
+    q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh) (phase|subphase)\b/g,'$2 $1');
+    q=q.replace(/\b(one|two|three|four|five|six|seven|first|second|third|fourth|fifth|sixth|seventh)\b/g,w=>numbers[w]);
     q=q.replace(/(\d) point (\d)/g,'$1.$2');
     const match=q.match(/^(?:(?:please |can you |could you |initiate me into |guide me through |i am ready for |i want to |i'd like to |let's |take me (?:to |into )?|go to |begin |start |show me |open |continue (?:to )?|jump to |enter |the )*)(?:phase|lesson|step)\s+(\d+)(?:\s*(?:\.|,?\s*(?:subphase|step|lesson|part))\s*(\d+))?$/);
     if(match){

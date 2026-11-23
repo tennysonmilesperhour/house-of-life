@@ -66,3 +66,7 @@ For a compact study set, start with the **Unas departure text**, **Nefertari’s
 For each image, write down what the visible figures and translated text specify, which named modern author proposes the experiential reading, and what you personally notice while viewing it. Keeping those observations distinct makes it possible to discover whether an association came from the Egyptian text, a commentator, or your own encounter with the image. The four-piece study set is a modern comparison across monuments and periods. No unified Egyptian sequence or effective pitch for inducing an experience was established.
 
 The catalogue is selective. The interviews were researched through their public recordings, chapter records, and searchable captions. The BassForge books and paid course interiors were not available for a page-by-page audit. No claim of historical priority is implied by the earliest example located.
+
+## Further research in the archive
+
+The [expanded research guide](expanded-research.md) follows the ninth-hour rubric, temple versions of mortuary texts, documented visionary practices, modern optical claims and a possible comparison for the royal papyrus. The [coverage ledger](coverage.md) records which inventories reached their published endpoints.

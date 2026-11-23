@@ -29,12 +29,25 @@ def make_index():
         url=r['Image or primary record'];plate=urlsplit(url).query.removeprefix('photo=')
         image='library/images/'+plate+'.jpg'
         put(r['Artwork or inscription']+' · '+r['Monument'],' '.join(r[k] for k in ('Research question','Wall or locator','Period','Egyptian content','Why use this artwork / whose interpretation','Evidence limit')),'Ranked scene',url,image if (ROOT/image).is_file() else '',r['Additional reading'])
+    for r in records('amduat-hours.csv'):
+        put('Amduat · hour '+r['Hour']+' · '+r['Reading focus'], 'Budge, Book of Am-Tuat. Chapter begins at OCR line '+r['Opening line in local OCR']+' and PDF page '+r['Opening PDF page']+'.','Amduat hour locator',r['Facsimile'],r['Local scan'],tier='locator')
+    for r in records('book-of-dead-numbers.csv'):
+        urls=r['Linked UCL study pages'].split(' | ') if r['Linked UCL study pages'] else []
+        put('Book of the Dead · spell '+r['Number'],r['Numbering group']+'. Discovery topics: '+r['Discovery tags from entry wording']+'. A number refers to a modern catalogue entry.', 'Spell index locator',urls[0] if urls else r['UCL index'],extra=' | '.join(urls[1:]+[r['UCL index']]) if urls else '',tier='locator')
+    for r in records('unas-wall-index.csv'):
+        put('Unas · '+r['Printed heading']+' · '+r['Panel'], 'Pyramid Texts in the pyramid of Unas at Saqqara. '+r['Entry type']+'. The linked panel gives the translation and paired hieroglyphs.', 'Wall and utterance locator',r['Translation locator'],extra=r['Hieroglyphic panel'],tier='locator')
+    for r in records('tt33-scenes.csv'):
+        put('TT33 · Book of Caverns scene '+r['Scene']+' ('+r['Printed numeral']+')',r['Editorial note']+' PDF diagram labels on pages '+(r['PDF pages with diagram label'] or 'unavailable')+'. Daniel A. Werning, tomb of Petamenophis.', 'Excavation edition locator',r['Edition locator'],'library/plates/TT33-Book-of-Caverns-BSA66.pdf',r['DataCite scene DOI'],tier='locator')
+    for r in records('video-chapters.csv'):
+        put(r['Creator chapter label']+' · '+r['Video title'],r['Channel']+' chapter at '+r['Time in creator description']+'. Label and time are from the upload description.', 'Creator chapter locator',r['Timestamped video'],tier='locator')
+    for r in records('video-source-index.csv'):
+        put(r['Title'],r['Channel']+'. '+r['Access']+'. Topics matched in the description: '+(r['Description topic matches'] or 'none of the selected terms')+'. Publication date '+r['Publication date']+'.', 'Channel bibliography',r['Video'],tier='lead')
     for r in records('full-texts.csv'):
         p=r['Local file'];lines=(ROOT/p).read_text(errors='replace').splitlines()
         for start in range(0,len(lines),42):
             body=' '.join(' '.join(lines[start:start+48]).split())
             if len(body)<90:continue
-            put(r['Title']+' · lines '+str(start+1)+'–'+str(min(start+48,len(lines))),body,'Historical edition, OCR',r['Facsimile'],p,tier='text')
+            put(r['Title']+' · lines '+str(start+1)+'–'+str(min(start+48,len(lines))),body,'Historical edition, OCR',r['Facsimile'],p,r.get('Local facsimile',''),tier='text')
     for r in records('plate-editions.csv'):
         path=Path(r['Local file'])
         cache=ROOT/'.cache/pages'/(path.stem+'.jsonl')
@@ -47,8 +60,9 @@ def make_index():
     for r in records('photographs.csv'):
         put(r['Plate']+' · Nefertari, QV66, Valley of the Queens',r['Caption'],'Archival photograph',r['Record'],r['Local file'],tier='plate')
     for filename,title,link,details in [
-        ('author-works.csv','Title','URL','Contributor'),('hancock-videos.csv','Title','URL','Channel tab'),
-        ('bassforge-videos.csv','Title','URL','Title-based discovery tag'),('publisher-pages.csv','Title or page label','URL','Site or account'),
+        ('karnak-pages.csv','Publisher page title','Project page',''),('berkeley-coffins.csv','Collection and accession','Project record','Page heading'),
+        ('author-works.csv','Title','URL','Contributor'),('hancock-supernatural-reading.csv','Work','Hancock reading list','Contributors as displayed'),
+        ('tt33-photo-register.csv','Registered title','DataCite record','Subtitle or locator'),('taylor-site-index.csv','Page','URL','Keyword matches in page or image labels'),('publisher-pages.csv','Title or page label','URL','Site or account'),
         ('bassforge-publications.csv','Official product listing','URL','Type as listed'),('hancock-books.csv','Official listing','Source',''),
         ('paper-discovery.csv','Title','Record','Authors')]:
         if not (ROOT/'catalogues'/filename).exists():continue
@@ -77,7 +91,23 @@ def context(q,mode,history):
     queries=[(query,'evidence',3),(query,'text',2),(query,'plate',1)]
     if re.search(r'\b(book[s]?|papers?|videos?|wrote|watch|read|article[s]?|bibliography|published)\b',q,re.I):
         queries.append((query,'lead',2))
+    # Keep exact identifiers together so a room number or an utterance cannot match a different record.
+    panel = re.search(r'\b(?:utterance|PT)\s*(\d+)\b',q,re.I)
+    cavern = re.search(r'\bscene\s+(\d+)\b',q,re.I) if re.search(r'tt\s*33|caverns|petamenophis',q,re.I) else None
     result=[]
+    if panel or cavern:
+        label = ('Unas · Utterance '+panel[1]) if panel else ('TT33 · Book of Caverns scene '+cavern[1]+' (')
+        with LOCK:
+            candidates=DB.execute("SELECT rowid AS id,* FROM docs WHERE tier='locator' AND title LIKE ?",(label+'%',)).fetchall()
+        result.extend(dict(r) for r in candidates if not panel or re.match(re.escape(label)+r'(?!\d)', r['title'],re.I))
+    spell = re.search(r'\b(?:BD|spell)\s*(\d+)\b',q,re.I)
+    if spell and not (panel or cavern):
+        with LOCK:
+            row=DB.execute("SELECT rowid AS id,* FROM docs WHERE tier='locator' AND title=?",('Book of the Dead · spell '+spell[1],)).fetchone()
+        spell_row=dict(row) if row else None
+    else:
+        spell_row=None
+    if re.search(r'chapter|timestamp|minute|where.*video',q,re.I):queries.insert(0,(query,'locator',2))
     # Preserve both sides of a comparison even if one has more matching terms.
     anchors={'bassforge':'BassForge on burial-wall navigation and downloads','dendera':'Sound measurements at Dendera',
              'ptahhotep':'Ptahhotep on listening, learning and humility','naydl':'Jeremy Naydler',
@@ -98,6 +128,8 @@ def context(q,mode,history):
             if any(x['title']==r['title'] for x in result):continue
             result.append(r);count-=1
             if count==0:break
+    if spell_row:
+        result.insert(min(2,len(result)),spell_row)
     if not result:result=search(query,3,'lead')
     return result[:7]
 

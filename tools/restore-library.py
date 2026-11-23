@@ -1,4 +1,4 @@
-"""Restore the unmodified publisher PDFs omitted from ordinary Git history."""
+"""Restore the unmodified edition PDFs omitted from ordinary Git history."""
 import csv
 import hashlib
 import subprocess
@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 with (ROOT/'catalogues/library-manifest.csv').open() as f:
     for r in csv.DictReader(f):
-        if not r['Local file'].startswith('library/plates/'):continue
+        if not r['Local file'].startswith(('library/plates/', 'library/scans/')):continue
         p=ROOT/r['Local file']
         if p.exists():continue
         p.parent.mkdir(parents=True,exist_ok=True)

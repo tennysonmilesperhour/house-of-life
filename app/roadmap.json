@@ -384,5 +384,86 @@
         "minutes": 8
       }
     ]
+  },
+  {
+    "title": "Read the same image in different settings",
+    "aim": "Follow three comparisons in which the place, speaker or medium changes the meaning of an image.",
+    "steps": [
+      {
+        "id": "7.1",
+        "title": "Who gets to enter the fields?",
+        "context": "In Sennedjem’s tomb a couple cultivate the Field of Reeds on the east wall. At Medinet Habu, the north wall of room 26 shows Ramesses III in that landscape. Its south wall preserves his address to Osiris. The two sites apply spell 110 to different people.",
+        "practice": "Open the Met facsimile and then plate 469. Find one action you can recognize in each. On paper, give each scene a caption that names its participants and its location. Use plate 470 for the king’s accompanying text.",
+        "check": "Which parts of your comparison come from the drawn figures, and which require an inscription or a catalogue?",
+        "sources": [
+          [
+            "Medinet Habu · plate 469, room 26",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/oip84.pdf?VersionId=OjNtJJOsLIsB6ltXY2xV3uCYM6pBmF61#page=126",
+            "library/plates/Medinet-Habu-OIP84.pdf"
+          ],
+          [
+            "Sennedjem and Iineferti · Met facsimile",
+            "https://www.metmuseum.org/art/collection/search/548354",
+            ""
+          ],
+          [
+            "Opposite wall · plate 470",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/oip84.pdf?VersionId=OjNtJJOsLIsB6ltXY2xV3uCYM6pBmF61#page=127",
+            "library/plates/Medinet-Habu-OIP84.pdf"
+          ]
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "7.2",
+        "title": "Find the turn in the Book of Caverns",
+        "context": "Petamenophis’s tomb arranges the Book of Caverns across three connected spaces. The first sequence goes from XVII to XIX. The second starts again in XVII and follows the other side. Werning’s figure 3 records the reading directions.",
+        "practice": "Draw three boxes labeled XVII, XVIII and XIX. Trace the first sequence. In another color trace the second, using figure 3 to locate the return. Then open the concluding scene and find the disk.",
+        "check": "Where would simply walking forward have given you the wrong next panel? What evidence would show a person enacted this route?",
+        "sources": [
+          [
+            "TT33 · figure 3, wall layout and reading direction",
+            "https://edition-topoi.org/download_pdf/bsa_066_00.pdf#page=17",
+            "library/plates/TT33-Book-of-Caverns-BSA66.pdf"
+          ],
+          [
+            "TT33 · room sequence and description",
+            "https://edition-topoi.org/download_pdf/bsa_066_00.pdf#page=15",
+            ""
+          ],
+          [
+            "TT33 · concluding tableau",
+            "https://edition-topoi.org/download_pdf/bsa_066_00.pdf#page=251",
+            ""
+          ]
+        ],
+        "minutes": 8
+      },
+      {
+        "id": "7.3",
+        "title": "Distinguish a manual, a dream report and an interpretation",
+        "context": "The London–Leiden papyrus describes seeking an answer with a lamp. In Taimhotep’s epitaph her husband receives a dream about building work. Centuries later, a Golden Dawn text describes retaining an emblem in the mind to obtain a vision. Each author is doing something different with an image or experience.",
+        "practice": "Read the museum’s paragraph on the London Magical Papyrus, lines 9–10 of the epitaph and the passage on choosing a symbol in Flying Roll XI. Give each a label in your own words. Record who speaks, what a reader is asked to do and what would count as a result.",
+        "check": "If someone said the same method was used in Nefertari’s tomb, what evidence would connect any of these sources to her wall?",
+        "sources": [
+          [
+            "British Museum · London Magical Papyrus, EA 10070,2",
+            "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf",
+            ""
+          ],
+          [
+            "Epitaph of Taimhotep · lines 9–10",
+            "https://www.attalus.org/egypt/tayimhotep.html",
+            ""
+          ],
+          [
+            "Golden Dawn · Flying Roll XI",
+            "https://hermeticgoldendawn.org/the-flying-rolls/flying-roll-xi/",
+            ""
+          ]
+        ],
+        "minutes": 10
+      }
+    ]
   }
 ]
