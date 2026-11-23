@@ -2,6 +2,12 @@
 
 A private, conversational research library for Egyptian wall art, wisdom literature, and their modern interpreters. Open [Open the Guide.command](Open%20the%20Guide.command) on the prepared Mac. Select a teaching voice and ask a question. The language model and research material are installed locally. Follow-up questions use the recent conversation in the current tab.
 
+## Follow the guided path
+
+Open **Guided path** or type “take me into phase one” in the consultation box. Six phases contain three short lessons each. Start by looking at Nefertari before Thoth, then learn a hieroglyph, place scenes in their rooms, compare portals, follow a solar journey, explore ritual sound and design a repeatable viewing exercise. In the final phase, build a tabletop shrine screen, walk a short processional route, and lead your own session. Each lesson provides source links, an activity and a question to carry forward.
+
+Use “phase two, subphase three,” “next phase,” or “resume my path” from the question boxes. Questions asked inside a lesson carry its source and exercise into the guide’s answer. You can move freely; **Mark complete** records completion separately from navigation. The current lesson, completion marks and optional observations persist in this browser on this computer. Notes stay in the browser and are not included automatically in a model request. Clearing site data removes these records. This is a modern course, and any timing, sequence or exercise is a teaching choice.
+
 ## Three ways to begin
 
 - **Consult a wisdom teacher.** Ask “How would Ptahhotep approach a disagreement with someone of higher standing?” Open the cited edition of the Instruction and compare the answer with the passage.

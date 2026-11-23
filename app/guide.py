@@ -18,6 +18,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote, parse_qs
 from urllib import request
 from archive import ROOT, MODES, context, focused_context, search, DB, LOCK
+ROADMAP=json.loads((ROOT/'app/roadmap.json').read_text())
+LESSONS={s['id']:s for p in ROADMAP for s in p['steps']}
 TOKEN=secrets.token_hex(24)
 MODEL_KEY=secrets.token_hex(24)
 MODEL=os.environ.get('GUIDE_MODEL',str(ROOT/'.runtime/guide.gguf'))
@@ -48,11 +50,25 @@ def engine():
             if request.urlopen(f'http://127.0.0.1:{ENGINE_PORT}/health',timeout=1).status==200:return
         except OSError:time.sleep(.25)
     stop();raise RuntimeError('The local model took too long to start.')
-def answer(q,mode,hist,focus=None):
+def answer(q,mode,hist,focus=None,lesson_id=None):
     refs=context(q,mode,hist)
     if focus:
         with LOCK:row=DB.execute('SELECT rowid AS id,* FROM docs WHERE rowid=?',(focus,)).fetchone()
         if row:refs=focused_context(dict(row),q,mode,hist)
+    if lesson_id and not focus:
+        lesson=LESSONS[lesson_id]
+        label,url,path=lesson['sources'][0]
+        refs=[{'id':0,'title':'Lesson '+lesson_id+' · '+lesson['title'],'kind':'Modern lesson based on the listed sources',
+               'body':lesson['context']+' Modern exercise: '+lesson['practice']+' Reflection: '+lesson['check'],
+               'url':url,'local':path,'extra':' | '.join(s[1] for s in lesson['sources'][1:]),'tier':'evidence'}]
+        if path.startswith('library/images/'):
+            with LOCK:plate=DB.execute("SELECT rowid AS id,* FROM docs WHERE tier='plate' AND local=?",(path,)).fetchone()
+            if plate:refs.extend(focused_context(dict(plate),q,mode,hist)[:4])
+        else:
+            refs.extend(r for r in context(q+' '+lesson['title'],mode,hist) if r['url'] in {s[1] for s in lesson['sources']})
+        if re.search(r'(?:difference|distinguish|separate).*?(?:ancient|modern|exercise)|(?:what|which).*?(?:reconstruct|modern addition|exercise you suggested|documented here)',q,re.I):
+            return {'answer':lesson['context']+' [1]\n\nIn this modern exercise, '+lesson['practice'][0].lower()+lesson['practice'][1:]+' [1]\n\n'+lesson['check'],
+                    'sources':[{k:r[k] for k in ('id','title','kind','body','url','extra','local')} for r in refs],'notice':None}
     if not refs:return {'answer':'I could not find a matching passage. Try a named person, text, temple or scene.','sources':[]}
     evidence='\n\n'.join(f'[{i}] {r["title"]} | {r["kind"]}\n{r["body"][:1600]}' for i,r in enumerate(refs,1))
     system=('You are a source-grounded digital guide to Egyptian wisdom and imagery. '+MODES[mode]+
@@ -104,7 +120,8 @@ class Handler(BaseHTTPRequestHandler):
         u=urlsplit(self.path)
         if u.path=='/status':return self.json(200,{'app':'house-of-life','root':str(ROOT)})
         if u.path=='/':
-            return self.send(200,(ROOT/'app/index.html').read_text().replace('__TOKEN__',TOKEN).encode(),'text/html; charset=utf-8')
+            return self.send(200,(ROOT/'app/index.html').read_text().replace('__TOKEN__',TOKEN).replace('__ROADMAP_DATA__',json.dumps(ROADMAP)).encode(),'text/html; charset=utf-8')
+        if u.path=='/roadmap.js':return self.send(200,(ROOT/'app/roadmap.js').read_bytes(),'application/javascript; charset=utf-8')
         if u.path=='/search':
             qs=parse_qs(u.query);tier=qs.get('type',[''])[0]
             return self.json(200,search(qs.get('q',[''])[0][:500],35,tier or None))
@@ -121,11 +138,12 @@ class Handler(BaseHTTPRequestHandler):
         try:
             n=int(self.headers.get('Content-Length',0))
             if n<1 or n>45000:return self.json(400,{'error':'Question is too large.'})
-            d=json.loads(self.rfile.read(n));q=d['q'].strip();mode=d['mode'];hist=d.get('history',[]);focus=int(d.get('focus') or 0)
+            d=json.loads(self.rfile.read(n));q=d['q'].strip();mode=d['mode'];hist=d.get('history',[]);focus=int(d.get('focus') or 0);lesson=d.get('lesson')
+            if lesson is not None and lesson not in LESSONS:raise ValueError
             if not q or len(q)>1800 or mode not in MODES or not isinstance(hist,list):raise ValueError
             hist=[{'q':str(h['q'])[:600],'a':str(h['a'])[:900]} for h in hist[-4:]]
         except (ValueError,KeyError,TypeError,AttributeError):return self.json(400,{'error':'Please enter a shorter question.'})
-        self.json(200,answer(q,mode,hist,focus))
+        self.json(200,answer(q,mode,hist,focus,lesson))
 if __name__=='__main__':
     parser=argparse.ArgumentParser();parser.add_argument('--port',type=int,default=18765);parser.add_argument('--open',action='store_true');args=parser.parse_args()
     try:server=ThreadingHTTPServer(('127.0.0.1',args.port),Handler)
