@@ -2,6 +2,8 @@
 
 A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Research through November 23, 2026. The companion scene catalogue ranks individual artworks within each research question.
 
+**Start with the wall in Seti I’s tomb.** The [ranked passage guide](living-readers.md) gives the closest surviving ritual directions, the source trails from the videos, and the nine-phase course. [Open the digital guide](http://127.0.0.1:18765/) · [Read an Egyptian sentence](http://127.0.0.1:18765/corpus).
+
 ## Choose a first session
 
 - **To start where BassForge points**, open lesson **8.1**. Compare the recording with the scarab, disk and towing figures on sheet 3 of Queen Nedjmet’s papyrus. A separate recording names the queen while showing the same image. [Illustrated investigation](video-source-trails.md) · [The frame at 14:22](https://www.youtube.com/watch?v=hXqbovG_VAo&t=862s)

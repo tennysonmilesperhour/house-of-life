@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 with (ROOT/'catalogues/library-manifest.csv').open() as f:
     for r in csv.DictReader(f):
-        if not r['Local file'].startswith(('library/plates/', 'library/scans/')):continue
+        if not r['Local file'].startswith(('library/plates/', 'library/scans/', 'library/corpus/')):continue
         p=ROOT/r['Local file']
         if p.exists():continue
         p.parent.mkdir(parents=True,exist_ok=True)

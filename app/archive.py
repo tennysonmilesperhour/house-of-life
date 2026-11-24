@@ -43,8 +43,15 @@ def make_index():
     for r in records('public-reading-room.csv'):
         put(r['Book']+' · '+r['Author'],r['Approach']+'. '+r['Access']+'. '+r['Where to begin']+' See lesson '+r['Lesson']+'.',
             'Free full text · reading guide',r['Read'],extra=r['Read alongside'],tier='reading')
+    video_titles={r['Video ID']:r['Title'] for r in records('video-review-coverage.csv')}
     for r in records('video-source-index.csv'):
-        put(r['Title'],r['Channel']+'. '+r['Access']+'. Topics matched in the description: '+(r['Description topic matches'] or 'none of the selected terms')+'. Publication date '+r['Publication date']+'.', 'Channel bibliography',r['Video'],tier='lead')
+        put(r['Title'],r['Channel']+'. '+r['Recording review']+' Description topics: '+(r['Description topic matches'] or 'none of the selected terms')+'. Published '+r['Publication date']+'.', 'Channel bibliography',r['Video'],tier='lead')
+    for r in records('caption-search-locators.csv'):
+        title=video_titles.get(r['Video ID'],r['Video ID'])
+        put(title+' · '+r['Term matched in caption'], r['Collection']+'. '+r['Search family']+'. This term occurs in the caption at '+r['Seconds']+' seconds. Replay the surrounding passage to establish what the speaker means.', 'Timed caption locator', r['Replay'], tier='locator')
+    for r in records('description-destinations.csv'):
+        title=r['Independent catalogue title'] or r['Page title or product locator'] or r['Printed outbound URL']
+        put(title,r['What the link establishes']+' Cited in '+r['Number of citing uploads']+' upload descriptions. '+r['Retrieval status']+'.','Link in a video description',r['Catalogue or DOI'] or r['Printed outbound URL'],extra=' | '.join(r['Source uploads'].split(' | ')[:3]),tier='lead')
     for r in records('full-texts.csv'):
         p=r['Local file'];lines=(ROOT/p).read_text(errors='replace').splitlines()
         for start in range(0,len(lines),42):

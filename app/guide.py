@@ -17,6 +17,7 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote, parse_qs
 from urllib import request
+from corpus import page as corpus_page, passage_record
 from archive import ROOT, MODES, context, focused_context, search, DB, LOCK
 ROADMAP=json.loads((ROOT/'app/roadmap.json').read_text())
 LESSONS={s['id']:s for p in ROADMAP for s in p['steps']}
@@ -52,7 +53,13 @@ def engine():
     stop();raise RuntimeError('The local model took too long to start.')
 def answer(q,mode,hist,focus=None,lesson_id=None):
     refs=context(q,mode,hist)
-    if focus:
+    if isinstance(focus, str):
+        _, witness, sentence = focus.split(':')
+        selected = passage_record(witness, sentence)
+        if selected is None:
+            return {'answer':'This passage is unavailable in the installed Egyptian edition.','sources':[]}
+        refs = [selected] + refs[:3]
+    elif focus:
         with LOCK:row=DB.execute('SELECT rowid AS id,* FROM docs WHERE rowid=?',(focus,)).fetchone()
         if row:refs=focused_context(dict(row),q,mode,hist)
     if lesson_id and not focus:
@@ -146,6 +153,9 @@ class Handler(BaseHTTPRequestHandler):
         if u.path=='/':
             return self.send(200,(ROOT/'app/index.html').read_text().replace('__TOKEN__',TOKEN).replace('__ROADMAP_DATA__',json.dumps(ROADMAP)).encode(),'text/html; charset=utf-8')
         if u.path=='/roadmap.js':return self.send(200,(ROOT/'app/roadmap.js').read_bytes(),'application/javascript; charset=utf-8')
+        if u.path=='/corpus':
+            qs=parse_qs(u.query)
+            return self.send(200,corpus_page(qs.get('q',[''])[0][:250],qs.get('text',[''])[0][:32]).encode(),'text/html; charset=utf-8')
         if u.path=='/search':
             qs=parse_qs(u.query);tier=qs.get('type',[''])[0]
             return self.json(200,search(qs.get('q',[''])[0][:500],35,tier or None))
@@ -162,7 +172,10 @@ class Handler(BaseHTTPRequestHandler):
         try:
             n=int(self.headers.get('Content-Length',0))
             if n<1 or n>45000:return self.json(400,{'error':'Question is too large.'})
-            d=json.loads(self.rfile.read(n));q=d['q'].strip();mode=d['mode'];hist=d.get('history',[]);focus=int(d.get('focus') or 0);lesson=d.get('lesson')
+            d=json.loads(self.rfile.read(n));q=d['q'].strip();mode=d['mode'];hist=d.get('history',[]);focus=d.get('focus') or 0;lesson=d.get('lesson')
+            if isinstance(focus,str) and focus.startswith('aed:'):
+                if not re.fullmatch(r'aed:[A-Z2-7]{26}:tla[A-Za-z0-9._-]{1,90}',focus):raise ValueError
+            else:focus=int(focus)
             if lesson is not None and lesson not in LESSONS:raise ValueError
             if not q or len(q)>1800 or mode not in MODES or not isinstance(hist,list):raise ValueError
             hist=[{'q':str(h['q'])[:600],'a':str(h['a'])[:900]} for h in hist[-4:]]

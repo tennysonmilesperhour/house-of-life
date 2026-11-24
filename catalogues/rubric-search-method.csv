@@ -1,0 +1,9 @@
+Search,Exact edition query,Sentence records matched,Distinct text identifiers
+Earth and knowing or reciting,"""auf Erden"" AND (kennt OR spruch OR rezitiert)",19,19
+Knowing a spell or book,"""wer diesen Spruch"" OR ""wer dieses Buch""",24,23
+In life and a spell or its performance,"""zu Lebzeiten"" AND (Spruch OR kennt OR rezitiert)",0,0
+Reciting over a depicted or constructed figure,"(""zu sprechen über"" OR ""zu rezitieren über"") AND (Bild OR Figur OR Zeichnung)",10,8
+Dream or sleep and divine sight,(Traum OR Schlaf) AND (sah OR Gott OR Göttin),1,1
+Image and a form of the verb draw or paint,"(""das Bild"" OR ""diese Bilder"") AND (zeichnen OR zeichne OR gezeichnet OR malen OR gemalt)",1,1
+Flight as a falcon in this wording,"""in den Himmel"" AND (Falke OR Falken)",0,0
+Temple or deity and introduction into office,"(Tempel OR Gott) AND (""eingeführt"" OR ""eingeweiht"")",2,2

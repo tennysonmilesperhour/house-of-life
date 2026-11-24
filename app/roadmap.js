@@ -44,6 +44,11 @@ function teach(id, message='') {
         const item=document.createElement('li'); item.append(link(label,url));
         if(path)item.append(link('Open local copy','/'+path+(path.endsWith('.pdf') ? (url.match(/#page=\d+$/)||[''])[0] : ''))); sources.append(item);
     }
+    for(const [label,witness,sentence] of (step.passages||[])){
+        const item=element('li','');
+        item.append(link(label,'/corpus?text='+encodeURIComponent(witness)+'#'+encodeURIComponent(sentence)));
+        sources.append(item);
+    }
     card.append(sources);
     const practice=element('section','','panel');
     practice.append(element('h3','Try it'),element('p',step.practice),element('h3','Before you move on'),element('p',step.check));
@@ -89,11 +94,11 @@ function teach(id, message='') {
     });
     window.scrollTo(0,0);
 }
-const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8};
+const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11};
 function routeCommand(raw) {
     let q=raw.toLowerCase().trim().replace(/[.!?]+$/,'').replace(/sub[- ]phase/g,'subphase');
-    q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh|eighth) (phase|subphase)\b/g,'$2 $1');
-    q=q.replace(/\b(one|two|three|four|five|six|seven|eight|first|second|third|fourth|fifth|sixth|seventh|eighth)\b/g,w=>numbers[w]);
+    q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh) (phase|subphase)\b/g,'$2 $1');
+    q=q.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh)\b/g,w=>numbers[w]);
     q=q.replace(/(\d) point (\d)/g,'$1.$2');
     const match=q.match(/^(?:(?:please |can you |could you |initiate me into |guide me through |i am ready for |i want to |i'd like to |let's |take me (?:to |into )?|go to |begin |start |show me |open |continue (?:to )?|jump to |enter |the )*)(?:phase|lesson|step)\s+(\d+)(?:\s*(?:\.|,?\s*(?:subphase|step|lesson|part))\s*(\d+))?$/);
     if(match){
@@ -103,7 +108,7 @@ function routeCommand(raw) {
     }
     if(/^(?:(?:take me (?:to |into )?|go to |start |open |show me |the )*)subphase (\d+)$/.test(q)){
         const id=(current||'1.1').split('.')[0]+'.'+Number(q.match(/\d+$/)[0]);
-        teach(valid(id)?id:current||'1.1',valid(id)?'':'This phase has three lessons.');return true;
+        teach(valid(id)?id:current||'1.1',valid(id)?'':'Choose a lesson listed in this phase.');return true;
     }
     if(/^(?:(?:please |take me through |show me |start |begin |resume |open |the |my |guided |initiation )*(?:path|roadmap|course)|resume|where did i leave off)$/.test(q)){
         teach(current||'1.1');return true;
@@ -118,5 +123,5 @@ function routeCommand(raw) {
 by('pathTab').onclick=by('beginPath').onclick=()=>teach(current||'1.1');
 if(current)by('beginPath').textContent='Resume the guided path';
 if(location.hash==='#path')teach(current||'1.1');
-const linkedLesson = location.hash.match(/^#lesson-(\d+\.\d+)$/);
-if (linkedLesson && valid(linkedLesson[1])) teach(linkedLesson[1]);
+const linkedLesson = location.hash.match(/^#lesson-(\d+\.\d+)$/)?.[1] || new URLSearchParams(location.search).get('lesson');
+if (valid(linkedLesson) && !focus) teach(linkedLesson);

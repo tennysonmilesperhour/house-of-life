@@ -418,6 +418,16 @@
             "Tyler Engle · burial-wall navigation, from 1:12:13",
             "https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s",
             ""
+          ],
+          [
+            "Hancock and Strassman · changing channels as an analogy",
+            "https://www.youtube.com/watch?v=lpT1vVyksWg&t=1386s",
+            ""
+          ],
+          [
+            "Human trial · subjective ratings",
+            "https://pubmed.ncbi.nlm.nih.gov/8297217/",
+            ""
           ]
         ],
         "minutes": 5
@@ -763,6 +773,408 @@
             "Régen · comparison with the sealed niches",
             "https://britishmuseum.iro.bl.uk/bitstreams/37488b26-68fd-4779-abc2-081816135d5e/download#page=264",
             "library/plates/BMSAES-15-Book-of-the-Dead.pdf"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Who could use the images in life?",
+    "aim": "Follow a living king, a ritual speaker and a scribal pupil through the surviving evidence. Test modern readings against individual walls and manuscripts.",
+    "steps": [
+      {
+        "id": "9.1",
+        "title": "Hear a king describe a flight to heaven",
+        "minutes": 8,
+        "context": "At Karnak a royal inscription speaks in the first person. Thutmose III recalls being singled out in an encounter with Amun. In columns 9–10 he says the gates of heaven opened, that he rose as a divine falcon, and that he saw divine forms. In columns 10–12 the narrative turns to royal insignia. Belekdanian reads the temple route and the king’s divine selection together. Portions of the inscription are missing.",
+        "practice": "Read Breasted §141 aloud, then trace the surviving and restored words in Belekdanian’s transcription. Mark the point where an observable procession becomes a flight in the king’s account. Write down one other way a court audience could have understood that transition.",
+        "check": "Which wall carries the story? What does the king describe seeing? What would tell us how any living reader experienced this inscription?",
+        "sources": [
+          [
+            "Belekdanian · columns 9–10 and the evidence for the fifth pylon",
+            "https://ora.ox.ac.uk/objects/uuid%3A4b606eb6-dd7e-4a7e-adf8-2234e11b01ef/files/m4823f16745793f11421720198d483eaf#page=170",
+            ""
+          ],
+          [
+            "Breasted · §141, Ascent to Heaven",
+            "https://archive.org/download/ancientrecordsof02brea/ancientrecordsof02brea.pdf#page=91",
+            "library/scans/ancientrecordsof02brea.pdf"
+          ],
+          [
+            "Karnak inscription KIU 944 · text and sign groups",
+            "https://projetrosette.info/page.php?Id=799&TextId=27&langue=FR",
+            ""
+          ]
+        ],
+        "passages": [
+          [
+            "The dream of a golden falcon on the Bakhtan stela",
+            "4VLZLA44UVGJZN22WIWP774LOQ",
+            "tlaIBUBdwfzHDy5y0fUrZ8UX8wleCQ"
+          ]
+        ]
+      },
+      {
+        "id": "9.2",
+        "title": "Reconstruct the sky cow from the instructions",
+        "minutes": 8,
+        "context": "In Seti I’s tomb KV17, side chamber Je, a rubric specifies speaking over the cow image. It locates the gods who support her, the stars on her body, Shu below and his name between his arms. Later directions identify a ritual speaker. A final passage associates priestly recitation with a future in the hereafter. The physical picture and its accompanying text let us test a reconstruction.",
+        "practice": "Sketch a cow, Shu and the stars using only the text. Now open the publication image. Note one detail that your directions predict, one that your sketch missed, and one place where the edition leaves the wording uncertain. Use paper and ordinary pencil.",
+        "check": "Who performs the recitation, what is the promised outcome in the final passage, and which instructions concern the making of the image?",
+        "sources": [
+          [
+            "Budge · printed p. 29, rubric and placement of the figures",
+            "https://archive.org/download/india.history.resource.91924/91924.pdf#page=156",
+            "library/scans/india.history.resource.91924.pdf"
+          ],
+          [
+            "Popko · German sentence edition, entries beginning at line 269",
+            "https://github.com/simondschweitzer/aed-tei/blob/v1.0/files/WHEOIX5P5ZAVVFU4BGO6OWASV4_st.xml#L269",
+            ""
+          ],
+          [
+            "Guilhou · locations, figures and variants",
+            "https://escholarship.org/content/qt2vh551hn/qt2vh551hn.pdf",
+            ""
+          ],
+          [
+            "Carter · earliest royal shrine witness, outer shrine 207",
+            "https://tutankhamun.griffith.ox.ac.uk/object-records/207",
+            ""
+          ]
+        ],
+        "passages": [
+          [
+            "Speak over the cow image",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBdz0i8Cy90EtNjeOJDxorTX0"
+          ],
+          [
+            "Where to place Shu’s name",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBd48HDJfkIURPryS8kBYW2kA"
+          ],
+          [
+            "A living performer speaks for himself",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBd4jC0IHAQE5FmhPJmTCMyS0"
+          ],
+          [
+            "A damaged promise about this lifetime",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBd0pWb2RNoUS5m7FRh78IACE"
+          ],
+          [
+            "Priestly recitation and the calendar",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBd0nNekaNwUZsjExM9FknB9M"
+          ],
+          [
+            "The reciter’s future",
+            "WHEOIX5P5ZAVVFU4BGO6OWASV4",
+            "tlaIBUBd1pvUr9ClE8vplsXmZpy2cI"
+          ]
+        ]
+      },
+      {
+        "id": "9.3",
+        "title": "Find the instructions in Ani’s funeral procession",
+        "minutes": 8,
+        "context": "Above the funeral scene on sheet 6, the British Museum facsimile identifies a rubric belonging to spell 72 beside material from spell 22. Possessing or knowing a written formula on earth and having it written on a coffin are connected with freedom of movement after death. Historical editions differ in how they join the clauses. The beneficiary is the deceased, even when a condition can be met during life.",
+        "practice": "Look at the top of the page, then at the printed key below. Point to the mourners, the upright mummy and the band identified as a rubric. In separate lines, record what a person could do in life and what the text says will happen later.",
+        "check": "Why is “rubric of 72” a more precise description of this sheet than saying it contains the entire spell?",
+        "sources": [
+          [
+            "Ani · right half of the opening, labeled rubric",
+            "https://archive.org/download/gri_33125009545621/gri_33125009545621.pdf#page=37",
+            "library/images/Ani-sheet-6.jpg"
+          ],
+          [
+            "Complete 1894 facsimile · sheet 6",
+            "https://archive.org/download/gri_33125009545621/gri_33125009545621.pdf#page=37",
+            "library/scans/gri_33125009545621.pdf"
+          ],
+          [
+            "British Museum · EA10470,6",
+            "https://www.britishmuseum.org/collection/object/Y_EA10470-6",
+            ""
+          ],
+          [
+            "Budge · parallel historical edition, chapter LXXII",
+            "https://api.pageplace.de/preview/DT0400.9781351342049_A37402261/preview-9781351342049_A37402261.pdf",
+            ""
+          ]
+        ],
+        "imageCredit": "British Museum trustees, 1894 · complete historical facsimile page",
+        "passages": [
+          [
+            "Spell 72 in Nu, London",
+            "4TKG2ZWABZE7HBIC73DWKMAGSE",
+            "tlaIBUBd0PnsQXhvkSUgEZ04WXwJmo"
+          ],
+          [
+            "Spell 72 in Iuefankh, Turin",
+            "JZHLPWBJRFEGBJHT4TOLE3RVIQ",
+            "tlaIBUBdWENsWrDQk9xuc3I5qrYvDo"
+          ]
+        ]
+      },
+      {
+        "id": "9.4",
+        "title": "Question the teacher in the House of Life",
+        "minutes": 8,
+        "context": "A late Egyptian dialogue survives on several papyri. The editors call it the Book of Thoth. The master and a would-be scribe quiz one another about writing, sacred landscapes and animal knowledge. Berlin P 15531 preserves an important copy. Richard Jasnow connects its bird imagery with an inscription alongside Nut in the Abydos cenotaph. He treats the master’s identity as an interpretation.",
+        "practice": "Open figure 7.1, find a line of the copy, then read Jasnow’s comparison with figure 7.2. Ask the guide, “Why compare birds in the scribal dialogue with birds in the Book of Nut?” Write one answer supported by a passage and one question that it leaves open.",
+        "check": "Which evidence comes from a papyrus, which comes from a ceiling, and who made the connection between them?",
+        "sources": [
+          [
+            "Jasnow · Berlin P 15531 and the comparison at Abydos",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/oimp35.pdf?VersionId=iCSJaiGLlE74YaaARtPK5xLQwqEfY_J1#page=71",
+            "library/plates/Birds-OIMP35.pdf"
+          ],
+          [
+            "Editors · the initiatory reading and its revisions",
+            "https://neareast.jhu.edu/faculty-books/the-ancient-egyptian-book-of-thoth-ii/",
+            ""
+          ],
+          [
+            "Esoterica · Justin Sledge explains the roles",
+            "https://www.youtube.com/watch?v=7ZEXskSAcsg&t=270s",
+            ""
+          ],
+          [
+            "Copenhagen · catalogue of manuscript witnesses",
+            "https://pcarlsberg.ku.dk/publishedtexts/",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "9.5",
+        "title": "Identify the figure in Hancock’s fifth-hour slide",
+        "minutes": 8,
+        "context": "In an America Before lecture Hancock describes a goddess reaching toward a kneeling man with a blade at his own head. Budge’s fifth division of the Amduat contains that distinctive pair, numbered 18 in his description. The drawing and the caption about blood identify the Egyptian motif. Roehrig places the fifth hour on KV34 chamber J’s ritual south wall. Hancock then compares the motif with a North American afterlife tradition.",
+        "practice": "Open the drawing. Describe only hand position and the relation between the figures, then read Budge’s text. On Roehrig’s figure 8.6 locate the fifth hour within the entire wall. Listen to what Hancock says he asked the museum reader to translate.",
+        "check": "Which part of the comparison can you verify from an Egyptian drawing? What evidence would be needed to establish historical contact between the two traditions?",
+        "sources": [
+          [
+            "Budge · drawing of the pair",
+            "https://archive.org/download/theegyptianheave01budgiala/theegyptianheave01budgiala.pdf#page=125",
+            "library/images/Amduat-fifth-hour-figure-18.jpg"
+          ],
+          [
+            "Budge · figure 18, description on printed p. 109",
+            "https://archive.org/download/theegyptianheave01budgiala/theegyptianheave01budgiala.pdf#page=121",
+            "library/scans/theegyptianheave01budgiala.pdf"
+          ],
+          [
+            "Roehrig · fifth hour in KV34",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/saoc61.pdf#page=150",
+            ""
+          ],
+          [
+            "Hancock · the comparison and the translation he requested",
+            "https://www.youtube.com/watch?v=GAccZ8eWhXo&t=1026s",
+            ""
+          ]
+        ],
+        "imageCredit": "E. A. Wallis Budge, The Egyptian Heaven and Hell, vol. I · historical plate"
+      },
+      {
+        "id": "9.6",
+        "title": "Read the name written on the tree",
+        "minutes": 8,
+        "context": "In a recorded lecture Hancock identifies Seti I kneeling by a sacred tree at Karnak. He credits Dennis McKenna with a botanical interpretation and adds his own claim about visionary use. On the north interior wall of the Great Hypostyle Hall, plate 192 shows Thoth writing the king’s name on a leaf. The adjacent scene depicts the grant of jubilees. Both survive in the same publication.",
+        "practice": "Cover the captions on plate 192. Draw a box around the writing hand and another around the adjacent jubilee scene. Uncover the captions. Listen from 13:20 and note where the speaker moves from identifying a relief to identifying a plant.",
+        "check": "What would distinguish a conventional Egyptian sacred-tree image from a botanical specimen? What independent evidence would be needed for the proposed visionary use?",
+        "sources": [
+          [
+            "Nelson · complete wall plate 192",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/oip106.pdf?VersionId=5rVztkV5QGdJiBJWSerm.CDb4rnRQuQW#page=251",
+            "library/plates/Karnak-Hypostyle-OIP106.pdf"
+          ],
+          [
+            "Hypostyle Project · plate 192, B285 and B286",
+            "https://www.memphis.edu/hypostyle/interior-scenes/northwalleast_pls_189_196.php",
+            ""
+          ],
+          [
+            "Costa · the position of B285 and its adjoining scene",
+            "https://www.ub.edu/ipoa/wp-content/uploads/2021/08/20161AuOrCosta.pdf",
+            ""
+          ],
+          [
+            "Hancock · Seti, Thoth and Dennis McKenna",
+            "https://www.youtube.com/watch?v=677W0Hv2vtc&t=800s",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "9.7",
+        "title": "Compare two accounts of a guide through the mysteries",
+        "minutes": 8,
+        "context": "Ikhernofret, a Middle Kingdom official, describes his own work in the Osiris festival at Abydos. He outfitted the barque, took part in the procession and cleared its route. Yvonne Whiteman’s essay on Hancock’s website describes a guide interpreting a novice’s visions, citing the Kolbrin. She acknowledges the lack of a known provenance for the alleged Egyptian writings. Each text gives its reader a different kind of access to a human guide.",
+        "practice": "Make two columns for Ikhernofret and Whiteman’s Reciter. Record who speaks, what they say they did, and the oldest physical object you can identify for each account. Revisit your own idea of a “wisdom keeper” using one sentence from each column.",
+        "check": "Which source lets you point to an Egyptian object? Which supplies the closer modern parallel to guided out-of-body travel?",
+        "sources": [
+          [
+            "Ikhernofret · Berlin stela 1204, transcription and translation",
+            "https://sites.cs.st-andrews.ac.uk/people/mn31/egyptian/texts/corpus/pdf/IkhernofretStela.pdf",
+            ""
+          ],
+          [
+            "Whiteman’s essay and her 2019 source notes",
+            "https://grahamhancock.com/whitemany9/",
+            ""
+          ],
+          [
+            "Sons of Fire, chapter 2 · public text",
+            "https://thekolbrin.com/kolbrin_b4c2.html",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "9.8",
+        "title": "Compare the same gate spell in two rolls",
+        "minutes": 9,
+        "context": "Two manuscripts of Book of the Dead 144 call for speech over an image painted in ochre. Compare what Nu’s copy says with the directions on Iuefankh’s long Turin roll. Near the end the described beneficiary is a transfigured deceased person. A spectator, a reader and the beneficiary occupy different roles.",
+        "practice": "Read the two highlighted sentences, then move to the closing clauses in each witness. Identify the image, the operation, who can see it and who benefits. Look at the seven-faced Bes example to see how differently a text describes a wearable image.",
+        "check": "Whose passage would you cite for an ochre-painted image? Which passage actually names a living wearer?",
+        "sources": [
+          [
+            "Turin · Cat. 1791 and how the roll is organized",
+            "https://collezionepapiri.museoegizio.it/en-GB/section/Papyrus-Collection/History-and-content/Highlights-Book-of-the-Dead-of-Iuefankh/",
+            ""
+          ],
+          [
+            "Backes · Nu’s version of the gate rubric",
+            "https://github.com/simondschweitzer/aed-tei/blob/v1.0/files/UHIG6K4CANGTLKUB32BFPPLHKA_st.xml#L187",
+            ""
+          ],
+          [
+            "Feder · contrasting Bes passage",
+            "https://github.com/simondschweitzer/aed-tei/blob/v1.0/files/TC6MQTED3ZF3HLFTDXESKQE5GM_st.xml#L148",
+            ""
+          ]
+        ],
+        "passages": [
+          [
+            "Spell 144 in Iuefankh, Turin",
+            "LSGB6RPUORGS3AT5D6IJEZOOWI",
+            "tlaIBUBdyhXOaQGj0ZEoxJW05sGZq8"
+          ],
+          [
+            "Spell 144 in Nu, London",
+            "UHIG6K4CANGTLKUB32BFPPLHKA",
+            "tlaIBUBd6dql9Aks0V1tl7mgiHWrSU"
+          ],
+          [
+            "A protective image for a woman or child",
+            "H4SUD5NKIFHUVFOZYODOH5KSPI",
+            "tlaIBUBd57vO1ymTEEpkNTph7YDLlY"
+          ],
+          [
+            "A protective image for a man",
+            "TC6MQTED3ZF3HLFTDXESKQE5GM",
+            "tlaIBUBd72CH852c018vxtb6BalHiU"
+          ]
+        ]
+      },
+      {
+        "id": "9.9",
+        "title": "Test a modern proposal about sound and ascent",
+        "minutes": 9,
+        "context": "Sefy Levy proposes a sensory sequence through Khufu’s three chambers, invoking spells found in later pyramids. PT 302 can be read at Unas. Smith and Beibin describe measuring room acoustics. A separate team led by ELGabry measured vibrations of the structure. These give you three different kinds of evidence to put against the same proposal.",
+        "practice": "Read PT 302 and mark each actor and action. Look up the location of that inscription and of the acoustic measurements. Describe one finding about the material, one prediction about a listener, and one test with a comparison condition that would distinguish the latter from expectation.",
+        "check": "Which source identifies the room, which records sound there, and which proposes an effect on human awareness? What would count as evidence of receiving new information?",
+        "sources": [
+          [
+            "Levy · dated deposited hypothesis",
+            "https://zenodo.org/api/records/24337709/files/The_Pyramid_for_Ascension_-_Hypothesis.pdf/content#page=2",
+            "library/plates/Levy-Ascension-Hypothesis.pdf"
+          ],
+          [
+            "Unas · north antechamber wall, PT 302",
+            "https://pyramidtextsonline.com/antenorth.html#302",
+            ""
+          ],
+          [
+            "Smith and Beibin · air and room impulse responses",
+            "https://doi.org/10.14236/ewic/EVA2026.35",
+            ""
+          ],
+          [
+            "ELGabry and colleagues · structure and ground vibration",
+            "https://www.nature.com/articles/s41598-026-49962-6",
+            ""
+          ],
+          [
+            "Actual Giza builders’ marks · Roth fig. 7.2",
+            "https://isac-assets.s3.amazonaws.com/isac-publications/saoc48.pdf?VersionId=97gY6Ns8ZDGLUhfWXIVqPpppb63ODtgd#page=152",
+            "library/plates/Roth-Egyptian-Phyles-SAOC48.pdf"
+          ],
+          [
+            "Creighton’s contrary reading · video passage",
+            "https://www.youtube.com/watch?v=tjsbuiQUGtc&t=1242s",
+            ""
+          ]
+        ],
+        "passages": []
+      },
+      {
+        "id": "9.10",
+        "title": "Read a pattern that slows the reader down",
+        "minutes": 9,
+        "context": "On the first side of Tutankhamun’s second shrine, groups of signs can look alike while their readings differ. Stauder discusses the visual effect. Quack explains why extending a single interpretation to three monuments is disputed.",
+        "practice": "In figure 2 mark each bird before reading the discussion. Note what changed after you learned its sound or function. Compare the Darnells’ swimming sign on a different part of the same shrine.",
+        "check": "What did the visual pattern lead you to assume? Which feature can a second reader check?",
+        "sources": [
+          [
+            "Stauder · figures 1–2 and conclusion",
+            "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5398/1/Stauder_The_Visual_Otherness.pdf",
+            ""
+          ],
+          [
+            "Darnells · introductory scene on the shrine",
+            "https://www.youtube.com/watch?v=mqz4-J4Ow3c&t=413s",
+            ""
+          ],
+          [
+            "Excavation record · Carter 237",
+            "https://tutankhamun.griffith.ox.ac.uk/object-records/237",
+            ""
+          ],
+          [
+            "Quack · compare pp. 37–39",
+            "https://archiv.ub.uni-heidelberg.de/propylaeumdok/311/1/Quack_unterweltsbuch_2005.pdf",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "9.11",
+        "title": "Follow one offering through the Abydos king list",
+        "minutes": 9,
+        "context": "Seti I and the young Ramesses face rows of royal names. A column combines the heading, an ancestor, and Seti as donor. Hancock names this wall in his account of a much older Egypt.",
+        "practice": "Use the ARCE model and read a column from the upper formula through an ancestor’s name to the lower attribution. Find Menes and Seti. Then open the Turin papyrus and identify what belongs to each object.",
+        "check": "Which part of the wall records an ancestor, who receives an offering, and where would you look for a reign length?",
+        "sources": [
+          [
+            "ARCE · model and translation of the wall",
+            "https://arce.org/abydos-king-list/",
+            ""
+          ],
+          [
+            "Hancock · New Dawn interview",
+            "https://www.youtube.com/watch?v=8flurTqFJgY&t=4445s",
+            ""
+          ],
+          [
+            "Museo Egizio · Cat. 1874",
+            "https://collezionepapiri.museoegizio.it/en-GB/document/97/",
+            ""
           ]
         ]
       }

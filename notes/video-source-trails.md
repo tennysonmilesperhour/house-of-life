@@ -1,5 +1,8 @@
 # Which picture was on the screen?
 
+The [new wall and manuscript comparison](living-readers.md) continues this investigation through Hancock’s Amduat slide, the tree at Karnak, Seti’s ancestor list and Strassman’s receiver analogy. All 57 timestamped passages are available in the [recording ledger](../catalogues/recorded-passages.csv).
+
+
 The Egyptian half of BassForge’s optical comparison can now be identified. It shows **the closing solar-rebirth scene on sheet 3 of Queen Nedjmet’s funerary papyrus, British Museum EA 10490**. Earlier in the same interview, Engle and Rogan look at the headless figures on **sheet 5 of the same roll**. The corresponding royal tomb scenes survive in KV9, the tomb of Ramesses V and VI. Lenzo’s figures let you compare the two versions. [Sheet 3 in the recording](https://www.youtube.com/watch?v=ruVJE9po3-U&t=5200s) · [Sheet 5 in the recording](https://www.youtube.com/watch?v=ruVJE9po3-U&t=4640s) · [Five sheets assembled from British Museum photographs](https://www.ushabtis.com/papyrus-nodjmet-bm-ea10490/)
 
 ## Start with the two sheets
