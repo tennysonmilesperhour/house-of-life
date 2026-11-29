@@ -52,3 +52,9 @@ class EsotericFirstTest(unittest.TestCase):
             result=answer('How would Ashby interpret the gesture?',ESOTERIC,[],lesson_id='1.5')
         self.assertIn('Lesson 1.5',result['sources'][0]['title'])
         self.assertIn(SOURCES['hand']['Read'],{r['url'] for r in result['sources']})
+
+    def test_authorship_of_the_fourth_hour_exercise(self):
+        with patch('guide.engine',side_effect=AssertionError()):
+            result=answer('What could the fourth hour at KV34 teach a traveler in Hancock’s reading?',ESOTERIC,[])
+        self.assertIn('guide’s exercise',result['answer'])
+        self.assertEqual([r['url'] for r in result['sources']],[SOURCES[k]['Read'] for k in ('hancock','fourth')])

@@ -118,6 +118,23 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
                 opening_cites = ' '.join('['+str(i)+']' for i,r in enumerate(citations,1) if r['url'] in opening_urls)
                 message = exact['Esoteric reading']+' '+opening_cites+'\n\n'+message
             return {'answer':message,'sources':citations,'notice':'Worked comparison from the research guide.'}
+    if (mode == ESOTERIC and not focus and lesson_id in (None,'8.3')
+            and re.search(r'\bHancock\b',q,re.I)
+            and re.search(r'\b(?:KV34|fourth hour|doorway)\b',q,re.I)
+            and re.search(r'\b(?:teach|rehearse|walk|stepping|initiate|rehearsal)\b',q,re.I)
+            and not re.search(r'compar|unlike|differ|versus|contrast|BassForge|Naydler|Gadalla',q,re.I)):
+        sources = comparison_records(CASES['corridor'], ['hancock','fourth'])
+        if lesson_id:
+            sources = [refs[0]] + sources
+        first = len(sources)-1
+        message = (f'Hancock proposes that a living person could rehearse the passage through death. In his recorded '
+                   f'comparison he names Thutmose III’s tomb and connects its pictured routes with the architecture '
+                   f'of the Great Pyramid. [{first}]\n\n'
+                   f'To explore that idea, use Roehrig’s figure 8.5. Trace the painted descent to the physical doorway '
+                   f'in KV34, pause, and imagine the next step from the traveler’s point of view. What changed when '
+                   f'you reached an opening you could actually cross? The wall plan supplies that detail. '
+                   f'The pause and question are this guide’s exercise. [{first+1}]')
+        return {'answer':message, 'sources':sources, 'notice':None}
     if not refs:return {'answer':'I could not find a matching passage. Try a named person, text, temple or scene.','sources':[]}
     if not focus and not lesson_id:
         # A location or measurement already checked against the recording can be quoted directly.
@@ -155,6 +172,16 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
         'No source list after the answer; the interface shows the records. Use English unless asked otherwise.')
     if comparative(q,mode):
         system += ' ' + PROTOCOL + ' Use up to four brief paragraphs for this comparison.'
+    if mode == ESOTERIC:
+        # A single answer can draw on a recording, a wall plan and an original exercise.
+        # The reviewed case notes preserve who supplied each part when composing a follow-up.
+        case_query = q if not lesson_id or focus else q+' '+LESSONS[lesson_id]['title']
+        cases = matching_cases(case_query)
+        if cases:
+            system += (' Use the following editorial notes to keep ideas attributed to their speakers. '
+                       'Cite numbered records for claims. Paraphrase the speakers. '
+                       'Identify any activity or inference supplied by the guide in the first person.\n'
+                       + '\n'.join(c['Esoteric reading']+' '+c['Proposed relationship']+' '+c['Conclusion'] for c in cases))
     messages=[{'role':'system','content':system}]
     for t in hist[-3:]:
         messages.extend([{'role':'user','content':t['q'][:500]},{'role':'assistant','content':re.sub(r'\[\d+\]','',t['a'][:700])}])
