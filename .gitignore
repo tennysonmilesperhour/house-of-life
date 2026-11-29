@@ -6,3 +6,4 @@ __pycache__/
 library/plates/*.pdf
 library/scans/*.pdf
 library/corpus/*.zip
+library/plates/*.tif

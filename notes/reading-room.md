@@ -1,5 +1,7 @@
 # Books you can read in full
 
+For symbolic readings across fields, open [Naydler’s complete dissertation](../library/plates/Naydler-Mysticism-in-Ancient-Egypt.pdf), [Ritner’s complete book](../library/plates/Ritner-Mechanics-of-Ancient-Egyptian-Magical-Practice.pdf), [Richter’s Dendera dissertation](https://escholarship.org/uc/item/8np4d4hf), and [the late antique initiation dialogue with manuscript links](https://www.luminescence-llc.net/the-discourse-on-the-eighth-and-ninth). These four entries bring the [reading list](../catalogues/public-reading-room.csv) to 32. [How to compare them](comparing-symbols.md)
+
 Two complete excavation reports now accompany the books. Read Naville’s 1914 English report for its plan and plates, then compare his account to the Académie in French. [Illustrated English report](../library/plates/Naville-Great-Pool-1914.pdf) · [French account](https://www.persee.fr/doc/crai_0065-0536_1914_num_58_5_73444) · [Abydos lesson](http://127.0.0.1:18765/?lesson=8.5)
 
 For an explicit initiation sequence, begin with Guilmot. For a shrine that appears in a BassForge video, begin with Zecchi. For a nineteenth-century author assigning initiatory powers to Egyptian imagery, read Farr and Wiedemann together. Each entry gives a place to begin inside the book. Modern publishers retain their rights to their editions.

@@ -6,9 +6,11 @@ import sqlite3
 import threading
 from pathlib import Path
 from urllib.parse import urlsplit
+from comparisons import CASES, SOURCES, VOICE, case_text, comparative, matching_cases, source_text
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set("a an and the what which when why where who me my i is are of in to about at and an as with that tell give does how did please do can would have this there with it into what could from some should for like read best compare this those them way show your or that say said".split())
 MODES = {
+    VOICE: 'Explore a possible cross-disciplinary interpretation. Attribute an original hypothesis to the guide and state what evidence would change it.',
     'Archivist': 'Speak as a present-day research librarian. Compare ancient testimony, independent research, and the claims of named modern authors.',
     'Temple scribe': 'Adopt the teaching manner of an imagined temple scribe. Attend to the maker, intended reader, object, and the words accompanying an action.',
     'Keeper of the gates': 'Guide the reader through a scene like an imagined keeper of a gate. Describe what is visible, who addresses whom, and what changes. Invite close observation.',
@@ -23,6 +25,13 @@ def make_index():
     db.execute('CREATE VIRTUAL TABLE docs USING fts5(title, body, kind, url UNINDEXED, local UNINDEXED, extra UNINDEXED, tier UNINDEXED, tokenize="porter unicode61")')
     def put(title,body,kind,url,local='',extra='',tier='evidence'):
         db.execute('INSERT INTO docs VALUES(?,?,?,?,?,?,?)',(title,body,kind,url,local,extra,tier))
+    for key, source in SOURCES.items():
+        put(source['Title'], source_text(source), source['Discipline or witness'], source['Read'],
+            source['Local file'], source['Related record'], tier='comparison-source')
+    for case in CASES.values():
+        first = SOURCES[case['Source IDs'].split()[0]]
+        put(case['Question'], case_text(case), 'Worked interpretation by the guide', first['Read'],
+            extra=' | '.join(SOURCES[key]['Read'] for key in case['Source IDs'].split()[1:]), tier='comparison')
     for r in records('evidence.csv'):
         put(r['Title'],r['Research note'],r['Source type'],r['Source'],r['Local file'],r['Additional sources'])
     for r in records('scenes.csv'):
@@ -96,9 +105,20 @@ def search(q,limit=8,tier=None):
     if tier:sql+=' AND tier=?';args.append(tier)
     sql+=' ORDER BY score LIMIT ?';args.append(limit)
     with LOCK:return [dict(r) for r in DB.execute(sql,args)]
+def comparison_records(case):
+    result = []
+    sources = [SOURCES[key] for key in case['Source IDs'].split()]
+    with LOCK:
+        for source in sources:
+            row = DB.execute("SELECT rowid AS id,* FROM docs WHERE tier='comparison-source' AND title=? AND url=?",
+                             (source['Title'],source['Read'])).fetchone()
+            if row:
+                result.append(dict(row))
+    return result
+
 def context(q,mode,history):
     query=q
-    if history and (len(terms(q))<=4 or re.search(r'\b(that|those|them|it|this|previous|second one)\b',q,re.I)):
+    if history and (len(terms(q))<=4 or (mode==VOICE and not matching_cases(q) and re.search(r'\b(observation|interpretation|evidence|change|rival|prediction)\b',q,re.I)) or re.search(r'\b(that|those|them|it|this|previous|second one)\b',q,re.I)):
         query+=' '+history[-1]['q']
     if mode=='Wisdom teacher' and not re.search('Nefertari|gate|resonan|BassForge',query,re.I):query+=' Ptahhotep'
     queries=[(query,'evidence',3),(query,'text',2),(query,'plate',1)]
@@ -159,6 +179,25 @@ def context(q,mode,history):
     if spell_row:
         result.insert(min(2,len(result)),spell_row)
     if not result:result=search(query,3,'lead')
+    cases = matching_cases(query)
+    # A named witness such as TT239 should be findable even when the reader asks in the ordinary guide voice.
+    if cases and (comparative(q,mode) or not chosen and not (cavern or panel or spell)):
+        paired = []
+        for case in cases:
+            records_ = comparison_records(case)
+            if len(cases)>1:
+                # A mixed question needs the best evidence for each named subject, e.g. the instrument and its experiment.
+                ranked_urls = {r['url']:i for i,r in enumerate(search(query,40,'comparison-source'))}
+                records_.sort(key=lambda r:ranked_urls.get(r['url'],100))
+            pair = records_[:3] if len(cases)>1 else records_[:5]
+            paired.extend(r for r in pair if r['id'] not in {x['id'] for x in paired})
+        if chosen and mode != VOICE:
+            paired = result[:2] + paired
+        result = paired + [r for r in result if r['id'] not in {x['id'] for x in paired}]
+    elif comparative(q,mode):
+        matches = search(query,3,'comparison-source')
+        # Preserve archival records for the Egyptian object and retrieve comparative work as well.
+        result = result[:2] + matches + [r for r in result[2:] if r['id'] not in {x['id'] for x in matches}]
     return result[:7]
 
 def focused_context(record,q,mode,history):

@@ -1,5 +1,7 @@
 # Egyptian walls as guides to altered states
 
+**Cross-disciplinary guide.** [Read the method and researcher profiles](../notes/comparing-symbols.md), [inspect eleven worked comparisons](http://127.0.0.1:18765/comparisons), or [browse 41 public sources](../catalogues/comparison-sources.csv). Seven new lessons connect the wall or object to a question you can investigate. Start with the recovered TT239 caption in [lesson 5.5](http://127.0.0.1:18765/?lesson=5.5).
+
 **November 28 recording review.** The new [wall-by-wall findings](recording-followup.md) identify the passage about speaking over the sky cow, the scene of Isis offering life to Seti, the two Maats in the Hathor chapel and the Dendera serpent in Engle’s television comparison. Each entry has a replay time, an object or wall locator, and a lesson.
 
 A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Initial inventory November 23, 2026, with source review updated November 28. The companion scene catalogue ranks individual artworks within each research question.
