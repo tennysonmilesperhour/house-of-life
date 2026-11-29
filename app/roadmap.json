@@ -94,9 +94,49 @@
             "Davies · tomb of Ay, chapter III and plate XXVII",
             "https://mc.dlib.nyu.edu/files/books/ifa_egypt000254/ifa_egypt000254_hi.pdf",
             "library/scans/rocktombsofelama18davi.pdf"
+          ],
+          [
+            "Hancock names Schoch while discussing Sphinx weathering",
+            "https://www.youtube.com/watch?v=ysv8L0aalII&t=693s",
+            ""
+          ],
+          [
+            "Schoch · enclosure weathering photographs",
+            "https://robertschoch.com/sphinx.html",
+            ""
+          ],
+          [
+            "Sphinx Mapping Project · the geology of the enclosure",
+            "https://aeraweb.org/geology-of-the-sphinx/",
+            ""
           ]
         ],
         "minutes": 5
+      },
+      {
+        "id": "1.4",
+        "title": "Read the two plants on a king’s throne",
+        "minutes": 7,
+        "context": "In his Angkor episode, Engle shows a web page titled Relief of Horus and Seth. The image comes from the side of Senusret I’s throne, from Lisht. Each god grasps a plant. Their action expresses the unification of Upper and Lower Egypt.",
+        "practice": "Pause at 34:42. Sketch what each god holds and mark where the stems meet. Open the photographed source and give the object, ruler and motif a name. Then look at a relief from the enclosure wall at the same complex and locate where it sat.",
+        "check": "Which details establish the Egyptian identification? What additional step links this scene to the Cambodian churning myth?",
+        "sources": [
+          [
+            "Engle’s two image sources on screen",
+            "https://www.youtube.com/watch?v=Rtx6-QzdVuA&t=2082s",
+            ""
+          ],
+          [
+            "Photographed throne relief, Cairo JE 31139",
+            "https://egypt-museum.com/relief-of-horus-and-seth/",
+            ""
+          ],
+          [
+            "Metropolitan Museum · enclosure wall from Lisht",
+            "https://www.metmuseum.org/art/collection/search/590946",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -188,6 +228,77 @@
           ]
         ],
         "minutes": 6
+      },
+      {
+        "id": "2.4",
+        "title": "Compare a painted gate with a documentary pylon",
+        "minutes": 6,
+        "context": "Engle credits Magical Egypt and Gary Osborn when he compares an Egyptian entrance to the brain. In Nefertari’s tomb a painted gate gives you another way to investigate a threshold. Its text identifies the beings encountered there.",
+        "practice": "Watch the credited excerpt at 20:44 and write down one anatomical identification exactly as the speaker makes it. Open the queen’s gate photograph. Find the figure, its label and the approach to the passage. Ask what you can infer from the Egyptian wall without the documentary diagram.",
+        "check": "What evidence would establish that the makers of the pylon intended the modern anatomical reading?",
+        "sources": [
+          [
+            "Engle introduces the clip and Osborn",
+            "https://www.youtube.com/watch?v=e35hYi5ACIg&t=1244s",
+            ""
+          ],
+          [
+            "The clip title shown by Engle",
+            "https://www.youtube.com/watch?v=3tgeShPI4d4",
+            ""
+          ],
+          [
+            "Magical Egypt · series and contributors",
+            "https://www.magicalegypt.com/about",
+            ""
+          ],
+          [
+            "Nefertari’s first portal",
+            "https://archiviofotografico.museoegizio.it/en/archive/theban-region/valley-of-the-queens/qv-66-tomb-of-nefertari/?photo=C01619",
+            "library/images/C01619.jpg"
+          ]
+        ]
+      },
+      {
+        "id": "2.5",
+        "title": "Read the names beside the Dendera serpent",
+        "minutes": 7,
+        "context": "Engle likens a design at Dendera to a cathode-ray tube. In south crypt 1, chamber C, the north and south walls carry carved variants with hieroglyphic captions. Émile Chassinat transcribed each wall separately. The composition at 1:20 matches the north-wall single serpent above an upright djed. The opposite wall carries a pair. The frame also identifies the WIRED article about modern tube televisions.",
+        "practice": "Open Jensen’s two photographs. In the single-serpent image, trace the snake from the flower to its upturned head and find the upright djed below. Across the room, find the pair of serpents and the tilted djed. Pause Engle at 1:20 and decide which arrangement he used. Read the headings for the barque and lotus, the serpent and the person holding the lotus on Chassinat’s printed p. 140.",
+        "check": "Name the room, the wall you read and one feature identified by its ancient caption. Mark separately any association suggested by the modern viewer.",
+        "sources": [
+          [
+            "Chassinat · temple publication, vol. V, printed pp. 138–145",
+            "https://www.ifao.egnet.net/uploads/publications/enligne/Temples-Dendara005.pdf",
+            ""
+          ],
+          [
+            "BassForge · modern comparison at Dendera",
+            "https://www.youtube.com/watch?v=CCb8wGpBT_0&t=74s",
+            ""
+          ],
+          [
+            "Conversation about the underground rooms and water",
+            "https://www.youtube.com/watch?v=qxEEZtrNLqM&t=1488s",
+            ""
+          ],
+          [
+            "North-wall single serpent · Lasse Jensen, 2005",
+            "https://commons.wikimedia.org/wiki/File:Dendera_light_002.jpg",
+            "library/images/Jensen-Dendera-002.jpg"
+          ],
+          [
+            "South-wall pair · Lasse Jensen, 2005",
+            "https://commons.wikimedia.org/wiki/File:Dendera_light_001.jpg",
+            "library/images/Jensen-Dendera-001.jpg"
+          ],
+          [
+            "WIRED · title visible alongside the relief",
+            "https://www.wired.com/story/crt-tube-tv-hot-gaming-tech-retro-games/",
+            ""
+          ]
+        ],
+        "imageCredit": "Lasse Jensen · CC BY 2.5"
       }
     ]
   },
@@ -256,9 +367,54 @@
             "The Met · Senenmut’s astronomical ceiling",
             "https://www.metmuseum.org/art/collection/search/544566",
             ""
+          ],
+          [
+            "Hancock names Lewis-Williams",
+            "https://www.youtube.com/watch?v=KKlfsXPuGwI&t=347s",
+            ""
+          ],
+          [
+            "Lewis-Williams and Dowson · model, comments and reply",
+            "https://doi.org/10.1086/203629",
+            ""
           ]
         ],
         "minutes": 5
+      },
+      {
+        "id": "3.4",
+        "title": "Ask the ostrich for passage",
+        "minutes": 7,
+        "context": "Hancock quotes a traveler addressing an ostrich at a waterway. At Saqqara, the wording belongs to Pyramid Texts utterance 304 on the north wall of Unas’s antechamber. His next quotation, about eastern and western waterways, belongs to a different spell in two later royal pyramids.",
+        "practice": "Look at the wall before playing the lecture. Read PT 304 §§468–471 and write down the beings addressed, the place and what the traveler wants. Then replay the passage and mark the moment Hancock introduces the American bird and the Milky Way. Compare PT 697 §2175.",
+        "check": "Which directions come from Egyptian words? Which celestial identification comes from the modern comparison?",
+        "sources": [
+          [
+            "Unas · north wall, PT 304",
+            "https://pyramidtextsonline.com/antenorth.html#304",
+            ""
+          ],
+          [
+            "Translation of the complete utterance",
+            "https://pyramidtextsonline.com/translation.html#u304",
+            ""
+          ],
+          [
+            "Hancock’s quotation and slide",
+            "https://www.youtube.com/watch?v=Y2PNqelhFOE&t=4786s",
+            ""
+          ],
+          [
+            "Allen · locations for PT 304 and PT 697",
+            "https://oi-idb-static.uchicago.edu/multimedia/301963/PT%20I%20%28Introduction%29.pdf",
+            ""
+          ],
+          [
+            "Mercer · PT 697 §2175",
+            "https://www.bibliotecapleyades.net/egipto/pyramid_texts/pyt61.htm",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -335,6 +491,56 @@
           ]
         ],
         "minutes": 5
+      },
+      {
+        "id": "4.4",
+        "title": "Identify what made the pattern",
+        "minutes": 7,
+        "context": "A BassForge short pairs Lachlan Turczan’s light installation with an IBM microscope image. The artist’s water surface changes shape as music plays. IBM’s team used a microscope tip to distinguish chemical bonds. Engle sees a connection in the two shapes. Engle assigns the symmetry a value of 26.9 Hz at 0:39–0:54. The screenshot identifies a 2012 report on bond order. His reference to 2009 also has a source in IBM’s earlier atomic-resolution imaging work.",
+        "practice": "Pause the short at 0:13, 0:24 and 0:31. For each image, note what moved, what detected it and what the colors mean if the source says. Then open the eighth-hour Amduat lesson (4.2) and compare what its ancient text specifies about sound.",
+        "check": "Could you reconstruct a unique musical pitch for the Egyptian scene from these two pictures? What measurement is missing?",
+        "sources": [
+          [
+            "Short · visible artist credit",
+            "https://www.youtube.com/watch?v=HWy1e1Jd4hg&t=3s",
+            ""
+          ],
+          [
+            "Turczan · Wavespace materials and optics",
+            "https://www.lachlanturczan.com/works/wavespace/",
+            ""
+          ],
+          [
+            "IBM paper · measured bonds",
+            "https://research.ibm.com/publications/bond-order-discrimination-by-atomic-force-microscopy",
+            ""
+          ],
+          [
+            "Compilation · hear the full comparison",
+            "https://www.youtube.com/watch?v=Kxam-j7lHbg&t=1824s",
+            ""
+          ],
+          [
+            "Plate demonstration · a different physical mechanism",
+            "https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates",
+            ""
+          ],
+          [
+            "Engle’s 26.9 Hz claim",
+            "https://www.youtube.com/watch?v=HWy1e1Jd4hg&t=39s",
+            ""
+          ],
+          [
+            "Sara Gates · exact article on screen",
+            "https://www.huffpost.com/entry/single-molecule-images-ibm-chemical-bonds_n_1884818",
+            ""
+          ],
+          [
+            "IBM · earlier 2009 experiment",
+            "https://research.ibm.com/publications/the-chemical-structure-of-a-molecule-resolved-by-atomic-force-microscopy",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -376,7 +582,7 @@
         "id": "5.2",
         "title": "Change one part of the encounter",
         "context": "You now have three ways to work with a scene: its full image, the accompanying words, and the space in which you view it. Changing all three together makes it difficult to tell which mattered.",
-        "practice": "Keep the room, picture and viewing time similar. Read the translated request and view the image again. Compare your lists. Check each detail against the photograph. Mark anything suggested by the words that you cannot actually see.",
+        "practice": "Keep the room, picture and viewing time similar. Read the translated request and view the image again. Compare your lists. Check each detail against the photograph. Mark anything suggested by the words that you cannot actually see. In the short, first find Dalí’s bust and then identify the two people making its eyes. Use the duck–rabbit as a second check: state which contour must change meaning for the other animal to appear.",
         "check": "How might seeing the same image twice explain some of the change? What comparison would address that next time?",
         "sources": [
           [
@@ -397,6 +603,21 @@
           [
             "UNESCO/IAU · seasonal light at Abu Simbel",
             "https://whc.unesco.org/uploads/activities/documents/activity-631-1.pdf",
+            ""
+          ],
+          [
+            "Engle’s 15-second visual demonstration",
+            "https://www.youtube.com/watch?v=RP9b2TE3Bt8&t=0s",
+            ""
+          ],
+          [
+            "Salvador Dalí · catalogue raisonné, 1940 painting",
+            "https://catalogues.salvador-dali.org/catalogues/en/heritageobject/471-ab49/",
+            ""
+          ],
+          [
+            "1892 duck–rabbit drawing · Heidelberg facsimile, p. 147",
+            "https://digi.ub.uni-heidelberg.de/diglit/fb97/0147",
             ""
           ]
         ],
@@ -431,6 +652,71 @@
           ]
         ],
         "minutes": 5
+      },
+      {
+        "id": "5.4",
+        "title": "Distinguish a report from a test of hidden information",
+        "minutes": 8,
+        "context": "The Entangled trailers tell a fictional story. Article 3 on Hancock’s book site points to a prospective study by Pim van Lommel and a hidden-target study led by Sam Parnia. In the Strassman interview, Hancock reads a participant’s report of communication and asks what could explain it.",
+        "practice": "Choose one sentence from each kind of source. Label who experienced, imagined or measured what. For an ordinary visual exercise, have a friend choose one of four symbols privately while you view a wall photograph. Record one guess before the reveal. Repeat with shuffled choices if you want to compare results over time.",
+        "check": "Which parts of the record can another observer verify? How often would guessing alone match one of four equally likely symbols?",
+        "sources": [
+          [
+            "Novel · official reading sample",
+            "https://grahamhancock.com/entangled/sample-chapters/",
+            ""
+          ],
+          [
+            "Article 3 and its bibliography",
+            "https://grahamhancock.com/entangled/read-more/",
+            ""
+          ],
+          [
+            "Van Lommel et al. · prospective interviews",
+            "https://pubmed.ncbi.nlm.nih.gov/11755611/",
+            ""
+          ],
+          [
+            "Parnia et al. · AWARE",
+            "https://pubmed.ncbi.nlm.nih.gov/25301715/",
+            ""
+          ],
+          [
+            "Strassman interview · corrected sound",
+            "https://www.youtube.com/watch?v=lpT1vVyksWg&t=1195s",
+            ""
+          ],
+          [
+            "Study of subjective effects",
+            "https://pubmed.ncbi.nlm.nih.gov/8297217/",
+            ""
+          ],
+          [
+            "Strassman’s book cover on screen",
+            "https://www.youtube.com/watch?v=wZE_8baBBwQ&t=2680s",
+            ""
+          ],
+          [
+            "DMT and the Soul of Prophecy · publisher record and excerpt",
+            "https://www.simonandschuster.com/books/DMT-and-the-Soul-of-Prophecy/Rick-Strassman/9781594773426",
+            ""
+          ],
+          [
+            "Strassman on the Michigan finding · original recording",
+            "https://www.youtube.com/watch?v=wZE_8baBBwQ&t=1980s",
+            ""
+          ],
+          [
+            "Barker et al. · what was detected in 2013",
+            "https://pubmed.ncbi.nlm.nih.gov/23881860/",
+            ""
+          ],
+          [
+            "Dean et al. · later experimental result",
+            "https://www.nature.com/articles/s41598-019-45812-w",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -512,6 +798,37 @@
           ]
         ],
         "minutes": 8
+      },
+      {
+        "id": "6.4",
+        "title": "Receive the sign of life at the doorway of Isis",
+        "minutes": 6,
+        "context": "Hancock pairs Martina Hoffmann’s painting with a relief of Isis holding a sign toward Seti I. Figure 8 in the McClung Museum catalogue shows the same carved panel in a historical photograph by Zangaki. It locates the encounter at the doorway of the sanctuary of Isis in the temple at Abydos. The museum calls the sign a roqxute, an ankh flanked by a was-scepter, combining life and stability.",
+        "practice": "Start with figure 8 on printed page 11. Trace the gesture from the seated goddess to the standing king. Identify the ankh, blue crown and bird overhead. Compare the two small circular losses to the right of the king’s legs with the lecture slide. Only then look at the modern painting and write down one similarity and one difference. In Zangaki’s photograph, use the holes between and beside the figures and the loss at lower right to check that both pictures show the same panel.",
+        "check": "What identifies the exact wall even if you remove the lecture caption? Who offers the blessing and who receives it?",
+        "sources": [
+          [
+            "McClung Museum · doorway, fig. 8, printed p. 11",
+            "https://mcclungmuseum.utk.edu/wp-content/uploads/sites/78/2013/03/DriftingDownNile.pdf#page=6",
+            ""
+          ],
+          [
+            "Hancock’s side-by-side slide",
+            "https://www.youtube.com/watch?v=Y2PNqelhFOE&t=3738s",
+            ""
+          ],
+          [
+            "Martina Hoffmann · artist’s biography",
+            "https://www.martinahoffmann.com/biography",
+            ""
+          ],
+          [
+            "Zangaki photograph 616 · full-size historical image",
+            "https://commons.wikimedia.org/wiki/File:Zangaki._0616._Triomphant_Seti_les_ablimes_de_la_Roqxute.jpg",
+            "library/images/Zangaki-0616-Abydos-Isis-Seti.jpg"
+          ]
+        ],
+        "imageCredit": "Zangaki · nineteenth-century photograph · public domain"
       }
     ]
   },
@@ -603,6 +920,36 @@
           ]
         ],
         "minutes": 10
+      },
+      {
+        "id": "7.4",
+        "title": "Place the two figures of Maat",
+        "minutes": 6,
+        "context": "At Logan Hall, Hancock calls a large judgment relief a scene from a nobles’ tomb. The image on the screen matches the south wall of the southern chapel at Deir el-Medina’s Hathor temple. A male deceased stands between two Maats before the weighing.",
+        "practice": "Freeze the lecture at 1:04:45. Follow the procession from the left. Find the two feathers, the deceased, the scale and the assessors above. Compare the order with figure 4 of Christina Riggs’s study of the Soter family coffins. Write the image’s location on a card.",
+        "check": "How does learning that this was a temple chapel change your question about who could encounter this judgment image?",
+        "sources": [
+          [
+            "Lecture · two figures of Maat",
+            "https://www.youtube.com/watch?v=Y2PNqelhFOE&t=3885s",
+            ""
+          ],
+          [
+            "Published plan and scene description · figure 4",
+            "https://www.ifao.egnet.net/bifao/106/14",
+            ""
+          ],
+          [
+            "Hancock’s own illustrated book page",
+            "https://grahamhancock.com/heavens-mirror/",
+            ""
+          ],
+          [
+            "Hancock lists the four Egyptian text collections",
+            "https://www.youtube.com/watch?v=KKlfsXPuGwI&t=270s",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -672,6 +1019,16 @@
           [
             "Article visible in the search card · Human Origin Project",
             "https://medium.com/@humanoriginproject/the-ancient-astronomy-of-the-nabta-playa-egyptian-stone-circle-c8ecb2800223",
+            ""
+          ],
+          [
+            "Short · the solstice and Nedjmet",
+            "https://www.youtube.com/watch?v=k5gH_ThjkXo&t=21s",
+            ""
+          ],
+          [
+            "Malville and colleagues · Nabta measurements",
+            "https://www.nature.com/articles/33131",
             ""
           ]
         ]
@@ -775,6 +1132,46 @@
             "library/plates/BMSAES-15-Book-of-the-Dead.pdf"
           ]
         ]
+      },
+      {
+        "id": "8.5",
+        "title": "Read how an excavator arrived at “mysteries”",
+        "minutes": 9,
+        "context": "Luke Caverns quotes Strabo, Margaret Murray and Édouard Naville when he describes the Osireion. Strabo gives an ancient description of water and stone. Murray gives an eyewitness account of excavation as well as an argument about the building’s purpose. Naville explicitly identifies the monument with Strabo’s well.",
+        "practice": "Read Strabo 17.1.42 and sketch only what his description specifies. Open Murray’s plan and distinguish the underground hall from the decorated passages. Replay the video at 9:55 and underline the words that introduce her hypothesis. Finally compare the measured plan and wall copies in Frankfort.",
+        "check": "Which author saw which part of the monument? Where does a modern writer first supply the proposed role of initiates?",
+        "sources": [
+          [
+            "Caverns reads Murray on the mysteries",
+            "https://www.youtube.com/watch?v=_Mc0Q0ya7U0&t=595s",
+            ""
+          ],
+          [
+            "Strabo · Geography 17.1.42",
+            "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3*.html#1.42",
+            ""
+          ],
+          [
+            "Murray · The Osireion at Abydos",
+            "https://archive.org/details/osireionatabydos00murr",
+            ""
+          ],
+          [
+            "Frankfort · plates of the cenotaph",
+            "https://archive.org/details/MEEF39.2",
+            ""
+          ],
+          [
+            "Naville · illustrated 1914 report, PDF pp. 11–12",
+            "https://isida-project.org/jameswesterman/10499/1914_Report_003.pdf#page=11",
+            "library/plates/Naville-Great-Pool-1914.pdf"
+          ],
+          [
+            "Naville · French address to the Académie",
+            "https://www.persee.fr/doc/crai_0065-0536_1914_num_58_5_73444",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -820,7 +1217,7 @@
         "minutes": 8,
         "context": "In Seti I’s tomb KV17, side chamber Je, a rubric specifies speaking over the cow image. It locates the gods who support her, the stars on her body, Shu below and his name between his arms. Later directions identify a ritual speaker. A final passage associates priestly recitation with a future in the hereafter. The physical picture and its accompanying text let us test a reconstruction.",
         "practice": "Sketch a cow, Shu and the stars using only the text. Now open the publication image. Note one detail that your directions predict, one that your sketch missed, and one place where the edition leaves the wording uncertain. Use paper and ordinary pencil.",
-        "check": "Who performs the recitation, what is the promised outcome in the final passage, and which instructions concern the making of the image?",
+        "check": "Who performs the recitation, what is the promised outcome in the final passage, and which instructions concern the making of the image? If you compare this rubric with Strassman’s account of reading Hebrew aloud, identify what the Egyptian sentence explicitly asks the speaker to do and what Strassman infers about a reader’s experience.",
         "sources": [
           [
             "Budge · printed p. 29, rubric and placement of the figures",
@@ -840,6 +1237,16 @@
           [
             "Carter · earliest royal shrine witness, outer shrine 207",
             "https://tutankhamun.griffith.ox.ac.uk/object-records/207",
+            ""
+          ],
+          [
+            "Strassman’s comparison · original recording at 1:01:38",
+            "https://www.youtube.com/watch?v=wZE_8baBBwQ&t=3698s",
+            ""
+          ],
+          [
+            "Strassman · his interpretation of prophetic experience",
+            "https://www.simonandschuster.com/books/DMT-and-the-Soul-of-Prophecy/Rick-Strassman/9781594773426",
             ""
           ]
         ],
@@ -946,6 +1353,16 @@
             "Copenhagen · catalogue of manuscript witnesses",
             "https://pcarlsberg.ku.dk/publishedtexts/",
             ""
+          ],
+          [
+            "Hancock introduces the Hermetic lament",
+            "https://www.youtube.com/watch?v=3qhNFQ5JY0Q&t=435s",
+            ""
+          ],
+          [
+            "Asclepius · section 24",
+            "https://hermetic.net/texts/hermetica/asclepius24",
+            ""
           ]
         ]
       },
@@ -975,6 +1392,21 @@
           [
             "Hancock · the comparison and the translation he requested",
             "https://www.youtube.com/watch?v=GAccZ8eWhXo&t=1026s",
+            ""
+          ],
+          [
+            "Logan Hall · credits Louise Ellis-Barrett",
+            "https://www.youtube.com/watch?v=Y2PNqelhFOE&t=4739s",
+            ""
+          ],
+          [
+            "Budge · prose and plate for the fifth division",
+            "https://sacred-texts.com/book/the-book-of-am-tuat/shell/chapter-v-the-fifth-division-of-the-tuat-which-is-called-ament",
+            ""
+          ],
+          [
+            "Independent translation · V:413–414",
+            "https://livrepository.liverpool.ac.uk/3060589/1/200537903_Apr2019_edited_version.pdf",
             ""
           ]
         ],
@@ -1174,6 +1606,51 @@
           [
             "Museo Egizio · Cat. 1874",
             "https://collezionepapiri.museoegizio.it/en-GB/document/97/",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "9.12",
+        "title": "Distinguish a solar scarab from a beetle experiment",
+        "minutes": 7,
+        "context": "In one short Engle names Viktor Grebennikov and presents beetle wing covers as a source of levitation. His evidence on screen includes microscope images of a banana weevil and a materials paper. For the Egyptian comparison, Turin’s Cat. 1786 shows Khepri at the end of the twelfth hour of the Amduat.",
+        "practice": "Locate the beetle at the right of the Turin sheet and note what happens to the sun before dawn. Check the museum’s note on which portion of the papyrus has been lost. Then pause Engle’s short at 0:46 and 1:02. List what the micrograph, Grebennikov’s report and Egyptian drawing can each tell you.",
+        "check": "Which source actually mentions a platform? Which shows transformation into the morning sun? Is an instruction for a living reader present in either image?",
+        "sources": [
+          [
+            "Turin · Cat. 1786, twelfth hour",
+            "https://collezionepapiri.museoegizio.it/en-GB/document/347",
+            ""
+          ],
+          [
+            "Original short · named inventor on screen",
+            "https://www.youtube.com/watch?v=HShIrx6HLLk&t=62s",
+            ""
+          ],
+          [
+            "Weevil micrograph · figure 2",
+            "https://www.researchgate.net/figure/Scanning-electron-microscopic-image-of-elytra-of-Odoiporus-longicollis_fig2_361701647",
+            ""
+          ],
+          [
+            "Guo et al. · structural mechanics",
+            "https://doi.org/10.1007/s11434-014-0384-5",
+            ""
+          ],
+          [
+            "Grebennikov · My World, chapter V",
+            "https://derevenka.su/doc/Moy_mir_V_Grebennikov_1997_SKAN.pdf",
+            ""
+          ],
+          [
+            "Beetle flight · measured lift and drag",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3427496/",
+            ""
+          ],
+          [
+            "Page shown at 1:02 · New Energy Technologies, p. 58",
+            "https://www.faraday.ru/net22eng.pdf#page=58",
             ""
           ]
         ]

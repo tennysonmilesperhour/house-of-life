@@ -1,5 +1,7 @@
 # Collection coverage
 
+The [November 28 recording follow-up](recording-followup.md) covers all nine original caption gaps and the 313 previously screened recordings. It supersedes the recording-review counts below. The collection table is the original November 23 inventory.
+
 Research snapshot of November 23, 2026. Each row specifies the collection boundary used for the count. A record may describe a text, a view of an object, an entire room or one edition. Adding the rows together would exaggerate the number of independent sources.
 
 | Collection and unit | Where the inventory ended | What the guide can use |

@@ -1,5 +1,7 @@
 # Books you can read in full
 
+Two complete excavation reports now accompany the books. Read Naville’s 1914 English report for its plan and plates, then compare his account to the Académie in French. [Illustrated English report](../library/plates/Naville-Great-Pool-1914.pdf) · [French account](https://www.persee.fr/doc/crai_0065-0536_1914_num_58_5_73444) · [Abydos lesson](http://127.0.0.1:18765/?lesson=8.5)
+
 For an explicit initiation sequence, begin with Guilmot. For a shrine that appears in a BassForge video, begin with Zecchi. For a nineteenth-century author assigning initiatory powers to Egyptian imagery, read Farr and Wiedemann together. Each entry gives a place to begin inside the book. Modern publishers retain their rights to their editions.
 
 | Book | Where to begin | Full access |
@@ -37,4 +39,4 @@ Freddy Silva’s essay and filmed lecture give his living-resurrection argument 
 
 Manu Seyfzadeh’s complete paper translates the Edfu creation account. His companion essay on Hancock’s site places the passage and gives his proposed link to Plato. In his paper the presentation encompasses 43 columns, while the companion essay describes 42 contiguous columns. The printed Edfou VI page-and-line range is the better practical locator. [Full paper](https://doi.org/10.4236/ad.2024.122006) · [Essay and figures](https://grahamhancock.com/seyfzadehm1/)
 
-For the larger historical library, the [full-text inventory](../catalogues/full-texts.csv) pairs each local scan with searchable OCR. The [26-entry reading catalogue](../catalogues/public-reading-room.csv) also gives related sources for each entry.
+For the larger historical library, the [full-text inventory](../catalogues/full-texts.csv) pairs each local scan with searchable OCR. The [28-entry reading catalogue](../catalogues/public-reading-room.csv) also gives related sources for each entry.

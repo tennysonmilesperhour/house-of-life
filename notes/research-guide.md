@@ -1,6 +1,8 @@
 # Egyptian walls as guides to altered states
 
-A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Research through November 23, 2026. The companion scene catalogue ranks individual artworks within each research question.
+**November 28 recording review.** The new [wall-by-wall findings](recording-followup.md) identify the passage about speaking over the sky cow, the scene of Isis offering life to Seti, the two Maats in the Hathor chapel and the Dendera serpent in Engle’s television comparison. Each entry has a replay time, an object or wall locator, and a lesson.
+
+A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Initial inventory November 23, 2026, with source review updated November 28. The companion scene catalogue ranks individual artworks within each research question.
 
 **Start with the wall in Seti I’s tomb.** The [ranked passage guide](living-readers.md) gives the closest surviving ritual directions, the source trails from the videos, and the nine-phase course. [Open the digital guide](http://127.0.0.1:18765/) · [Read an Egyptian sentence](http://127.0.0.1:18765/corpus).
 

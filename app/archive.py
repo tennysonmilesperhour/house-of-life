@@ -49,6 +49,9 @@ def make_index():
     for r in records('caption-search-locators.csv'):
         title=video_titles.get(r['Video ID'],r['Video ID'])
         put(title+' · '+r['Term matched in caption'], r['Collection']+'. '+r['Search family']+'. This term occurs in the caption at '+r['Seconds']+' seconds. Replay the surrounding passage to establish what the speaker means.', 'Timed caption locator', r['Replay'], tier='locator')
+    for cue in records('recording-citation-cues.csv'):
+        put(cue['Cue']+' · '+cue['Title'],cue['Kind']+' in the caption window '+cue['Caption window start']+'–'+cue['Window end']+'. '+cue['Use'],
+            'Source name in a caption window',cue['Play window'],tier='locator')
     for r in records('description-destinations.csv'):
         title=r['Independent catalogue title'] or r['Page title or product locator'] or r['Printed outbound URL']
         put(title,r['What the link establishes']+' Cited in '+r['Number of citing uploads']+' upload descriptions. '+r['Retrieval status']+'.','Link in a video description',r['Catalogue or DOI'] or r['Printed outbound URL'],extra=' | '.join(r['Source uploads'].split(' | ')[:3]),tier='lead')
@@ -127,6 +130,11 @@ def context(q,mode,history):
              'letters to the dead':'Consulting ancestors through letters','clay taylor':'Clay Taylor and the optical analogy'}
     chosen=[title for name,title in anchors.items() if name in query.lower()]
     passage_topics=[
+        (r'26[.,]9\s*(?:hz|hertz)|(?:turczan|cymatics).*?(?:ibm|microscop)', 'Engle assigns 26.9 Hz to the visual symmetry'),
+        (r'(?:double|two)\s+maats?|(?:hancock|maat).*?(?:judg[em]*ent|scales|weighing)', 'The hall of Maat · correcting the slide location'),
+        (r'roxq?u?te|roqxute|(?:isis.*?seti|seti.*?isis)', 'Isis offers life to Seti at Abydos'),
+        (r'(?:cathode|dendera.*?(?:tube|serpent|bulb|crypt)|serpent.*?dendera)', 'Engle likens a Dendera motif to a cathode-ray tube'),
+        (r'ostrich|winding waterway', 'The ostrich at the Winding Waterway'),
         (r'nedjmet|(?:bassforge|engle|rogan|optical|sphere).*?(?:papyrus|sheet|optical|illustration)|papyrus.*?(?:bassforge|engle|rogan|optical)', 'Nedjmet and BassForge'),
         (r'osir(?:ei|i)on.*?(?:sound|acoustic|frequen|hertz|pitch|resonan)|(?:sound|acoustic|frequen|hertz|pitch|resonan).*?osir(?:ei|i)on', 'BassForge Osireion acoustic ranges'),
         (r'hancock.*?(?:great pyramid|kv34|thutmose)|(?:great pyramid|kv34|thutmose).*?hancock', 'Hancock names Thutmose III'),
