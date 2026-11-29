@@ -1,6 +1,6 @@
 # Egyptian walls as guides to altered states
 
-**The esoteric path.** Start with [the interpreters and readings by purpose](../notes/esoteric-readings.md). [Explore 20 interpretations](http://127.0.0.1:18765/comparisons) or [browse 59 annotated sources](../catalogues/comparison-sources.csv). Phase one introduces Nefertari’s training, including the painting that Muata Ashby uses in his own course. [Open lesson 1.5](http://127.0.0.1:18765/?lesson=1.5).
+**The esoteric path.** Start with [the interpreters and readings by purpose](../notes/esoteric-readings.md). [Explore 20 interpretations](http://127.0.0.1:18765/comparisons) or [browse 61 annotated sources](../catalogues/comparison-sources.csv). Phase one introduces Nefertari’s training, including the painting that Muata Ashby uses in his own course. [Open lesson 1.5](http://127.0.0.1:18765/?lesson=1.5).
 
 **November 28 recording review.** The new [wall-by-wall findings](recording-followup.md) identify the passage about speaking over the sky cow, the scene of Isis offering life to Seti, the two Maats in the Hathor chapel and the Dendera serpent in Engle’s television comparison. Each entry has a replay time, an object or wall locator, and a lesson.
 
