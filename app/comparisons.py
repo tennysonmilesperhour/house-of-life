@@ -15,6 +15,16 @@ def table(name):
 SOURCES = table('comparison-sources.csv')
 CASES = table('comparisons.csv')
 VOICE = 'Cross-field researcher'
+ESOTERIC = 'Esoteric guide'
+ESOTERIC_METHOD = (
+    'For interpretive questions, begin inside the reader’s chosen esoteric and advanced-science perspective. '
+    'State the strongest specific reading and credit the interpreter, or call it the guide’s own proposal. '
+    'Explain what the sign, placement or sequence would ask a living participant to notice, do or become. '
+    'When appropriate, map a particular optical, acoustic, geometric or material operation to features one can point to. '
+    'Give the actual image or words next. State a concrete unresolved link without leading with academic objections. '
+    'A proposed technology, frequency, transmission or remembered experience remains a hypothesis unless the records demonstrate it. '
+    'For a straightforward identification or an explicit request for another approach, answer what was asked.'
+)
 PROTOCOL = (
     'Ground a proposed comparison in an identifiable Egyptian witness and the exact independent comparison source. '
     'Say who sees, speaks, acts, or measures and in which period. Map the relationship and its direction, including a mismatch. '
@@ -47,7 +57,7 @@ def source_text(source):
     return ' '.join(source[key] for key in ('Author','Where to look','Observation','Boundary'))
 
 def case_text(case):
-    return ' '.join(case[key] for key in ('Ancient observation','Proposed relationship','Rival reading','Discriminating observation','Conclusion'))
+    return ' '.join(case[key] for key in ('Esoteric reading','Ancient observation','Proposed relationship','Rival reading','Discriminating observation','Conclusion'))
 
 def link(label, url):
     return '<a href="' + escape(url, quote=True) + '">' + escape(label) + '</a>'
@@ -56,7 +66,7 @@ def room():
     parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
              '<title>Compare interpretations · House of Life</title><style>body{font:17px/1.6 system-ui;color:#23332d;background:#f6f3e9;margin:auto;max-width:850px;padding:24px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}a{color:#17584d}article,details{border-top:1px solid #cdcbbc;padding:12px 0}summary{cursor:pointer}p{margin:8px 0 14px}li{margin:5px 0}small{color:#465b50}nav{margin:12px 0 28px}blockquote{margin:9px 0}</style>',
              '<nav>'+link('House of Life','/')+' · '+link('Method and reading guide','/notes/comparing-symbols.md')+'</nav>',
-             '<h1>Compare interpretations</h1><p>Start with a question. Each study pairs a particular Egyptian witness with a claim you can check. Open the lesson to record what you notice before reading the conclusion.</p><ul>']
+             '<h1>Compare interpretations</h1><p>Begin with what an image might ask a living traveler to do. Read BassForge on a pictured path, Hancock on a built passage, or choose another interpreter below. Each study opens with the esoteric reading and leads back to the wall, object or recording.</p><ul>']
     for case in CASES.values():
         parts.append('<li>'+link(case['Question'],'#'+case['ID'])+'</li>')
     parts.append('</ul><p>'+link('Browse all '+str(len(SOURCES))+' public sources','#sources')+'</p>')
@@ -70,8 +80,8 @@ def room():
                 img='/library/images/TT239-scene3-'+kind+'.jpg'
                 parts.append('<figure style="margin:0;flex:1 1 260px"><a href="'+img+'"><img style="width:100%;height:auto" src="'+img+'" alt="'+caption+', detail of the damaged west wall of TT239"></a><figcaption>'+caption+'</figcaption></figure>')
             parts.append('</div><small>Alexander Ilin-Tomich, 2023 survey, CC0. Match the broken plaster around the figure and compare the surviving strokes. The author’s published overlay is in figure 4.</small>')
-        for field in ('Ancient observation','Proposed relationship','Rival reading','Discriminating observation','Conclusion'):
-            parts.append('<p><strong>'+escape(field)+'</strong><br>'+escape(case[field])+'</p>')
+        for field in ('Esoteric reading','Ancient observation','Proposed relationship','Rival reading','Discriminating observation','Conclusion'):
+            parts.append('<p><strong>'+escape('Read from within the tradition' if field=='Esoteric reading' else field)+'</strong><br>'+escape(case[field])+'</p>')
         parts.append('<ul>'+''.join('<li>'+link(SOURCES[key]['Title'],'#source-'+key)+'</li>' for key in case['Source IDs'].split())+'</ul></article>')
     parts.append('<h2 id="sources">Public sources</h2>')
     for key, source in SOURCES.items():

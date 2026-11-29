@@ -6,10 +6,11 @@ import sqlite3
 import threading
 from pathlib import Path
 from urllib.parse import urlsplit
-from comparisons import CASES, SOURCES, VOICE, case_text, comparative, matching_cases, source_text
+from comparisons import CASES, SOURCES, VOICE, ESOTERIC, ESOTERIC_METHOD, case_text, comparative, matching_cases, source_text
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set("a an and the what which when why where who me my i is are of in to about at and an as with that tell give does how did please do can would have this there with it into what could from some should for like read best compare this those them way show your or that say said".split())
 MODES = {
+    ESOTERIC: ESOTERIC_METHOD,
     VOICE: 'Explore a possible cross-disciplinary interpretation. Attribute an original hypothesis to the guide and state what evidence would change it.',
     'Archivist': 'Speak as a present-day research librarian. Compare ancient testimony, independent research, and the claims of named modern authors.',
     'Temple scribe': 'Adopt the teaching manner of an imagined temple scribe. Attend to the maker, intended reader, object, and the words accompanying an action.',
@@ -105,9 +106,9 @@ def search(q,limit=8,tier=None):
     if tier:sql+=' AND tier=?';args.append(tier)
     sql+=' ORDER BY score LIMIT ?';args.append(limit)
     with LOCK:return [dict(r) for r in DB.execute(sql,args)]
-def comparison_records(case):
+def comparison_records(case, keys=None):
     result = []
-    sources = [SOURCES[key] for key in case['Source IDs'].split()]
+    sources = [SOURCES[key] for key in (case['Source IDs'].split() if keys is None else keys)]
     with LOCK:
         for source in sources:
             row = DB.execute("SELECT rowid AS id,* FROM docs WHERE tier='comparison-source' AND title=? AND url=?",
@@ -118,7 +119,7 @@ def comparison_records(case):
 
 def context(q,mode,history):
     query=q
-    if history and (len(terms(q))<=4 or (mode==VOICE and not matching_cases(q) and re.search(r'\b(observation|interpretation|evidence|change|rival|prediction)\b',q,re.I)) or re.search(r'\b(that|those|them|it|this|previous|second one)\b',q,re.I)):
+    if history and (len(terms(q))<=4 or (mode in (VOICE,ESOTERIC) and not matching_cases(q) and re.search(r'\b(observation|interpretation|evidence|change|rival|prediction)\b',q,re.I)) or re.search(r'\b(that|those|them|it|this|previous|second one)\b',q,re.I)):
         query+=' '+history[-1]['q']
     if mode=='Wisdom teacher' and not re.search('Nefertari|gate|resonan|BassForge',query,re.I):query+=' Ptahhotep'
     queries=[(query,'evidence',3),(query,'text',2),(query,'plate',1)]
@@ -180,6 +181,23 @@ def context(q,mode,history):
         result.insert(min(2,len(result)),spell_row)
     if not result:result=search(query,3,'lead')
     cases = matching_cases(query)
+    if mode == ESOTERIC:
+        # Give an explicitly requested speaker a place even when comparing several authors.
+        primary = []
+        for pattern, source in [(r'\b(?:bassforge|bass forge|base forge|engle)\b','bassforge'),
+                                (r'\bhancock\b','hancock')]:
+            if re.search(pattern,query,re.I):
+                primary.extend(comparison_records(CASES['waypoint'],[source]))
+        if not cases and not (chosen or panel or spell or cavern) and re.search(r'\b(waypoints?|astral|downloads?)\b',query,re.I):
+            cases = [CASES['waypoint']]
+        for case in cases:
+            keys = list(dict.fromkeys((case['Esoteric sources']+' '+case['Source IDs']).split()))
+            primary.extend(comparison_records(case,keys[:3] if len(cases)>1 else keys[:5]))
+        if primary:
+            # Keep exact wall and spell locators, and preserve other relevant ancient records.
+            locators = [r for r in result if r['tier']=='locator'][:2] if panel or spell or cavern else []
+            ordered = locators + primary + result
+            return list({r['id']:r for r in ordered}.values())[:8]
     # A named witness such as TT239 should be findable even when the reader asks in the ordinary guide voice.
     if cases and (comparative(q,mode) or not chosen and not (cavern or panel or spell)):
         paired = []

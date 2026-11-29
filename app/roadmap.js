@@ -32,6 +32,7 @@ function teach(id, message='') {
     card.append(element('small', 'Phase '+id.split('.')[0]+' · '+phase.title+' · about '+step.minutes+' minutes','kicker'),
                 element('h2',id+'  '+step.title),element('p',phase.aim));
     if (message) card.append(element('p', message, 'kicker'));
+    if(step.opening)card.append(element('p',step.opening));
     card.append(element('p',step.context));
     const firstImage = step.sources.find(s => s[2].endsWith('.jpg'));
     if (firstImage) {

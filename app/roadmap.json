@@ -1,7 +1,7 @@
 [
   {
-    "title": "Learn to look",
-    "aim": "Find your bearings in a tomb and learn the difference between a scene, a sign and a translation.",
+    "title": "Begin with a scene that can be used",
+    "aim": "Treat Nefertari’s encounters as lessons a living reader might rehearse. Follow her hands, her words and the direction she faces.",
     "steps": [
       {
         "id": "1.1",
@@ -46,7 +46,8 @@
             ""
           ]
         ],
-        "minutes": 3
+        "minutes": 3,
+        "opening": "What equipment would you need if this journey asked you to become a scribe? In the guide’s reading, Nefertari’s request for writing tools suggests that the traveler has something to learn and do."
       },
       {
         "id": "1.2",
@@ -137,12 +138,33 @@
             ""
           ]
         ]
+      },
+      {
+        "id": "1.5",
+        "title": "What is Isis teaching Nefertari by taking her hand?",
+        "opening": "For Muata Ashby, being led by Aset is an initiation into recognizing the higher self, which he calls Asar. Begin with the contact of the hands. The queen already knows how to walk. What does she receive by allowing herself to be led?",
+        "context": "On the vestibule’s north wall at QV66, Isis and Nefertari hold hands. Ashby’s fig. 15 and Turin photograph C01697 show the same two figures, dress borders and columns. The gesture can organize the learner’s role: first accept guidance, then direct one’s own gaze where the guide faces. This is our exercise inspired by Ashby.",
+        "practice": "Read Ashby p. 133, cover his interpretation and open C01697. Trace the hands and eyes, then inspect the adjoining scene. Which detail actually names the figure and which suggests the inward movement?",
+        "check": "The museum identifies Khepri on the adjoining wall. Ashby’s Asar describes the inner destination he assigns to the queen. The depicted sequence and the inward reading can be followed separately.",
+        "sources": [
+          [
+            "Aset takes Nefertary’s hand · Medtu Neter, lesson 13",
+            "https://www.asarucollege.org/wp-content/uploads/Book-Text-Introduction-to-Hieroglyphs-28-for-Booksurge-forKU-uns.pdf#page=134",
+            ""
+          ],
+          [
+            "Nefertari accompanied by Isis · QV66 scene 10",
+            "https://archiviofotografico.museoegizio.it/en/archive/theban-region/valley-of-the-queens/qv-66-tomb-of-nefertari/?photo=C01697",
+            "library/images/C01697.jpg"
+          ]
+        ],
+        "minutes": 7
       }
     ]
   },
   {
-    "title": "Approach a threshold",
-    "aim": "Reconstruct how figure, caption and position distinguish one portal from the next.",
+    "title": "Learn what admits the traveler",
+    "aim": "Approach a painted threshold as a sequence of recognitions, names and replies.",
     "steps": [
       {
         "id": "2.1",
@@ -162,7 +184,8 @@
             "library/images/C01619.jpg"
           ]
         ],
-        "minutes": 5
+        "minutes": 5,
+        "opening": "Imagine the first portal testing recognition. What changes when the traveler can identify the guardian? Read the names in sequence, in the spirit of BassForge’s navigation hypothesis."
       },
       {
         "id": "2.2",
@@ -299,12 +322,28 @@
           ]
         ],
         "imageCredit": "Lasse Jensen · CC BY 2.5"
+      },
+      {
+        "id": "2.6",
+        "title": "Can a temple staircase serve as a sequence for inner work?",
+        "opening": "Rosemary Clark treats the temple as an environment one enters in order to recover experience. Imagine the difference between studying a procession from a chair and following its direction one figure at a time.",
+        "context": "Clark’s public account places a photograph of Dendera’s western staircase alongside an explanation of her modern school. The guide proposes using the succession of figures along a wall to pace attention. Clark supplies the principle of entering a symbolic environment.",
+        "practice": "Track three changes in figure, gesture or object on the illustrated route. After looking away, describe them in order and mark anything you supplied from imagination.",
+        "check": "The figures can also organize a procession for multiple people. A modern inner walk can borrow that organization without proving ancient autobiographical memory retrieval.",
+        "sources": [
+          [
+            "Toward a Mastery of Sacred Science",
+            "https://www.templeharakhte.org/Praxis.html",
+            ""
+          ]
+        ],
+        "minutes": 7
       }
     ]
   },
   {
-    "title": "Follow the night journey",
-    "aim": "Learn to read an ordered composition and examine how it portrays a changing traveler.",
+    "title": "Travel through the hours",
+    "aim": "Follow changes in the traveler and in the sun, hour by hour.",
     "steps": [
       {
         "id": "3.1",
@@ -319,7 +358,8 @@
             ""
           ]
         ],
-        "minutes": 6
+        "minutes": 6,
+        "opening": "Hancock asks whether architecture could prepare a living participant for an experience of death. Try the fourth hour as an interior itinerary: trace the change of direction before trying to explain the zigzag."
       },
       {
         "id": "3.2",
@@ -415,12 +455,43 @@
             ""
           ]
         ]
+      },
+      {
+        "id": "3.5",
+        "title": "How does Alison Roberts read a night of solar transformation?",
+        "opening": "Alison Roberts reads the sun’s disappearance and re-formation as an alchemical operation. In the burial chamber of Ramesses VI she sees a way of thinking about how a thing can lose its visible form and become whole again.",
+        "context": "The Book of the Earth is painted in KV9. Roberts relates its solar imagery to the two suns of Zosimos. In her interview she also discusses growth through the hours of the Book of Day. Compare what happens to the solar figure at successive stages with what an alchemist describes as dissolution and recombination. State whether the proposed subject is a material, the sun or a person.",
+        "practice": "Draw a before-and-after pair using only what you can point to in the photograph. Read Escolano-Poveda on the late antique Egyptian setting of Zosimos, then ask which links depend specifically on KV9.",
+        "check": "An image of solar renewal can sustain an alchemical reading without the later author having seen this copy. Later Egyptian temple traditions offer other possible routes of transmission.",
+        "sources": [
+          [
+            "Hathor’s Alchemy · the two suns in Ramesses VI’s tomb",
+            "https://northgatepublishers.co.uk/",
+            ""
+          ],
+          [
+            "Book of the Earth · part A, KV9",
+            "https://commons.wikimedia.org/wiki/File:Book_of_earth_part_a(kv9).jpg",
+            ""
+          ],
+          [
+            "The Wisdom of Time and Transformation",
+            "https://besharamagazine.org/wp-content/uploads/2019/08/Beshara-Magazine-%E2%80%93-Hathor-PDF.pdf",
+            ""
+          ],
+          [
+            "Zosimos Aigyptiakos · Identifying the Imagery of the Visions",
+            "https://doi.org/10.20318/arys.2022.6793",
+            ""
+          ]
+        ],
+        "minutes": 7
       }
     ]
   },
   {
-    "title": "Listen to a sacred space",
-    "aim": "Compare three kinds of sound: human performance, a voice within a story, and a measurable room response.",
+    "title": "Listen for an instruction",
+    "aim": "Ask what a sound, a silence or a depicted interval asks a person to do.",
     "steps": [
       {
         "id": "4.1",
@@ -435,7 +506,8 @@
             "library/plates/Opet-festival-OIP112.pdf"
           ]
         ],
-        "minutes": 6
+        "minutes": 6,
+        "opening": "Imagine learning the pace of a procession from the positions of musicians and dancers. Which visible cues might let a second person join the movement?"
       },
       {
         "id": "4.2",
@@ -570,13 +642,62 @@
             ""
           ]
         ],
+        "minutes": 7,
+        "opening": "Treat the two walls as a conversation in sound and image. A reader standing between sistra and beer can move their attention across the room to complete an association that a single photograph leaves open. This is the guide’s experiential extension of Richter’s reading."
+      },
+      {
+        "id": "4.6",
+        "title": "Can a painted harp teach an interval?",
+        "opening": "Moustafa Gadalla proposes reading music through the hands of painted players. Instead of starting with a note name, find two fingers and follow each to a string. Could a musician use the relationship between them as an instruction?",
+        "context": "Two harpers from Ramesses III’s tomb are reproduced in Prisse’s plate. Gadalla discusses hand placement, fourths, fifths and octaves, and a conditional interpretation of a thirteen-string harp. A gesture could encode an interval while leaving the absolute pitch open. Gadalla also proposes that the 8:9 proportion at Luxor translates a musical relationship into architecture.",
+        "practice": "Sketch the contacted strings before assigning pitches. Try two tuning schemes on paper. Does the hand placement uniquely determine the interval, and what would a second independent depiction clarify?",
+        "check": "A formal pose can honor the act of playing. Even if two strings are identified, different tunings can yield different intervals. The harp and the room are separate examples.",
+        "sources": [
+          [
+            "An Overview of the Egyptian Musical Heritage",
+            "https://egyptianwisdomcenter.org/an-overview-of-the-egyptian-musical-heritage-2/",
+            ""
+          ],
+          [
+            "Harpers before deities · tomb of Ramesses III",
+            "https://commons.wikimedia.org/wiki/File:Harpers_(KV11).jpg",
+            "library/images/Prisse-Harpers-KV11.jpg"
+          ],
+          [
+            "Squaring the Circle · the manifestation of creation",
+            "https://egyptianwisdomcenter.org/squaring-the-circle-2/",
+            ""
+          ]
+        ],
+        "minutes": 7,
+        "imageCredit": "Émile Prisse d’Avennes, public domain"
+      },
+      {
+        "id": "4.7",
+        "title": "How did Dunn and Vawter turn an inward chant into sound?",
+        "opening": "Start with Dunn’s account of hearing an inward chant at Giza. Vawter describes shaping a remembered call into a response and then a dialogue. Their studio piece lets a listener hear what the collaborators chose to make of that experience.",
+        "context": "The 2016 recording re-creates an experience Dunn dated to 1999. Vawter identifies a synthetic choir and pitches selected in relation to a model of the King’s Chamber. For Dunn the pyramid’s form might organize vibration. For the composition the model shaped the sonic choices. A comparison with BassForge asks whether room, image or listener is doing the selecting.",
+        "practice": "Listen for the change from call to response, then mark which features Vawter says came from memory and which from modeling. Separately ask what a microphone measurement at a stated position would establish.",
+        "check": "A deliberately tuned recreation can match its model because the producers used the model while making it. Its agreement cannot independently verify the chamber’s ancient use.",
+        "sources": [
+          [
+            "The Giza Chant · listening notes and audio",
+            "https://gizapower.com/gizeh/2016/07/18/the-giza-chant/",
+            ""
+          ],
+          [
+            "Return to the Giza Power Plant",
+            "https://gizapower.com/gizeh/articles/return-to-the-giza-power-plant/",
+            ""
+          ]
+        ],
         "minutes": 7
       }
     ]
   },
   {
-    "title": "Build your own comparison",
-    "aim": "Use one scene to explore the waypoint hypothesis and document what your own observation can establish.",
+    "title": "Try the proposed operation",
+    "aim": "Give an esoteric reading a fair trial by specifying the image, the intended effect and what you would observe.",
     "steps": [
       {
         "id": "5.1",
@@ -616,7 +737,8 @@
             ""
           ]
         ],
-        "minutes": 5
+        "minutes": 5,
+        "opening": "Suppose a sign acts as an address. Decide beforehand what arriving there would mean to you: recalling a name, seeing an image more vividly or learning a fact you could not already know."
       },
       {
         "id": "5.2",
@@ -765,8 +887,19 @@
             "“Lord, Teach Us to Pray”: Prayer Practice Affects Cognitive Processing",
             "https://apexlab.uchicago.edu/docs/papers/LordTeachusPray.pdf",
             ""
+          ],
+          [
+            "BassForge on burial-wall navigation and downloads",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s",
+            ""
+          ],
+          [
+            "Hancock names Thutmose III’s tomb",
+            "https://www.youtube.com/watch?v=xc4B9PGnGtg&t=2020s",
+            ""
           ]
-        ]
+        ],
+        "opening": "In BassForge’s reading, the figures are addresses along a route. To know a figure’s name and where it belongs would give a traveler something to do on arriving there. Hancock approaches the architecture as a possible rehearsal of death during life. Read the ninth-hour rubric with those two ideas in mind."
       },
       {
         "id": "5.5",
@@ -801,7 +934,8 @@
             "library/plates/TT239-scene3-luminescence.tif"
           ]
         ],
-        "minutes": 7
+        "minutes": 7,
+        "opening": "Use this study to ask how a carrier and its message fit together. Pigment can preserve an unread name until the right illumination reveals it. This is the guide’s material analogy for decoding. The original subject of this wall is the tribute procession."
       },
       {
         "id": "5.6",
@@ -836,7 +970,8 @@
             ""
           ]
         ],
-        "minutes": 7
+        "minutes": 7,
+        "opening": "A ritualist who waters the grain makes the figure enact renewal. On this reading, a living participant learns something about Osiris by tending a body that visibly changes. Watch for the step when the material starts doing the teaching."
       },
       {
         "id": "5.7",
@@ -866,13 +1001,14 @@
             ""
           ]
         ],
-        "minutes": 7
+        "minutes": 7,
+        "opening": "Try reading the ceiling as a school for recognizing celestial time. On the water clock, ask what changes when the same sky vocabulary accompanies an object a person can actually read hour by hour."
       }
     ]
   },
   {
-    "title": "Walk through a temple encounter",
-    "aim": "Make a small physical reconstruction and keep a record of the choices you supplied.",
+    "title": "Enter the encounter",
+    "aim": "Follow the gestures that bring a traveler into relation with a shrine, deity or material object.",
     "steps": [
       {
         "id": "6.1",
@@ -907,7 +1043,8 @@
             "library/images/INV07_010.jpg"
           ]
         ],
-        "minutes": 6
+        "minutes": 6,
+        "opening": "Work outward from the instant the shrine door opens. If the rite taught a way of approaching a presence, which movement prepares the encounter and which movement completes it?"
       },
       {
         "id": "6.2",
@@ -935,9 +1072,15 @@
             "Reliefs and Inscriptions at Luxor Temple, vol. 1. The Festival Procession of Opet in the Colonnade Hall",
             "https://isac-assets.s3.amazonaws.com/isac-publications/oip112.pdf",
             "library/plates/Opet-festival-OIP112.pdf"
+          ],
+          [
+            "Squaring the Circle · the manifestation of creation",
+            "https://egyptianwisdomcenter.org/squaring-the-circle-2/",
+            ""
           ]
         ],
-        "minutes": 6
+        "minutes": 6,
+        "opening": "Begin with Schwaller’s premise that a person can walk through an image of the human body. Where on that body would the walk change character? Gadalla offers a different key at Luxor, a room proportion he equates with a musical interval."
       },
       {
         "id": "6.3",
@@ -1018,13 +1161,35 @@
             "library/plates/Ritner-Mechanics-of-Ancient-Egyptian-Magical-Practice.pdf"
           ]
         ],
+        "minutes": 7,
+        "opening": "Follow the imagined passage of efficacy from Horus to the carved words, across the stone and into water. The question for an esoteric reader is how the contact between them was meant to make a story present to a person in trouble."
+      },
+      {
+        "id": "6.6",
+        "title": "How does a statue become a partner in an inner encounter?",
+        "opening": "Nicki Scully invites the reader to approach Sekhmet as an agent of transformation. The lioness’s capacity to consume becomes the image through which a person imagines changing an unwanted pattern.",
+        "context": "Scully locates her guided encounter in Sekhmet’s chapel at Karnak. The field study distinguishes the statues and reconstructed settings within the Temple of Ptah. In this modern practice the figure, its enclosure and the imagined bodily action give a feeling a course to follow.",
+        "practice": "Locate the southern chapel in the reconstruction. Describe the statue and approach first; then name one change in a feeling or thought that belongs to the reader’s imagined visit.",
+        "check": "The author, the modern visitor and an ancient officiant occupy different positions. A present-day response cannot assign this precise exercise to ancient participants.",
+        "sources": [
+          [
+            "Sekhmet · Transformation in the Belly of the Goddess",
+            "https://www.simonandschuster.com/books/Sekhmet/Nicki-Scully/9781591432074",
+            ""
+          ],
+          [
+            "Re-contextualizing the standing Sekhmet statues in the Temple of Ptah at Karnak",
+            "https://iris.polito.it/retrieve/7e723d8d-ae4d-458a-b532-f220206b1b5d/1174-4615-1-PB.pdf",
+            ""
+          ]
+        ],
         "minutes": 7
       }
     ]
   },
   {
-    "title": "Read the same image in different settings",
-    "aim": "Follow three comparisons in which the place, speaker or medium changes the meaning of an image.",
+    "title": "Carry the image between settings",
+    "aim": "Explore how one symbolic landscape changes when the speaker, place or purpose changes.",
     "steps": [
       {
         "id": "7.1",
@@ -1049,7 +1214,8 @@
             "library/plates/Medinet-Habu-OIP84.pdf"
           ]
         ],
-        "minutes": 8
+        "minutes": 8,
+        "opening": "Enter the Field of Reeds from the viewpoint of the person working the soil. Ask what kind of life is being rehearsed by doing this work in a painted country."
       },
       {
         "id": "7.2",
@@ -1169,13 +1335,14 @@
             ""
           ]
         ],
-        "minutes": 7
+        "minutes": 7,
+        "opening": "Read the Hermetic teacher’s pauses, words and embrace as a sequence for the pupil. The text gives the pupil a voice, so you can trace how the pupil’s description of experience changes as the sequence unfolds."
       }
     ]
   },
   {
-    "title": "Follow a claim back to the wall",
-    "aim": "Use a video, an image and an independent record to decide which part of a claim each source supports.",
+    "title": "Follow the interpreters to their sources",
+    "aim": "Start from an interpreter’s proposed operation, then find the precise image on which it depends.",
     "steps": [
       {
         "id": "8.1",
@@ -1251,7 +1418,8 @@
             "https://www.nature.com/articles/33131",
             ""
           ]
-        ]
+        ],
+        "opening": "For BassForge, the winding path and disk invite you to think like someone following light through a sphere. Start at the scarab. Which line would be the path, which form would redirect it, and what job would the towing figures have in that reading?"
       },
       {
         "id": "8.2",
@@ -1336,7 +1504,8 @@
             "https://www.youtube.com/watch?v=yUtdju4b0YA&t=254s",
             ""
           ]
-        ]
+        ],
+        "opening": "Hancock proposes that someone living could rehearse a journey usually described for the dead. In the fourth hour at KV34 a painted passage meets a physical doorway. Ask what the traveler would have to recognize before stepping across."
       },
       {
         "id": "8.4",
@@ -1407,12 +1576,28 @@
             ""
           ]
         ]
+      },
+      {
+        "id": "8.6",
+        "title": "How did an alchemist read a pharaonic image as a sequence of operations?",
+        "opening": "Read with the medieval alchemist first: birds of different colors can mark stages of a transforming substance. The manuscript lets you inspect a reader giving precise operational meanings to signs inherited from Egypt.",
+        "context": "A later copy of al-ʿIrāqī’s Book of the Seven Climes places a pharaonic-looking design below a furnace scene. Winand reproduces fol. 50v and discusses the recognizable royal stela elements and Arabic labels. The signs have two histories: the royal image they preserve and the alchemical operations assigned by later readers. Here the esoteric reinterpretation is itself a historical artifact.",
+        "practice": "Trace one bird and one surviving royal element on fig. 15. Use Winand’s preceding page to determine which details identify a king and which derive their meaning from the Arabic reading.",
+        "check": "The date of the pharaonic design and the age of an alchemical caption differ. Either could be established without assuming the original stela encoded the later color sequence.",
+        "sources": [
+          [
+            "Book of the Seven Climes · a pharaonic design reread alchemically",
+            "https://orbi.uliege.be/bitstream/2268/268347/1/Winand%20Les%20hi%C3%A9roglyphes%20avant%20Champollion%20Moyen%20Age.pdf#page=23",
+            ""
+          ]
+        ],
+        "minutes": 7
       }
     ]
   },
   {
-    "title": "Who could use the images in life?",
-    "aim": "Follow a living king, a ritual speaker and a scribal pupil through the surviving evidence. Test modern readings against individual walls and manuscripts.",
+    "title": "Listen to voices that address the living",
+    "aim": "Seek the ancient place where a speaker gives an instruction, the reader acts, or the initiate answers.",
     "steps": [
       {
         "id": "9.1",
@@ -1444,7 +1629,8 @@
             "4VLZLA44UVGJZN22WIWP774LOQ",
             "tlaIBUBdwfzHDy5y0fUrZ8UX8wleCQ"
           ]
-        ]
+        ],
+        "opening": "Hear the king’s account as someone recalling a transformation. On this reading, the movement from selection to ascent gives the listener a sequence to imagine. Who in the text actually experienced it?"
       },
       {
         "id": "9.2",
@@ -1574,7 +1760,8 @@
             "JZHLPWBJRFEGBJHT4TOLE3RVIQ",
             "tlaIBUBdWENsWrDQk9xuc3I5qrYvDo"
           ]
-        ]
+        ],
+        "opening": "Imagine the funeral rite as a second birth in which capacities return in an order. Roth’s hypothesis gives this idea a specific point of contact with the larger ritual equipment. Find the particular tool in Ay’s hand before assigning it a place in the sequence."
       },
       {
         "id": "9.4",
@@ -1912,8 +2099,19 @@
             "Stellar performance: mechanisms underlying Milky Way orientation in dung beetles",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC5312028/",
             ""
+          ],
+          [
+            "BassForge on burial-wall navigation and downloads",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s",
+            ""
+          ],
+          [
+            "Amduat papyrus, Cat. 1786",
+            "https://collezionepapiri.museoegizio.it/en-GB/document/347/?textType=amduat",
+            ""
           ]
-        ]
+        ],
+        "opening": "Read the scarab as a guide to the moment darkness turns into movement. BassForge’s broader optical approach invites a question about what directional information a living beetle takes from light. The ancient image and the insect experiment give different parts of that question."
       },
       {
         "id": "9.13",
@@ -1938,7 +2136,8 @@
             ""
           ]
         ],
-        "minutes": 7
+        "minutes": 7,
+        "opening": "Naydler asks you to hear “awaken” as something a living king might undergo. Picture the instruction being addressed to a person in the chamber. What sort of change in that person would make rising an apt description?"
       }
     ]
   }

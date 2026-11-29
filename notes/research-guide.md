@@ -1,12 +1,12 @@
 # Egyptian walls as guides to altered states
 
-**Cross-disciplinary guide.** [Read the method and researcher profiles](../notes/comparing-symbols.md), [inspect eleven worked comparisons](http://127.0.0.1:18765/comparisons), or [browse 41 public sources](../catalogues/comparison-sources.csv). Seven new lessons connect the wall or object to a question you can investigate. Start with the recovered TT239 caption in [lesson 5.5](http://127.0.0.1:18765/?lesson=5.5).
+**The esoteric path.** Start with [the interpreters and readings by purpose](../notes/esoteric-readings.md). [Explore 20 interpretations](http://127.0.0.1:18765/comparisons) or [browse 59 annotated sources](../catalogues/comparison-sources.csv). Phase one introduces Nefertari’s training, including the painting that Muata Ashby uses in his own course. [Open lesson 1.5](http://127.0.0.1:18765/?lesson=1.5).
 
 **November 28 recording review.** The new [wall-by-wall findings](recording-followup.md) identify the passage about speaking over the sky cow, the scene of Isis offering life to Seti, the two Maats in the Hathor chapel and the Dendera serpent in Engle’s television comparison. Each entry has a replay time, an object or wall locator, and a lesson.
 
-A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Initial inventory November 23, 2026, with source review updated November 28. The companion scene catalogue ranks individual artworks within each research question.
+A source guide to Tyler Engle (BassForge), Graham Hancock, their influences, and the ancient scenes most relevant to their claims. Initial inventory November 23, 2026, with recording review updated November 28 and esoteric readings updated November 29. The companion scene catalogue ranks individual artworks within each research question.
 
-**Start with the wall in Seti I’s tomb.** The [ranked passage guide](living-readers.md) gives the closest surviving ritual directions, the source trails from the videos, and the nine-phase course. [Open the digital guide](http://127.0.0.1:18765/) · [Read an Egyptian sentence](http://127.0.0.1:18765/corpus).
+**For a wall that directly addresses a ritual participant, explore Seti I’s tomb.** The [ranked passage guide](living-readers.md) gives the closest surviving ritual directions, the source trails from the videos, and the nine-phase course. [Open the digital guide](http://127.0.0.1:18765/) · [Read an Egyptian sentence](http://127.0.0.1:18765/corpus).
 
 ## Choose a first session
 
