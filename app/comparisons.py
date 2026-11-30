@@ -53,6 +53,13 @@ def matching_cases(question):
                 weight += 6
             elif weight:
                 weight += 10
+        if case['ID'].startswith('daily-'):
+            if any(phrase.startswith('day ') and ' '+phrase+' ' in query for phrase in case['Search phrases'].split('|')):
+                weight += 25
+            elif weight and matias:
+                weight += 10
+            elif case['ID'] == 'daily-edfu' and ' edfu ' in query and matias and re.search(r'hancock|bass ?forge',query):
+                weight += 20
         if normalized(case['Question']) in query:
             weight += 8
         if weight:
@@ -89,6 +96,12 @@ def room():
                 img='/library/images/TT239-scene3-'+kind+'.jpg'
                 parts.append('<figure style="margin:0;flex:1 1 260px"><a href="'+img+'"><img style="width:100%;height:auto" src="'+img+'" alt="'+caption+', detail of the damaged west wall of TT239"></a><figcaption>'+caption+'</figcaption></figure>')
             parts.append('</div><small>Alexander Ilin-Tomich, 2023 survey, CC0. Match the broken plaster around the figure and compare the surviving strokes. The author’s published overlay is in figure 4.</small>')
+        if case['ID']=='daily-pour':
+            photo=SOURCES['dycornice']
+            href='/'+photo['Local file']
+            parts.append('<figure><a href="'+href+'"><img width="500" style="max-width:100%;height:auto" src="'+href+
+                         '" alt="Philae cornice fragment with Thoth pouring over the king"></a><figcaption>'+
+                         link('Philae cornice, Metropolitan Museum of Art · public domain',photo['Read'])+'</figcaption></figure>')
         if case['ID'] in ('md-ears','md-calibrate'):
             photo = SOURCES['mdkphoto']
             href = '/' + photo['Local file']

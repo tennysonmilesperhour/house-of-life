@@ -348,6 +348,67 @@
           ]
         ],
         "minutes": 7
+      },
+      {
+        "id": "2.7",
+        "title": "How do De Stefano, BassForge and Hancock read the walls at Edfu?",
+        "opening": "De Stefano pauses at the back of the Horus temple and asks how a few marks can hold an elaborate account. For him, learning to read starts with noticing the framework the visitor brings. BassForge moves from optics to the Edfu building texts and names a flood. Hancock reads the texts as a copy of earlier knowledge that survived catastrophe.",
+        "context": "On the inner face of the north enclosure wall, the uppermost register near the western corner contains a creation narrative. In the transcription it runs from Edfou VI 180, line 15 to 185, line 2. Seyfzadeh’s figure 6 isolates repeated forms of a verb of becoming. His figure 7 shows where to look. All three lead you to Edfu. The specific passage comes from the epigraphic edition and Seyfzadeh’s discussion of Kurth. De Stefano’s repeated feather and water examples are his entry into reading signs. He gives no column for them. Engle separately credits Mohamed Ibrahim in his interview. A visitor who knows the words can expand a compressed written account. A visitor primed by a modern narrative can also recognize the story they expect. The three accounts alone do not distinguish these processes. The original day 179 recording title pairs the ankles with DHu. The text gives no such sound value to the verb ḫpr (to become) in Seyfzadeh’s illustration.",
+        "practice": "Cover the translations in figure 6. Copy one recurring group twice and mark exactly what repeats. Write a one-sentence prediction of its role. Now read the supplied verb and the surrounding story. Mark which details you recovered from the signs and which entered only with the gloss.",
+        "check": "If the same sign recurs in another creation account, which part of your reading would you expect to travel with it?",
+        "sources": [
+          [
+            "Day 179 · Scheme",
+            "https://loriz.io/matias/scheme/",
+            ""
+          ],
+          [
+            "BassForge on the Edfu building texts",
+            "https://www.youtube.com/watch?v=fTdDq5Nb-Wg&t=70s",
+            ""
+          ],
+          [
+            "Hancock on a lost text at Edfu",
+            "https://www.youtube.com/watch?v=yUtdju4b0YA&t=80s",
+            ""
+          ],
+          [
+            "Engle names a guide in his Edfu account",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=7106s",
+            ""
+          ],
+          [
+            "Edfou VI · north enclosure inscription",
+            "https://archive.org/details/MMAF23",
+            ""
+          ],
+          [
+            "Creation story at Edfu · figure 7",
+            "https://grahamhancock.com/seyfzadehm1/",
+            ""
+          ],
+          [
+            "The mythological origin of the Egyptian temple · 1960 thesis",
+            "https://livrepository.liverpool.ac.uk/3167399/",
+            ""
+          ],
+          [
+            "Know yourself at Delphi · Protagoras 343b",
+            "https://adfonteslibrary.org/plato-3",
+            ""
+          ],
+          [
+            "Day 179 · DHu in the original title",
+            "https://www.youtube.com/watch?v=Q_Gi8GpZ7nQ",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=19",
+            ""
+          ]
+        ],
+        "minutes": 12
       }
     ]
   },
@@ -537,8 +598,8 @@
       {
         "id": "4.3",
         "title": "Compare the sound of two spaces",
-        "context": "Researchers at Dendera measured how sound changes after it is produced in different parts of Hathor’s temple. A room’s surfaces and shape affect the response. The measurements do not specify a pitch for inducing a vision.",
-        "practice": "Say the same short phrase at a comfortable volume in a furnished room and a more reflective room. Keep your distance from the nearest wall roughly similar. Listen to the end of the phrase. Write where the tail sounds longer, or record that you hear no difference.",
+        "context": "Researchers at Dendera measured how sound changes after it is produced in different parts of Hathor’s temple. A room’s surfaces and shape affect the response. The measurements do not specify a pitch for inducing a vision. In the November 24 Hearing dialogue the observer listens at a window facing the pyramid. The account lets you compare hearing a place through environmental sounds with measuring a room’s response.",
+        "practice": "Say the same short phrase at a comfortable volume in a furnished room and a more reflective room. Keep your distance from the nearest wall roughly similar. Listen to the end of the phrase. Write where the tail sounds longer, or record that you hear no difference. Sit quietly and identify three sounds with your eyes open. Close them briefly and write which source directions you can still locate.",
         "check": "What property of your rooms could explain the difference? What would you still need to know to recreate Dendera itself?",
         "sources": [
           [
@@ -569,6 +630,11 @@
           [
             "The source of the Schumann resonance slide · Raines",
             "https://ntrs.nasa.gov/api/citations/19810017132/downloads/19810017132.pdf#page=16",
+            ""
+          ],
+          [
+            "Day 113 · Hearing",
+            "https://loriz.io/matias/heraing/",
             ""
           ]
         ],
@@ -691,7 +757,7 @@
         "id": "4.7",
         "title": "How did Dunn and Vawter turn an inward chant into sound?",
         "opening": "Start with Dunn’s account of hearing an inward chant at Giza. Vawter describes shaping a remembered call into a response and then a dialogue. Their studio piece lets a listener hear what the collaborators chose to make of that experience.",
-        "context": "The 2016 recording re-creates an experience Dunn dated to 1999. Vawter identifies a synthetic choir and pitches selected in relation to a model of the King’s Chamber. For Dunn the pyramid’s form might organize vibration. For the composition the model shaped the sonic choices. A comparison with BassForge asks whether room, image or listener is doing the selecting.",
+        "context": "The 2016 recording re-creates an experience Dunn dated to 1999. Vawter identifies a synthetic choir and pitches selected in relation to a model of the King’s Chamber. For Dunn the pyramid’s form might organize vibration. For the composition the model shaped the sonic choices. A comparison with BassForge asks whether room, image or listener is doing the selecting. Day 43 provides a dated account of singing and exchanging a pendant at the sarcophagus. Compare his position with Dunn and Vawter’s listening account before combining their claims.",
         "practice": "Listen for the change from call to response, then mark which features Vawter says came from memory and which from modeling. Separately ask what a microphone measurement at a stated position would establish.",
         "check": "A deliberately tuned recreation can match its model because the producers used the model while making it. Its agreement cannot independently verify the chamber’s ancient use.",
         "sources": [
@@ -704,9 +770,60 @@
             "Return to the Giza Power Plant",
             "https://gizapower.com/gizeh/articles/return-to-the-giza-power-plant/",
             ""
+          ],
+          [
+            "Day 43 · Express",
+            "https://loriz.io/matias/express/",
+            ""
           ]
         ],
         "minutes": 7
+      },
+      {
+        "id": "4.8",
+        "title": "What did De Stefano’s group do at the Osireion on day 309?",
+        "opening": "De Stefano describes participants making two lines at the Osireion. They face one another and pass a crystal in a zigzag that he interprets as a connection between their higher hearts. He compares the arrangement with DNA. His spoken report also mentions the group singing.",
+        "context": "Photographs locate overlapping circles on pillars of the Osireion. The building, the marks on a pillar and the arrangement of people in the 2021 account can each be drawn separately. The photographs alone do not date the marks. BassForge reports acoustic ranges at locations on the plan. His sound survey and De Stefano’s account share a building. Neither speaker identifies the two-line practice as the source of those measurements. Day 239 explains why the place felt personal to De Stefano; day 220 explains how he builds a circle figure. A passed object and a shared line of sight give people a common sequence to follow in an ordinary room. Room acoustics could affect how a song carries, independently of the path taken by the object. The original recording title assigns Xü to that day. The group passage describes singing without identifying Xü as the group’s song.",
+        "practice": "On paper draw two facing rows of three dots. Replay 6:23–8:46 and trace the path you hear. Circle what the speaker actually specifies. On a fresh sheet copy one pillar detail, then compare both with the points on Engle’s plan. Keep each observation on the surface or in the space where it was made.",
+        "check": "Which feature would change if you performed the group arrangement in a room without pillar markings?",
+        "sources": [
+          [
+            "Osireion · two lines and the crystal",
+            "https://www.youtube.com/watch?v=cTfI4xTTW4w&t=383s",
+            ""
+          ],
+          [
+            "BassForge surveys sound at the Osireion",
+            "https://www.youtube.com/watch?v=Ol9r7YqRMPI&t=1693s",
+            ""
+          ],
+          [
+            "Osireion · photographs locating the overlapping circles",
+            "https://www.davidfurlong.co.uk/egypttour_osirion.html",
+            ""
+          ],
+          [
+            "Day 239 · Destination",
+            "https://loriz.io/matias/destination/",
+            ""
+          ],
+          [
+            "Day 220 · 0th Dimension",
+            "https://loriz.io/matias/0th-dimension/",
+            ""
+          ],
+          [
+            "Day 309 · Xü in the original title",
+            "https://www.youtube.com/watch?v=cTfI4xTTW4w",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=32",
+            ""
+          ]
+        ],
+        "minutes": 12
       }
     ]
   },
@@ -717,8 +834,8 @@
       {
         "id": "5.1",
         "title": "Choose what you want to observe",
-        "context": "BassForge proposes that burial-wall spells could guide an altered-state traveler toward knowledge. Nefertari’s encounter with Thoth provides a specific ancient comparison: she requests scribal equipment, and the text associates it with secrets.",
-        "practice": "Choose a modest question before viewing: “Will I recall more details after reading the translated request?” Write your prediction. View the image briefly, turn it over, and list the details you remember.",
+        "context": "BassForge proposes that burial-wall spells could guide an altered-state traveler toward knowledge. Nefertari’s encounter with Thoth provides a specific ancient comparison: she requests scribal equipment, and the text associates it with secrets. In Thoughts, a July 29 prelude, De Stefano invokes Plato’s cave. Its link on a remembered hypostyle hall leads to a Karnak article, while the narrative names the Sphinx. Retain both labels when testing what an illustration contributes. Days 119 and 120 return to Plato’s cave. On day 120 fear draws the prisoner back to familiar shadows. Compare Republic VII 519c–520e, where the obligation to return to the other prisoners gives the descent another purpose.",
+        "practice": "Choose a modest question before viewing: “Will I recall more details after reading the translated request?” Write your prediction. View the image briefly, turn it over, and list the details you remember. Use the movement of the observer in Republic VII to make a prediction about what changes when you change position.",
         "check": "What observation could turn out differently from your prediction?",
         "sources": [
           [
@@ -749,6 +866,21 @@
           [
             "The Method of Multiple Working Hypotheses",
             "https://webhome.auburn.edu/~tds0009/Articles/Chamberlain%201965.pdf",
+            ""
+          ],
+          [
+            "Plato’s cave · source named in Thoughts",
+            "https://commons.princeton.edu/eng574-s23/wp-content/uploads/sites/348/2023/02/Plato-Republic-excerpts-from-6-and-7.pdf",
+            ""
+          ],
+          [
+            "Day 119 · Shadows",
+            "https://loriz.io/matias/shadows/",
+            ""
+          ],
+          [
+            "Day 120 · Death",
+            "https://loriz.io/matias/shadows-d4wzp/",
             ""
           ]
         ],
@@ -1018,6 +1150,57 @@
         ],
         "minutes": 7,
         "opening": "Try reading the ceiling as a school for recognizing celestial time. On the water clock, ask what changes when the same sky vocabulary accompanies an object a person can actually read hour by hour."
+      },
+      {
+        "id": "5.8",
+        "title": "What does De Stefano see in the hands at the ends of Aten’s rays?",
+        "opening": "In Divine, De Stefano imagines a single source reaching the world through many forms. He uses the visible Aten and hidden Amun, then the hands at the ends of solar rays. In the recording he explains his idea with the many colors of white light.",
+        "context": "On the north wall of Penthu’s outer hall at Amarna, upper register, scenes 4–5, rays extend through the pictured temple portal. Berlin’s domestic altar ÄM 14145 shows hands reaching toward the royal family. The beneficiaries and setting are visible features of the composition. BassForge offers an optical reading of a different disk in Nedjmet’s papyrus. Place the papyrus beside the domestic altar, then look inside each disk and follow each outgoing line. Their shapes may suggest the same starting question while their actors and endpoints differ. A ruler receiving life from the Aten and a deceased woman’s solar rebirth already have different visual requirements. Demonstrating optical apparatus would require a correspondence that predicts these particular figures and relationships.",
+        "practice": "With the captions hidden, draw one disk and three lines from each image. Mark the last thing each line touches. Check the names and compare with the wall guide for Penthu. Give one interpretation of a line that hinges on its endpoint and one that hinges on the idea of light.",
+        "check": "Which part of the one-source reading still works at the portal, in the royal household and on the funerary papyrus?",
+        "sources": [
+          [
+            "Day 359 · Divine",
+            "https://loriz.io/matias/divine/",
+            ""
+          ],
+          [
+            "Aten, rays and color in the daily recording",
+            "https://www.youtube.com/watch?v=c_P4FNVas_w&t=4050s",
+            ""
+          ],
+          [
+            "BassForge compares the image with an optical sphere",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=5200s",
+            ""
+          ],
+          [
+            "Aten rays on Penthu’s north wall",
+            "https://www.amarnaproject.com/wp-content/uploads/Amarna-Guide-North-Tombs.pdf",
+            ""
+          ],
+          [
+            "Royal family under the Aten · ÄM 14145",
+            "https://search.smb.museum/object/obj-607132",
+            ""
+          ],
+          [
+            "Nedjmet sheet 3 · closing solar-rebirth scene",
+            "https://commons.wikimedia.org/wiki/File:Extracts_from_the_Book_of_Caverns_(9174910524).jpg",
+            "library/images/Nedjmet-EA10490-3.jpg"
+          ],
+          [
+            "Day 359 · Qü in the original title",
+            "https://www.youtube.com/watch?v=c_P4FNVas_w",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=37",
+            ""
+          ]
+        ],
+        "minutes": 12
       }
     ]
   },
@@ -1064,8 +1247,8 @@
       {
         "id": "6.2",
         "title": "Walk the rhythm of Luxor",
-        "context": "The Opet festival was a procession. The Colonnade Hall relief shows people acting together as a divine bark travels. A still photograph preserves their arrangement; walking introduces duration into your own encounter with it.",
-        "practice": "Choose a short clear route between two points in your room. Look at plate 25, then walk the route once quietly and once with an easy tapping pulse. At the end of each pass, recall a figure from the relief and describe its action. If seated, move a finger along the route on paper.",
+        "context": "The Opet festival was a procession. The Colonnade Hall relief shows people acting together as a divine bark travels. A still photograph preserves their arrangement; walking introduces duration into your own encounter with it. Day 288 explicitly names Vitruvius and Leonardo. Vitruvius I.3.2 gives three criteria for building and III.1 compares body and temple proportions. West and Schwaller’s Luxor reading brings a different proposal about a particular temple.",
+        "practice": "Choose a short clear route between two points in your room. Look at plate 25, then walk the route once quietly and once with an easy tapping pulse. At the end of each pass, recall a figure from the relief and describe its action. If seated, move a finger along the route on paper. Trace the actual Opet route on the Luxor plan before trying to overlay a body. See whether the drawing predicts a turning point you did not use to make it.",
         "check": "Did the pulse help you recall the figures, distract you or make little difference? Which elements of this small procession did you invent?",
         "sources": [
           [
@@ -1091,6 +1274,21 @@
           [
             "Squaring the Circle · the manifestation of creation",
             "https://egyptianwisdomcenter.org/squaring-the-circle-2/",
+            ""
+          ],
+          [
+            "Day 288 · Architecture",
+            "https://loriz.io/matias/architecture/",
+            ""
+          ],
+          [
+            "Ten Books on Architecture",
+            "https://en.wikisource.org/wiki/Ten_Books_on_Architecture",
+            "library/texts/Vitruvius-Morgan.txt"
+          ],
+          [
+            "Study of proportions of the human body",
+            "https://www.gallerieaccademia.it/opera/studio-di-proporzioni-del-corpo-noto-come-uomo-vitruviano/",
             ""
           ]
         ],
@@ -1199,6 +1397,43 @@
           ]
         ],
         "minutes": 7
+      },
+      {
+        "id": "6.7",
+        "title": "How does De Stefano read the two streams poured over the king?",
+        "opening": "De Stefano places the viewer in the king’s position between Horus and Thoth. Their two streams suggest a way of coordinating logical thought and imagination. His chosen picture makes a mental exercise possible before he assigns a word to either side.",
+        "context": "At Kom Ombo the southern hypostyle façade has a relief of the purification of the king. Sales prints the photograph and drawing in figures 7–8. Signs of life and dominion flow from vessels toward a single recipient. A Roman-period cornice block from Philae preserves Thoth, the king and part of a stream. Trace the direction of giving, first from the gods’ positions and then from the recipient’s. A modern contemplative exercise can use the same center and two sides. Day 81 leaves the identity of its own photograph open. The ancient image also expresses the gods’ purification and legitimation of a king. That explanation predicts royal identifiers and repeated gifts of life or dominion. The mental pairing comes from the modern dialogue.",
+        "practice": "Use the Kom Ombo drawing. Put a fingertip at each vessel and trace both streams until they reach the recipient. Name the signs you see. Now open the Philae photograph, cover the caption, and identify what survives before you sketch the other side. The day 81 recording is labeled SHa. If you wish, say that syllable once at a comfortable speaking volume, then trace the streams in silence. Record whether the spoken cue changed what you noticed.",
+        "check": "Which part of your experience required two complete sides, and which part did the surviving fragment already afford?",
+        "sources": [
+          [
+            "Day 81 · Logical and Illogical",
+            "https://loriz.io/matias/logical-and-illogical/",
+            ""
+          ],
+          [
+            "Royal purification at Kom Ombo · figures 7–8",
+            "https://aedeweb.com/wp-content/uploads/4-Political-ideas-expressed-by-visual-narratives_-the-case-of-the-Ptolemaic-egyptian-temples.pdf",
+            ""
+          ],
+          [
+            "Philae cornice fragment · royal purification",
+            "https://www.metmuseum.org/art/collection/search/547283",
+            "library/images/Philae-royal-purification.jpg"
+          ],
+          [
+            "Day 81 · SHa in the original title",
+            "https://www.youtube.com/watch?v=4qmOL38uWYU",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=10",
+            ""
+          ]
+        ],
+        "minutes": 12,
+        "imageCredit": "The Metropolitan Museum of Art, Rogers Fund, 1911 · Open Access"
       }
     ]
   },
@@ -1352,6 +1587,52 @@
         ],
         "minutes": 7,
         "opening": "Read the Hermetic teacher’s pauses, words and embrace as a sequence for the pupil. The text gives the pupil a voice, so you can trace how the pupil’s description of experience changes as the sequence unfolds."
+      },
+      {
+        "id": "7.6",
+        "title": "Who waits beside the balance in De Stefano’s Libra teaching?",
+        "opening": "In Libra De Stefano treats the judgment as a practice for someone alive. He asks whether belief and feeling are in balance. In the recording he names Sobek as the crocodile and describes the possibility of returning to life to try again. Hancock interprets the weighing as an accounting for one’s life.",
+        "context": "Hunefer’s papyrus shows the heart and feather with Ammit, the composite Devourer, beside the scales. The relief Hancock shows can be located on the south wall of the Hathor temple’s southern chapel at Deir el-Medina, scene 58. Its distinctive double Maat escort is particularly helpful for matching the image. De Stefano explicitly invokes the Book of the Dead. The Hunefer sheet gives an inspectable version of that tradition. Hancock’s slide supplies a second version on a temple wall. Their shared balance image leaves room for different identifications and consequences. The specific figures, captions and gestures communicate a judgment with a deceased individual as its subject. The modern participant’s comparison of beliefs with feelings comes from the spoken instruction.",
+        "practice": "Before reading the captions sketch the pans, the person attending the mechanism and the waiting animal. Give each a verb. Compare both witnesses. Then apply De Stefano’s question to a choice you made and note exactly where that change of subject entered.",
+        "check": "What does it change in your reading when the creature has a specific identity and the person being judged is someone else?",
+        "sources": [
+          [
+            "Day 192 · Libra",
+            "https://loriz.io/matias/libra/",
+            ""
+          ],
+          [
+            "De Stefano names Sobek at the balance",
+            "https://www.youtube.com/watch?v=plgJ72TP_hI&t=732s",
+            ""
+          ],
+          [
+            "Hancock presents the judgment scene",
+            "https://www.youtube.com/watch?v=Y2PNqelhFOE&t=3864s",
+            ""
+          ],
+          [
+            "Hunefer’s judgment · feather at the balance",
+            "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Booklet_Web.pdf",
+            ""
+          ],
+          [
+            "The judgment wall at Deir el-Medina",
+            "https://www.ifao.egnet.net/bifao/106/14/",
+            ""
+          ],
+          [
+            "Day 192 · PBae in the original title",
+            "https://www.youtube.com/watch?v=plgJ72TP_hI",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=21",
+            ""
+          ]
+        ],
+        "minutes": 12
       }
     ]
   },
@@ -1607,6 +1888,77 @@
           ]
         ],
         "minutes": 7
+      },
+      {
+        "id": "8.7",
+        "title": "Which text gives De Stefano’s seven principles of vibration and correspondence?",
+        "opening": "De Stefano opens the January sequence by crediting seven principles to the Emerald Tablets of Thoth. Over the next two days he moves from mental creation to correspondence and vibration. On the third day, he gives vibration a human scale through a traveler who climbs and returns to the village.",
+        "context": "The ninth hour of the Egyptian Amduat associates knowing names and positions with a benefit on earth. The text has identifiable figures to know and a named action for the knower. It supplies an Egyptian comparison for instruction through an image. Newton’s surviving English Emerald Table relates above and below. Chapter II of the 1908 Kybalion explicitly enumerates seven principles, including the three named here. The day’s blog supplies no edition, so the relationship to that book remains a textual comparison. BassForge’s proposed navigation gives the question of a reader using an ordered set of signs a modern application. A repeated word such as vibration can name a principle, a metaphor for a change in perspective, or a measured oscillation. Substituting one sense for another would make the physical claim impossible to check. Day 132 already connects the tablets with Thoth and turning lead into a precious mineral. It shows that the later sequence develops a theme established weeks earlier. The three dated recordings pair these successive ideas with LLa, LLae and LLe. These are daily syllables in De Stefano’s program.",
+        "practice": "Read the first three entries of the Kybalion list. Mark each term you can actually find in the English Emerald Table. Next, read the Amduat rubric and write its instruction as a verb and an object. Finally write down the extra observation a frequency-waypoint reading would predict.",
+        "check": "Could another reader reconstruct your proposed method from the Egyptian wording, or would they need one of the later texts?",
+        "sources": [
+          [
+            "Day 151 · Mentalism",
+            "https://loriz.io/matias/mentalism/",
+            ""
+          ],
+          [
+            "Day 152 · Correspondence",
+            "https://loriz.io/matias/correspondence/",
+            ""
+          ],
+          [
+            "Day 153 · Vibration",
+            "https://loriz.io/matias/vibration/",
+            ""
+          ],
+          [
+            "BassForge on burial-wall navigation and downloads",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s",
+            ""
+          ],
+          [
+            "The Emerald Table · Keynes MS 28",
+            "https://newton.dlib.indiana.edu/text/ALCH00017/normalized",
+            ""
+          ],
+          [
+            "The Kybalion · seven principles",
+            "https://mahabodhi.saranagamana.org/studies/texts/other/The%20Kybalion/index.html",
+            "library/texts/Kybalion-1908.txt"
+          ],
+          [
+            "Names, places and benefit on earth · ninth hour of the Amduat",
+            "https://archive.org/download/theegyptianheave01budgiala/theegyptianheave01budgiala.pdf#page=199",
+            "library/scans/theegyptianheave01budgiala.pdf"
+          ],
+          [
+            "Day 132 · Shine",
+            "https://loriz.io/matias/shine/",
+            ""
+          ],
+          [
+            "Day 151 · LLa in the original title",
+            "https://www.youtube.com/watch?v=EjPAcdyyQOk",
+            ""
+          ],
+          [
+            "Day 152 · LLae in the original title",
+            "https://www.youtube.com/watch?v=5j-tuT6o9go",
+            ""
+          ],
+          [
+            "Day 153 · LLe in the original title",
+            "https://www.youtube.com/watch?v=avQFDjRusG0",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=17",
+            ""
+          ]
+        ],
+        "minutes": 12
       }
     ]
   },
@@ -2164,8 +2516,8 @@
         "id": "10.1",
         "title": "How does Matías De Stefano read the Nile as a body?",
         "opening": "For De Stefano, traveling along the Nile means moving through a single body. He calls the river the spine of Osiris. A temple can then give a traveler a capacity to develop before the next stop.",
-        "context": "On a map, locate Aswan, Kom Ombo, Edfu, Luxor, Dendera, Abydos and Giza from south to north. His public series excerpt also names Abu Simbel in its origin story. He describes twelve bodily systems in his essay. In his Fire Group briefing he gives six individual stops different tasks. Those are two ways he organizes experience.",
-        "practice": "Draw a river with six stops. Return after each lesson and write one verb at that stop. Read the sequence aloud when you reach Abydos.",
+        "context": "On a map, locate Aswan, Kom Ombo, Edfu, Luxor, Dendera, Abydos and Giza from south to north. His public series excerpt also names Abu Simbel in its origin story. He describes twelve bodily systems in his essay. In his Fire Group briefing he gives six individual stops different tasks. Those are two ways he organizes experience. On May 21, 2021, day 291 names Abu Simbel, Philae, Kom Ombo, Edfu, Luxor, Karnak, Dendera, Abydos, Tell el-Amarna, Dahshur, Saqqara and Giza. He calls this a body of Ptah. On day 308 he uses an Osiris axis and vertebrae. Place a date and divine name beside each route. He likens the twelve territories to twelve biological systems. His introduction names Homer. In Odyssey IV Menelaus identifies Pharos offshore from Egypt. The ministry places the temple of the ka of Ptah at Memphis. The Homeric passage supplies no gloss corresponding to his full phrase.",
+        "practice": "Draw a river with six stops. Return after each lesson and write one verb at that stop. Read the sequence aloud when you reach Abydos. Trace the twelve places with your finger. Compare the action of the heart and tongue on the Shabaka Stone with the movement across sites that the modern route adds. Keep the list of sites and the list of systems in separate columns. Note which pairings the author actually states.",
         "check": "Which change would disappear if you treated the temples as six interchangeable waypoints?",
         "sources": [
           [
@@ -2201,6 +2553,31 @@
           [
             "Mati aquí en la Gota · the temple and the navigator",
             "https://www.yomati.red/post/mati-ahora-en-la-gota",
+            ""
+          ],
+          [
+            "Day 291 · Temple",
+            "https://loriz.io/matias/temple/",
+            ""
+          ],
+          [
+            "Karnak to Dendera · an axis of vertebrae",
+            "https://www.youtube.com/watch?v=KrEpFOFaem8&t=465s",
+            ""
+          ],
+          [
+            "Shabaka Stone · Ptah, heart and tongue",
+            "https://www.britishmuseum.org/sites/default/files/2022-11/Shabaka_Stone_transcript_Hieroglyphs_unlocking_ancient_Egypt_The_British_Musuem.pdf",
+            ""
+          ],
+          [
+            "Odyssey IV · Pharos and Egypt",
+            "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.perseus-eng4%3A4.351/",
+            ""
+          ],
+          [
+            "Memphis and the name of Ptah’s temple",
+            "https://egymonuments.gov.eg/world-heritage/memphis-and-its-necropolis",
             ""
           ]
         ],
@@ -2241,7 +2618,7 @@
         "id": "10.3",
         "title": "What does De Stefano ask you to find on Kom Ombo’s rear wall?",
         "opening": "At Kom Ombo, De Stefano asks listeners to find a center that can hold both darkness and light. Follow the paired eyes and ears until your gaze reaches the one recess between them.",
-        "context": "On the temple’s exterior rear axis, Sobek and Haroeris face each other across the central relief, de Morgan II, 938. The detail photograph shows an eye and an ear on each side of the niche. His recording moves from the mirrored building to this specific spot. He calls the figure meditative. Minas-Nerpel identifies a statuette of Maat in the false door and discusses the inscription about hearing prayers. In his essay on the drop, De Stefano describes Egyptian architecture as a way for visitors to recalibrate themselves. Read the Nile section, then listen for the moment he directs the group’s attention to this particular niche.",
+        "context": "On the temple’s exterior rear axis, Sobek and Haroeris face each other across the central relief, de Morgan II, 938. The detail photograph shows an eye and an ear on each side of the niche. His recording moves from the mirrored building to this specific spot. He calls the figure meditative. Minas-Nerpel identifies a statuette of Maat in the false door and discusses the inscription about hearing prayers. In his essay on the drop, De Stefano describes Egyptian architecture as a way for visitors to recalibrate themselves. Read the Nile section, then listen for the moment he directs the group’s attention to this particular niche. In day 111, Smelling, De Stefano associates Sobek with smell. On day 81 he reads a double stream as a union of faculties. Lesson 6.7 locates a royal purification on the southern hypostyle façade. The ear-and-eye niche in this lesson is at a different wall.",
         "practice": "Open the photograph before replaying 02:50–04:17. Cover one half and predict what you will find on the other. Uncover it, then use fig. 14 to place the detail between the two deities.",
         "check": "Can you point to what is doubled and what is single? What does the text about hearing add to the experience of looking?",
         "sources": [
@@ -2269,6 +2646,21 @@
             "Mati aquí en la Gota · the temple and the navigator",
             "https://www.yomati.red/post/mati-ahora-en-la-gota",
             ""
+          ],
+          [
+            "Day 111 · Smelling",
+            "https://loriz.io/matias/smelling/",
+            ""
+          ],
+          [
+            "Day 81 · Logical and Illogical",
+            "https://loriz.io/matias/logical-and-illogical/",
+            ""
+          ],
+          [
+            "Royal purification at Kom Ombo · figures 7–8",
+            "https://aedeweb.com/wp-content/uploads/4-Political-ideas-expressed-by-visual-narratives_-the-case-of-the-Ptolemaic-egyptian-temples.pdf",
+            ""
           ]
         ],
         "minutes": 10,
@@ -2278,8 +2670,8 @@
         "id": "10.4",
         "title": "How does the falcon at Edfu turn ego into a solar exercise?",
         "opening": "De Stefano reads Horus as a challenge about how to shine. His sun needs an inward pull to hold together even as it radiates outward. He asks how a person might have a center of their own without drawing everyone else into their orbit.",
-        "context": "At Edfu, granite falcons stand at the monumental entrance. Farther inside, a relief in the second hypostyle hall shows Horus traveling with Hathor. His Fire Group text locates the talk outside the entrance. Moving from one falcon to the bark with two deities is the guide’s comparison.",
-        "practice": "Look at a standing falcon, then find Horus in company on the bark. Write down one way a strong center could make room for another person.",
+        "context": "At Edfu, granite falcons stand at the monumental entrance. Farther inside, a relief in the second hypostyle hall shows Horus traveling with Hathor. His Fire Group text locates the talk outside the entrance. Moving from one falcon to the bark with two deities is the guide’s comparison. In his January 29, 2021 dialogue he describes reading signs at the back of Edfu. Lesson 2.7 compares it with BassForge, Hancock and one published inscription. The 2022 falcon teaching takes place at the entrance.",
+        "practice": "Look at a standing falcon, then find Horus in company on the bark. Write down one way a strong center could make room for another person. Mark the entrance and the enclosure on a sketch before comparing the two visits.",
         "check": "What changes when you shift from light as personal radiance to light as something another person receives?",
         "sources": [
           [
@@ -2296,6 +2688,16 @@
             "Overview of the temples along the Nile · Fire Group",
             "https://www.youtube.com/watch?v=eS4WLh_pkEg&t=17s",
             ""
+          ],
+          [
+            "Day 179 · Scheme",
+            "https://loriz.io/matias/scheme/",
+            ""
+          ],
+          [
+            "Creation story at Edfu · figure 7",
+            "https://grahamhancock.com/seyfzadehm1/",
+            ""
           ]
         ],
         "minutes": 8
@@ -2304,7 +2706,7 @@
         "id": "10.5",
         "title": "How would De Stefano walk through Karnak as a cell?",
         "opening": "De Stefano asks visitors to imagine becoming small enough to move as a cell through their own body. A doorway then raises a practical question about what may pass between one part and the next.",
-        "context": "In Karnak’s Great Hypostyle Hall a north–south cross-axis interrupts the rows beside the main processional nave. Its plan gives you a choice of routes. His briefing names Karnak and distinguishes it from Luxor Temple. The guide chose the crossing as a place to try his change of scale.",
+        "context": "In Karnak’s Great Hypostyle Hall a north–south cross-axis interrupts the rows beside the main processional nave. Its plan gives you a choice of routes. His briefing names Karnak and distinguishes it from Luxor Temple. The guide chose the crossing as a place to try his change of scale. On June 7, 2021, he reports visiting Karnak in the morning and Dendera later that day, and relates the Osiris axis to vertebrae. A later exercise assigns the traveler the role of a cell. The change in bodily scale changes the observer’s position.",
         "practice": "Trace the main axis on the plan. At the crossing, turn and imagine what you would carry to a neighboring part of an organism. Trace the same route as a whole human visitor.",
         "check": "Which difference between those two journeys depends on the building, and which depends on the scale you imagined?",
         "sources": [
@@ -2327,6 +2729,16 @@
             "Water and Fire itineraries · Egypt 2022",
             "https://sites.google.com/view/yosoy2022/home",
             ""
+          ],
+          [
+            "Karnak to Dendera · an axis of vertebrae",
+            "https://www.youtube.com/watch?v=KrEpFOFaem8&t=465s",
+            ""
+          ],
+          [
+            "Day 308 · Move - Fix",
+            "https://loriz.io/matias/move-fix/",
+            ""
           ]
         ],
         "minutes": 8
@@ -2335,8 +2747,8 @@
         "id": "10.6",
         "title": "What did De Stefano hear at Dendera when the constellations sang?",
         "opening": "De Stefano describes standing at the center while voices moved around him in groups associated with constellations. His Milky Way at Dendera is something a group makes audible together.",
-        "context": "The circular zodiac from a roof chapel of Osiris at Dendera survives as Louvre D 38. Look for the figures supporting its celestial field. The guide uses this ceiling as a visual counterpart for the event. The Water Group recording reports hearing the arrangement from its center.",
-        "practice": "Pick three figures at different positions in the circle. Tap once for each while following their positions with your gaze. Then reverse the order without changing the taps.",
+        "context": "The circular zodiac from a roof chapel of Osiris at Dendera survives as Louvre D 38. Look for the figures supporting its celestial field. The guide uses this ceiling as a visual counterpart for the event. The Water Group recording reports hearing the arrangement from its center. On day 199 he imagines the temple enclosing stars. On day 238 he describes seeing the sky depicted overhead and feeling small beside the architecture. Neither passage identifies that panel as the circular zodiac now in the Louvre.",
+        "practice": "Pick three figures at different positions in the circle. Tap once for each while following their positions with your gaze. Then reverse the order without changing the taps. First draw an enclosing room from a visitor’s position. Then draw the roof-chapel zodiac as seen from directly below.",
         "check": "What sense of movement did you supply? Which features would be needed to use the ceiling as a repeatable score?",
         "sources": [
           [
@@ -2353,6 +2765,16 @@
             "Water and Fire itineraries · Egypt 2022",
             "https://sites.google.com/view/yosoy2022/home",
             ""
+          ],
+          [
+            "Day 199 · Taurus",
+            "https://loriz.io/matias/taurus/",
+            ""
+          ],
+          [
+            "Day 238 · Humility",
+            "https://loriz.io/matias/humility/",
+            ""
           ]
         ],
         "minutes": 8
@@ -2361,8 +2783,8 @@
         "id": "10.7",
         "title": "Why does De Stefano call the Osireion the higher heart?",
         "opening": "At Abydos, De Stefano sees a pattern that can generate further life from within itself. He calls the Osireion the higher heart of his Nile route and connects its waters and circular geometry with gestation and birth.",
-        "context": "The Osireion is behind the temple of Seti I. Furlong’s annotated views locate overlapping circles on facing pillar surfaces. One image is enhanced. His essay brings tree, fruit, flower and seed into one family of ideas. It is the circle pattern that can be inspected in these photographs.",
-        "practice": "Use the original view alongside the enhanced image. Trace a surviving arc, mark where it breaks, then draw the next cell of the design in another color.",
+        "context": "The Osireion is behind the temple of Seti I. Furlong’s annotated views locate overlapping circles on facing pillar surfaces. One image is enhanced. His essay brings tree, fruit, flower and seed into one family of ideas. It is the circle pattern that can be inspected in these photographs. Day 239 recounts feeling at home on returning to the Osireion. In the original day 309 recording, 6:23–10:12, he describes a group weaving its own route with a crystal. Lesson 4.8 supplies a reconstruction on paper. Day 144 describes eighteen walkers and a nineteenth participant in the center. Day 220 uses eighteen plus one to build a geometric figure. Day 341 uses eighteen weeks in each half of a symbolic year. Day 343 explicitly turns away from explaining the geometry.",
+        "practice": "Use the original view alongside the enhanced image. Trace a surviving arc, mark where it breaks, then draw the next cell of the design in another color. Draw the same nineteen marks three times. Assign them people, circles and intervals in turn. Identify where a new meaning comes from a different daily text.",
         "check": "Which parts of the pattern were already there, which did you infer, and what might that distinction mean for something described as a download?",
         "sources": [
           [
@@ -2384,6 +2806,46 @@
             "Overview of the temples along the Nile · Fire Group",
             "https://www.youtube.com/watch?v=eS4WLh_pkEg&t=17s",
             ""
+          ],
+          [
+            "Day 239 · Destination",
+            "https://loriz.io/matias/destination/",
+            ""
+          ],
+          [
+            "Osireion · two lines and the crystal",
+            "https://www.youtube.com/watch?v=cTfI4xTTW4w&t=383s",
+            ""
+          ],
+          [
+            "Day 220 · 0th Dimension",
+            "https://loriz.io/matias/0th-dimension/",
+            ""
+          ],
+          [
+            "Day 144 · Europe",
+            "https://loriz.io/matias/europe/",
+            ""
+          ],
+          [
+            "Day 177 · Agriculture",
+            "https://loriz.io/matias/agriculture/",
+            ""
+          ],
+          [
+            "Day 217 · 7th Dimension",
+            "https://loriz.io/matias/7th-dimension/",
+            ""
+          ],
+          [
+            "Day 341 · Seed",
+            "https://loriz.io/matias/seed/",
+            ""
+          ],
+          [
+            "Day 343 · Flower",
+            "https://loriz.io/matias/flower/",
+            ""
           ]
         ],
         "minutes": 10
@@ -2392,8 +2854,8 @@
         "id": "10.8",
         "title": "What did the fifteen groups actually do in the King’s Chamber?",
         "opening": "For De Stefano’s 2022 participants, the chamber could work through sound, stone and the presence of other people. Group 11 was explicitly asked to remain in the body. That is especially valuable if you came looking for a practice of leaving it.",
-        "context": "The King’s Chamber is the upper chamber of Khufu’s pyramid. The dated records distinguish fifteen sessions in the same room. The archive includes recollections as well as transcriptions. Compare group 11’s attention to the weight of stone with group 15’s description of an unrehearsed sound. Both accounts can stand without turning them into a single script.",
-        "practice": "Read the opening page of groups 11 and 15. List a physical action, a felt effect and the writer’s interpretation for each. Consult another group before generalizing.",
+        "context": "The King’s Chamber is the upper chamber of Khufu’s pyramid. The dated records distinguish fifteen sessions in the same room. The archive includes recollections as well as transcriptions. Compare group 11’s attention to the weight of stone with group 15’s description of an unrehearsed sound. Both accounts can stand without turning them into a single script. Day 43 describes an earlier singing encounter, his position at the north end of the sarcophagus and an ankh given by another participant. Day 135 connects a group experience with six directions and an axis. Compare the date and first-person account with the separately recorded 2022 groups.",
+        "practice": "Read the opening page of groups 11 and 15. List a physical action, a felt effect and the writer’s interpretation for each. Consult another group before generalizing. Draw arrows for who sings, who listens and who gives in day 43. Compare with group 11’s instructions on stabilizing the body.",
         "check": "Which part could you repeat from the directions alone? Which would depend on what happened for that particular gathering?",
         "sources": [
           [
@@ -2430,6 +2892,16 @@
             "Mati now in the Atlas · Osiris, Orion and Isis",
             "https://www.soymati.red/en/post/mati-now-in-the-atlas",
             ""
+          ],
+          [
+            "Day 43 · Express",
+            "https://loriz.io/matias/express/",
+            ""
+          ],
+          [
+            "Day 135 · Links",
+            "https://loriz.io/matias/links/",
+            ""
           ]
         ],
         "minutes": 10
@@ -2438,7 +2910,7 @@
         "id": "10.9",
         "title": "What does a feather sound like in De Stefano’s own system?",
         "opening": "In his manual, De Stefano uses a feather to link truth and the voice. He assigns E to a feather and the throat, and I to feathers and a balance at the heart. The shift is from expressing truth to keeping an exchange in balance.",
-        "context": "On Hunefer’s judgment papyrus, Anubis oversees a scale with a heart on one side and Maat’s feather on the other. The museum identifies the scene and its roles. The manual supplies the vowel correspondences. The guide pairs it with this Egyptian image because the action of weighing survives in the composition. Try a second image from the wall of TT341. Here the curator identifies traces of Maat in human form on the scale. Which part of your reading survives this change?",
+        "context": "On Hunefer’s judgment papyrus, Anubis oversees a scale with a heart on one side and Maat’s feather on the other. The museum identifies the scene and its roles. The manual supplies the vowel correspondences. The guide pairs it with this Egyptian image because the action of weighing survives in the composition. Try a second image from the wall of TT341. Here the curator identifies traces of Maat in human form on the scale. Which part of your reading survives this change? Day 192 explicitly names the crocodile as Sobek. In Hunefer the named Devourer is Ammit. Lesson 7.6 follows the same judgment motif to the actual temple wall shown in Hancock’s lecture. Day 192’s recording is labeled PBae and third eye. The speaker discusses the balance in that recording. Neither label establishes an Egyptian pronunciation for the feather.",
         "practice": "Read p. 30 of the manual and draw both versions of the balance. Label what is being balanced in each. Optionally speak the two vowels in your ordinary voice.",
         "check": "What can you infer from placement alone about voice, truth or reciprocity? What depends on the author’s glossary?",
         "sources": [
@@ -2461,6 +2933,26 @@
             "Nakhtamun’s balance · TT341, Met 33.8.21",
             "https://www.metmuseum.org/art/collection/search/557830",
             ""
+          ],
+          [
+            "De Stefano names Sobek at the balance",
+            "https://www.youtube.com/watch?v=plgJ72TP_hI&t=732s",
+            ""
+          ],
+          [
+            "The judgment wall at Deir el-Medina",
+            "https://www.ifao.egnet.net/bifao/106/14/",
+            ""
+          ],
+          [
+            "Day 192 · PBae in the original title",
+            "https://www.youtube.com/watch?v=plgJ72TP_hI",
+            ""
+          ],
+          [
+            "Practice calendar · open this day’s page",
+            "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=21",
+            ""
           ]
         ],
         "minutes": 8
@@ -2469,7 +2961,7 @@
         "id": "10.10",
         "title": "Why does the direction of De Stefano’s Nile journey change?",
         "opening": "In the later Alkhemia project, De Stefano’s organization treats Egyptian temples as scattered parts of Osiris. To gather them is to imagine a divided body becoming whole. The direction and number of stops depend on which journey you are following.",
-        "context": "The Nigredo itinerary runs south from Giza to Aswan. Gaia describes a northward origin journey. The February–March 2022 Fire Group traveled from Philae toward Abydos. Alkhemia assigns Nigredo, Albedo, Citrinitas and Rubedo to 2026–29. The individual Albedo prospectus specifies July–August 2027 and includes Tel Amarna. His first-year retrospective compares Osiris’s division with the particles of an atom. He explicitly describes the chemical correspondences in his course as symbolic.",
+        "context": "The Nigredo itinerary runs south from Giza to Aswan. Gaia describes a northward origin journey. The February–March 2022 Fire Group traveled from Philae toward Abydos. Alkhemia assigns Nigredo, Albedo, Citrinitas and Rubedo to 2026–29. The individual Albedo prospectus specifies July–August 2027 and includes Tel Amarna. His first-year retrospective compares Osiris’s division with the particles of an atom. He explicitly describes the chemical correspondences in his course as symbolic. In the earlier day 291 dialogue, the traveler is asked to reverse direction along twelve sites named as Ptah’s body. Read its itinerary before comparing the later Osiris journeys.",
         "practice": "Draw two arrows on the same river. Use the 2022 accounts to label one and the dated Nigredo itinerary to label the other. At Philae, read rebirth first as an opening and then as an ending.",
         "check": "Which meanings change when you reverse the story even though the image and location stay fixed?",
         "sources": [
@@ -2501,6 +2993,11 @@
           [
             "El primer año de Alkhemia · Osiris and the atom",
             "https://www.yomati.red/post/2026-el-primer-a%C3%B1o-de-alkhemia",
+            ""
+          ],
+          [
+            "Day 291 · Temple",
+            "https://loriz.io/matias/temple/",
             ""
           ]
         ],

@@ -6,6 +6,7 @@ import sqlite3
 import threading
 from pathlib import Path
 from urllib.parse import urlsplit
+from daily import DAYS, named_days, record as daily_record
 from comparisons import CASES, SOURCES, VOICE, ESOTERIC, ESOTERIC_METHOD, case_text, comparative, matching_cases, source_text
 ROOT = Path(__file__).resolve().parents[1]
 STOP = set("a an and the what which when why where who me my i is are of in to about at and an as with that tell give does how did please do can would have this there with it into what could from some should for like read best compare this those them way show your or that say said".split())
@@ -26,6 +27,9 @@ def make_index():
     db.execute('CREATE VIRTUAL TABLE docs USING fts5(title, body, kind, url UNINDEXED, local UNINDEXED, extra UNINDEXED, tier UNINDEXED, tokenize="porter unicode61")')
     def put(title,body,kind,url,local='',extra='',tier='evidence'):
         db.execute('INSERT INTO docs VALUES(?,?,?,?,?,?,?)',(title,body,kind,url,local,extra,tier))
+    for day in DAYS.values():
+        r=daily_record(day)
+        put(r['title'],r['body'],r['kind'],r['url'],extra=r['extra'],tier='daily')
     for key, source in SOURCES.items():
         put(source['Title'], source_text(source), source['Discipline or witness'], source['Read'],
             source['Local file'], source['Related record'], tier='comparison-source')
@@ -70,7 +74,7 @@ def make_index():
         for start in range(0,len(lines),42):
             body=' '.join(' '.join(lines[start:start+48]).split())
             if len(body)<90:continue
-            put(r['Title']+' · lines '+str(start+1)+'–'+str(min(start+48,len(lines))),body,'Historical edition, OCR',r['Facsimile'],p,r.get('Local facsimile',''),tier='text')
+            put(r['Title']+' · lines '+str(start+1)+'–'+str(min(start+48,len(lines))),body,('Historical edition, OCR' if r.get('Local facsimile') else 'Historical text edition'),r['Facsimile'],p,r.get('Local facsimile',''),tier='text')
     for r in records('plate-editions.csv'):
         path=Path(r['Local file'])
         cache=ROOT/'.cache/pages'/(path.stem+'.jsonl')
@@ -188,6 +192,14 @@ def context(q,mode,history):
         result.insert(min(2,len(result)),spell_row)
     if not result:result=search(query,3,'lead')
     cases = matching_cases(query)
+    daily = [daily_record(row) for row in named_days(query)]
+    if daily or cases and cases[0]['ID'].startswith('daily-'):
+        if cases and cases[0]['ID'].startswith('daily-'):
+            daily.extend(comparison_records(cases[0]))
+        unique = {}
+        for item in daily+result:
+            unique.setdefault(item['url'],item)
+        return list(unique.values())[:10]
     if mode == ESOTERIC:
         # Give an explicitly requested speaker a place even when comparing several authors.
         primary = []

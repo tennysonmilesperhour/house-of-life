@@ -1,5 +1,7 @@
 # Books you can read in full
 
+Read [The Kybalion, chapter II](../library/texts/Kybalion-1908.txt) beside the first three January teachings, or [Vitruvius, books I and III](../library/texts/Vitruvius-Morgan.txt) beside day 288. Both are complete offline editions. [Daily source guide](yosoy-daily-teachings.md).
+
 For De Stefano, open [the 2018 manual](https://drive.google.com/file/d/14kmBGAw6iWd6eRFKY0-aGf-rD6hFPjba/view) at pp. 28–31 and [the event songbook](https://drive.google.com/file/d/1j_9jOHegMuIe0zl0GPnleUHebLl1QK2P/view) at pp. 2–5. Use [lesson 10.9](http://127.0.0.1:18765/?lesson=10.9) to compare the feather and the balance.
 
 For symbolic readings across fields, open [Naydler’s complete dissertation](../library/plates/Naydler-Mysticism-in-Ancient-Egypt.pdf), [Ritner’s complete book](../library/plates/Ritner-Mechanics-of-Ancient-Egyptian-Magical-Practice.pdf), [Richter’s Dendera dissertation](https://escholarship.org/uc/item/8np4d4hf), and [the late antique initiation dialogue with manuscript links](https://www.luminescence-llc.net/the-discourse-on-the-eighth-and-ninth). Ashby’s [complete illustrated hieroglyphs course](https://www.asarucollege.org/wp-content/uploads/Book-Text-Introduction-to-Hieroglyphs-28-for-Booksurge-forKU-uns.pdf#page=134) is part of the [35-title reading list](../catalogues/public-reading-room.csv). [How to compare them](comparing-symbols.md)

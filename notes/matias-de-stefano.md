@@ -1,5 +1,7 @@
 # Walk the Nile with Matías De Stefano
 
+[The 365 daily teachings and their sources](yosoy-daily-teachings.md) connect the dated practices to six lessons, beginning with [how the three interpreters read Edfu](http://127.0.0.1:18765/?lesson=2.7).
+
 De Stefano invites the traveler to experience the Nile as the spine of Osiris. Its temples become places to acquire different capacities. In the 2022 Fire Group briefing, the mother at Philae receives and gestates, Edfu asks how a person can shine, and life emerges at the Osireion. Carry one question between them: what can I do at this stop that I could not do at the previous one? [Enter the ten lessons](http://127.0.0.1:18765/?lesson=10.1) · [Hear the original briefing](https://www.youtube.com/watch?v=eS4WLh_pkEg&t=17s).
 
 ## Where to begin

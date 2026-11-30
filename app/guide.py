@@ -18,6 +18,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote, parse_qs
 from urllib import request
 from comparisons import CASES, VOICE, ESOTERIC, SOURCES, PROTOCOL, comparative, matching_cases, normalized, room
+from daily import lookup as daily_lookup, named_days, page as daily_page
 from corpus import page as corpus_page, passage_record
 from archive import ROOT, MODES, chamber_group_keys, context, focused_context, search, DB, LOCK, comparison_records
 ROADMAP=json.loads((ROOT/'app/roadmap.json').read_text())
@@ -53,6 +54,12 @@ def engine():
         except OSError:time.sleep(.25)
     stop();raise RuntimeError('The local model took too long to start.')
 def answer(q,mode,hist,focus=None,lesson_id=None):
+    days = named_days(q)
+    if len(days) == 1 and not focus and not lesson_id:
+        simple = normalized(q)
+        if re.fullmatch(r'(?:yo ?soy )?(?:day|dia) \d{1,3}', simple) or re.fullmatch(
+                r'(?:open|show me|take me to|look up|what was|what is|what did|what happened on|tell me about|what recording is available for|which syllable is used on|what is the syllable for) (?:yo ?soy )?day \d{1,3}(?: cover| about| teach| s teaching)?', simple):
+            return daily_lookup(days[0])
     refs=context(q,mode,hist)
     if isinstance(focus, str):
         _, witness, sentence = focus.split(':')
@@ -131,7 +138,7 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
             labels = ' '.join('['+str(i)+']' for i in range(1,min(3,len(citations))+1))
             message = (exact['Ancient observation']+' '+labels+'\n\n'+exact['Proposed relationship']+
                        '\n\n'+exact['Rival reading']+'\n\n'+exact['Discriminating observation']+'\n\n'+exact['Conclusion'])
-            if exact['Lesson'].startswith('10.'):
+            if exact['Lesson'].startswith('10.') or exact['ID'].startswith('daily-'):
                 witness_keys = [k for k in exact['Source IDs'].split() if k not in exact['Esoteric sources'].split()]
                 urls = {SOURCES[k]['Read'] for k in witness_keys}
                 locators = ' '.join(f'[{i}]' for i,r in enumerate(citations,1) if r['url'] in urls)
@@ -248,6 +255,10 @@ class Handler(BaseHTTPRequestHandler):
         if u.path=='/status':return self.json(200,{'app':'house-of-life','root':str(ROOT)})
         if u.path=='/':
             return self.send(200,(ROOT/'app/index.html').read_text().replace('__TOKEN__',TOKEN).replace('__ROADMAP_DATA__',json.dumps(ROADMAP)).replace('__COMPARISON_DATA__',json.dumps({k:c['Question'] for k,c in CASES.items()})).encode(),'text/html; charset=utf-8')
+        if u.path=='/daily':
+            qs=parse_qs(u.query)
+            return self.send(200,daily_page(qs.get('q',[''])[0][:200],qs.get('day',[''])[0][:8],
+                                            qs.get('selected',[''])[0]=='1').encode(),'text/html; charset=utf-8')
         if u.path=='/comparisons':
             return self.send(200,room().encode(),'text/html; charset=utf-8')
         if u.path=='/roadmap.js':return self.send(200,(ROOT/'app/roadmap.js').read_bytes(),'application/javascript; charset=utf-8')
