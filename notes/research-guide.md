@@ -4,7 +4,7 @@
 
 **Walk the Nile with Matías De Stefano.** Follow his instructions at [Kom Ombo’s rear relief](http://127.0.0.1:18765/?lesson=10.3), or take [the ten lessons in order](http://127.0.0.1:18765/?lesson=10.1). The [illustrated reading guide](matias-de-stefano.md) includes his manual, the event songbook, two Nile itineraries and the fifteen King’s Chamber accounts.
 
-**The esoteric path.** Start with [the interpreters and readings by purpose](../notes/esoteric-readings.md). [Explore 37 interpretations](http://127.0.0.1:18765/comparisons) or [browse 165 annotated sources](../catalogues/comparison-sources.csv). Phase one introduces Nefertari’s training, including the painting that Muata Ashby uses in his own course. [Open lesson 1.5](http://127.0.0.1:18765/?lesson=1.5).
+**The esoteric path.** Start with [the interpreters and readings by purpose](../notes/esoteric-readings.md). [Explore 37 interpretations](http://127.0.0.1:18765/comparisons) or [browse 166 annotated sources](../catalogues/comparison-sources.csv). Phase one introduces Nefertari’s training, including the painting that Muata Ashby uses in his own course. [Open lesson 1.5](http://127.0.0.1:18765/?lesson=1.5).
 
 **November 28 recording review.** The new [wall-by-wall findings](recording-followup.md) identify the passage about speaking over the sky cow, the scene of Isis offering life to Seti, the two Maats in the Hathor chapel and the Dendera serpent in Engle’s television comparison. Each entry has a replay time, an object or wall locator, and a lesson.
 

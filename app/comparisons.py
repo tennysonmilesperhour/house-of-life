@@ -97,6 +97,11 @@ def room():
                 parts.append('<figure style="margin:0;flex:1 1 260px"><a href="'+img+'"><img style="width:100%;height:auto" src="'+img+'" alt="'+caption+', detail of the damaged west wall of TT239"></a><figcaption>'+caption+'</figcaption></figure>')
             parts.append('</div><small>Alexander Ilin-Tomich, 2023 survey, CC0. Match the broken plaster around the figure and compare the surviving strokes. The author’s published overlay is in figure 4.</small>')
         if case['ID']=='daily-pour':
+            original=SOURCES['dymorgan']
+            href='/'+original['Local file']
+            parts.append('<figure style="margin:16px 0"><a href="'+href+'"><img style="display:block;max-width:72%;max-height:580px;margin:0 auto;transform:rotate(90deg)" src="'+href+
+                         '" alt="Scene 191 from the south façade at Kom Ombo, two gods pouring over the king with Sobek at the side"></a><figcaption>'+
+                         link('De Morgan and colleagues, 1895, p. 145 · public domain',original['Read'])+'</figcaption></figure>')
             photo=SOURCES['dycornice']
             href='/'+photo['Local file']
             parts.append('<figure><a href="'+href+'"><img width="500" style="max-width:100%;height:auto" src="'+href+
