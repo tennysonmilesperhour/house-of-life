@@ -98,6 +98,10 @@ function teach(id, message='') {
 const numbers={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,eleven:11,first:1,second:2,third:3,fourth:4,fifth:5,sixth:6,seventh:7,eighth:8,ninth:9,tenth:10,eleventh:11};
 function routeCommand(raw) {
     let q=raw.toLowerCase().trim().replace(/[.!?]+$/,'').replace(/sub[- ]phase/g,'subphase');
+    const routeName=q.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    if (/^(?:(?:please |take me (?:through|along|on) |guide me through |walk me through |follow |start |begin |open |the )+)(?:(?:matias(?: de e?stefano)?|de e?stefano)(?:['’]s)?(?: (?:nile|egyptian))? (?:path|route|course|journey)|nile (?:path|route|journey)(?: with matias(?: de e?stefano)?)?)$/.test(routeName)) {
+        teach('10.1');return true;
+    }
     q=q.replace(/\b(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh) (phase|subphase)\b/g,'$2 $1');
     q=q.replace(/\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh)\b/g,w=>numbers[w]);
     q=q.replace(/(\d) point (\d)/g,'$1.$2');

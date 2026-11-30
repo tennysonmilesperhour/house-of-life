@@ -1,5 +1,7 @@
 # How to read a symbol across disciplines
 
+**Walk the Nile with Matías De Stefano.** Follow his instructions at [Kom Ombo’s rear relief](http://127.0.0.1:18765/?lesson=10.3), or take [the ten lessons in order](http://127.0.0.1:18765/?lesson=10.1). The [illustrated reading guide](matias-de-stefano.md) includes his manual, the event songbook, two Nile itineraries and the fifteen King’s Chamber accounts.
+
 The esoteric path begins with [what a sign might enable a traveler to do](esoteric-readings.md). For a worked comparison involving a tangible natural process, consider the eastern Osiris courtyard on the roof at Dendera. The instructions ask people to shape a figure, water the grain in it and bury it. Here the plant does something essential to the rite. A reader can identify the material, the transformation, the people carrying it out and the religious meaning they gave it. The same question can be asked of a less familiar image: **what actually changes, for whom, and which part of that claim can we check?** [Cauville, pp. 23–36](https://www.persee.fr/doc/bsfe_0037-9379_1988_num_112_1_1807) · [Betrò, full article](https://doi.org/10.3390/rel15070813)
 
 [Explore the twenty comparisons in the guide](http://127.0.0.1:18765/comparisons) · [Open the annotated source list](../catalogues/comparison-sources.csv) · [Read the cases offline](../catalogues/comparisons.csv)

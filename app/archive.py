@@ -52,7 +52,7 @@ def make_index():
         put(r['Creator chapter label']+' · '+r['Video title'],r['Channel']+' chapter at '+r['Time in creator description']+'. Label and time are from the upload description.', 'Creator chapter locator',r['Timestamped video'],tier='locator')
     for r in records('public-reading-room.csv'):
         put(r['Book']+' · '+r['Author'],r['Approach']+'. '+r['Access']+'. '+r['Where to begin']+' See lesson '+r['Lesson']+'.',
-            'Free full text · reading guide',r['Read'],extra=r['Read alongside'],tier='reading')
+            'Public full text · reading guide',r['Read'],extra=r['Read alongside'],tier='reading')
     video_titles={r['Video ID']:r['Title'] for r in records('video-review-coverage.csv')}
     for r in records('video-source-index.csv'):
         put(r['Title'],r['Channel']+'. '+r['Recording review']+' Description topics: '+(r['Description topic matches'] or 'none of the selected terms')+'. Published '+r['Publication date']+'.', 'Channel bibliography',r['Video'],tier='lead')
@@ -116,6 +116,13 @@ def comparison_records(case, keys=None):
             if row:
                 result.append(dict(row))
     return result
+
+def chamber_group_keys(question):
+    """Return the Giza groups named by number in the current question, in reading order."""
+    lists = re.findall(r'\bgroups?\s+(\d{1,2}\b(?:\s*(?:,\s*(?:and\s+)?|and\s+|&\s*|versus\s+|vs\.?\s+)\d{1,2}\b)*)',
+                       question, re.I)
+    numbers = (int(n) for value in lists for n in re.findall(r'\d+',value))
+    return list(dict.fromkeys(f'mdg{n:02}' for n in numbers if 1 <= n <= 15))
 
 def context(q,mode,history):
     query=q
@@ -193,6 +200,11 @@ def context(q,mode,history):
         for case in cases:
             keys = list(dict.fromkeys((case['Esoteric sources']+' '+case['Source IDs']).split()))
             primary.extend(comparison_records(case,keys[:3] if len(cases)>1 else keys[:5]))
+        # The chamber groups supplied different accounts of the same room.
+        if re.search(r'king.s chamber|pyramid|giza|mat[ií]as|stefano|chamber groups?',query,re.I):
+            keys = chamber_group_keys(q)
+            if keys:
+                primary = comparison_records(CASES['md-chamber'],keys)+primary
         if primary:
             # Keep exact wall and spell locators, and preserve other relevant ancient records.
             locators = [r for r in result if r['tier']=='locator'][:2] if panel or spell or cavern else []

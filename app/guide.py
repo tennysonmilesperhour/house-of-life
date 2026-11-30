@@ -19,7 +19,7 @@ from urllib.parse import urlsplit, unquote, parse_qs
 from urllib import request
 from comparisons import CASES, VOICE, ESOTERIC, SOURCES, PROTOCOL, comparative, matching_cases, normalized, room
 from corpus import page as corpus_page, passage_record
-from archive import ROOT, MODES, context, focused_context, search, DB, LOCK, comparison_records
+from archive import ROOT, MODES, chamber_group_keys, context, focused_context, search, DB, LOCK, comparison_records
 ROADMAP=json.loads((ROOT/'app/roadmap.json').read_text())
 LESSONS={s['id']:s for p in ROADMAP for s in p['steps']}
 TOKEN=secrets.token_hex(24)
@@ -79,16 +79,21 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
                     'sources':[{k:r[k] for k in ('id','title','kind','body','url','extra','local')} for r in refs],'notice':None}
     if (mode==ESOTERIC or comparative(q,mode)) and (focus or lesson_id):
         case_query = q
-        if not matching_cases(q) and lesson_id and not focus:
+        if lesson_id and not focus and (not matching_cases(q) or lesson_id.startswith('10.') and matching_cases(q)[0]['ID']=='md-nile'):
             case_query = next((c['Question'] for c in CASES.values() if c['Lesson']==lesson_id),q)
         adjacent = [r for c in matching_cases(case_query) for r in comparison_records(c)]
-        known = {r['url'] for r in refs[:2]}
+        pinned = refs[:2]
+        if lesson_id == '10.8' and not focus:
+            keys = chamber_group_keys(q)
+            if keys:
+                pinned = refs[:1] + comparison_records(CASES['md-chamber'],keys)
+        known = {r['url'] for r in pinned}
         additions = []
         for item in adjacent:
             if item['url'] not in known:
                 additions.append(item)
                 known.add(item['url'])
-        refs = (refs[:2] + additions + [r for r in refs[2:] if r['url'] not in known])[:7]
+        refs = pinned + (additions + [r for r in refs[1:] if r['url'] not in known])[:max(0,7-len(pinned))]
     # The suggested follow-up compares two named figures. Preserve the distinction
     # between Ashby's inward destination and the identification of the adjoining painting.
     asks_about_hand = (lesson_id == '1.5' or re.search(r'\b(?:Ashby|Nefertari|Nefertary)\b',q,re.I))
@@ -113,6 +118,12 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
             labels = ' '.join('['+str(i)+']' for i in range(1,min(3,len(citations))+1))
             message = (exact['Ancient observation']+' '+labels+'\n\n'+exact['Proposed relationship']+
                        '\n\n'+exact['Rival reading']+'\n\n'+exact['Discriminating observation']+'\n\n'+exact['Conclusion'])
+            if exact['Lesson'].startswith('10.'):
+                witness_keys = [k for k in exact['Source IDs'].split() if k not in exact['Esoteric sources'].split()]
+                urls = {SOURCES[k]['Read'] for k in witness_keys}
+                locators = ' '.join(f'[{i}]' for i,r in enumerate(citations,1) if r['url'] in urls)
+                message = (exact['Ancient observation']+' '+locators+'\n\n'+exact['Proposed relationship']+'\n\n'
+                           +exact['Rival reading']+'\n\n'+exact['Discriminating observation']+'\n\n'+exact['Conclusion'])
             if mode == ESOTERIC:
                 opening_urls = {SOURCES[k]['Read'] for k in exact['Esoteric sources'].split()}
                 opening_cites = ' '.join('['+str(i)+']' for i,r in enumerate(citations,1) if r['url'] in opening_urls)

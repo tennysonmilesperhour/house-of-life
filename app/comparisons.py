@@ -40,10 +40,19 @@ def normalized(text):
 
 def matching_cases(question):
     query = ' ' + normalized(question) + ' '
+    matias = bool(re.search(r'\b(?:matias|mattias|de e?stefano)\b',query))
     scored = []
     for case in CASES.values():
         weight = sum(len(term.split()) + 1 for phrase in case['Search phrases'].split('|')
                      if (term := normalized(phrase)) and ' ' + term + ' ' in query)
+        if matias and case['ID'].startswith('md-'):
+            if case['ID']=='md-nile':
+                # A bare author name should not outrank a specific wall in the same question.
+                weight = 1 if not re.search(r'nile|river|spine|abu simbel|ater tumti',query) else max(4,weight)
+            elif case['ID']=='md-calibrate' and re.search(r'\b(?:frequenc\w*|resonan\w*|tuning|tune|calibrat\w*)\b',query):
+                weight += 6
+            elif weight:
+                weight += 10
         if normalized(case['Question']) in query:
             weight += 8
         if weight:
@@ -66,7 +75,7 @@ def room():
     parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',
              '<title>Compare interpretations · House of Life</title><style>body{font:17px/1.6 system-ui;color:#23332d;background:#f6f3e9;margin:auto;max-width:850px;padding:24px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.2}a{color:#17584d}article,details{border-top:1px solid #cdcbbc;padding:12px 0}summary{cursor:pointer}p{margin:8px 0 14px}li{margin:5px 0}small{color:#465b50}nav{margin:12px 0 28px}blockquote{margin:9px 0}</style>',
              '<nav>'+link('House of Life','/')+' · '+link('Method and reading guide','/notes/comparing-symbols.md')+'</nav>',
-             '<h1>Compare interpretations</h1><p>Begin with what an image might ask a living traveler to do. Read BassForge on a pictured path, Hancock on a built passage, or choose another interpreter below. Each study opens with the esoteric reading and leads back to the wall, object or recording.</p><ul>']
+             '<h1>Compare interpretations</h1><p>Begin with what an image might ask a living traveler to do. Walk the Nile with Matías De Stefano, read BassForge on a pictured path, Hancock on a built passage, or choose another interpreter below. Each study opens with the esoteric reading and leads back to the wall, object or recording.</p><ul>']
     for case in CASES.values():
         parts.append('<li>'+link(case['Question'],'#'+case['ID'])+'</li>')
     parts.append('</ul><p>'+link('Browse all '+str(len(SOURCES))+' public sources','#sources')+'</p>')
@@ -80,6 +89,13 @@ def room():
                 img='/library/images/TT239-scene3-'+kind+'.jpg'
                 parts.append('<figure style="margin:0;flex:1 1 260px"><a href="'+img+'"><img style="width:100%;height:auto" src="'+img+'" alt="'+caption+', detail of the damaged west wall of TT239"></a><figcaption>'+caption+'</figcaption></figure>')
             parts.append('</div><small>Alexander Ilin-Tomich, 2023 survey, CC0. Match the broken plaster around the figure and compare the surviving strokes. The author’s published overlay is in figure 4.</small>')
+        if case['ID'] in ('md-ears','md-calibrate'):
+            photo = SOURCES['mdkphoto']
+            href = '/' + photo['Local file']
+            parts.append('<figure><a href="'+href+'"><img width="420" style="max-width:100%;height:auto" src="'+href+
+                         '" alt="An eye and ear on either side of the rear niche at Kom Ombo"></a><figcaption>'+
+                         link('Rear niche photographed by Rémih',photo['Read'])+' · '+
+                         link('CC BY-SA 3.0','https://creativecommons.org/licenses/by-sa/3.0/')+'</figcaption></figure>')
         for field in ('Esoteric reading','Ancient observation','Proposed relationship','Rival reading','Discriminating observation','Conclusion'):
             parts.append('<p><strong>'+escape('Read from within the tradition' if field=='Esoteric reading' else field)+'</strong><br>'+escape(case[field])+'</p>')
         parts.append('<ul>'+''.join('<li>'+link(SOURCES[key]['Title'],'#source-'+key)+'</li>' for key in case['Source IDs'].split())+'</ul></article>')

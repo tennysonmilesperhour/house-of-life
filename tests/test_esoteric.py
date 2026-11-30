@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'app'))
 from archive import context
-from comparisons import ESOTERIC, CASES, SOURCES, room
+from comparisons import ESOTERIC, CASES, SOURCES, matching_cases, room
 from guide import answer, ROOT, ROADMAP
 
 class VoiceSelector(HTMLParser):
@@ -58,3 +58,14 @@ class EsotericFirstTest(unittest.TestCase):
             result=answer('What could the fourth hour at KV34 teach a traveler in Hancock’s reading?',ESOTERIC,[])
         self.assertIn('guide’s exercise',result['answer'])
         self.assertEqual([r['url'] for r in result['sources']],[SOURCES[k]['Read'] for k in ('hancock','fourth')])
+
+    def test_de_stefano_wall_and_chamber_groups(self):
+        self.assertEqual(matching_cases('What does Matias de Estefano say about Kom Ombo?')[0]['ID'],'md-ears')
+        self.assertEqual(matching_cases('What did Matias say about temple resonance?')[0]['ID'],'md-calibrate')
+        expected=[SOURCES[k]['Read'] for k in ('mdg02','mdg05','mdg15')]
+        refs=context('Compare King’s Chamber groups 2, 5 and 15',ESOTERIC,[])
+        self.assertEqual([r['url'] for r in refs[:3]],expected)
+        with patch('guide.engine',side_effect=RuntimeError()):
+            result=answer('Compare group 2 with groups 5 and 15',ESOTERIC,[],lesson_id='10.8')
+        self.assertIn('Lesson 10.8',result['sources'][0]['title'])
+        self.assertEqual([r['url'] for r in result['sources'][1:4]],expected)

@@ -1,5 +1,7 @@
 # Reading the walls as an initiate
 
+**Walk the Nile with Matías De Stefano.** Follow his instructions at [Kom Ombo’s rear relief](http://127.0.0.1:18765/?lesson=10.3), or take [the ten lessons in order](http://127.0.0.1:18765/?lesson=10.1). The [illustrated reading guide](matias-de-stefano.md) includes his manual, the event songbook, two Nile itineraries and the fifteen King’s Chamber accounts.
+
 Start with a question a traveler could ask inside the scene. **What must I recognize, and what do I do when I recognize it?** This guide takes seriously the possibility that an Egyptian image can teach through use. A name can cue a response. An architectural threshold can give an inner transition a physical form. A pictured instrument might preserve a relation between sounds. Each reading earns its place by showing how the details work. [Enter the guided path](http://127.0.0.1:18765/?lesson=1.1) · [Explore the interpretations](http://127.0.0.1:18765/comparisons)
 
 ## Two starting points
