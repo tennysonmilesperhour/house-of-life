@@ -94,6 +94,19 @@ def answer(q,mode,hist,focus=None,lesson_id=None):
                 additions.append(item)
                 known.add(item['url'])
         refs = pinned + (additions + [r for r in refs[1:] if r['url'] not in known])[:max(0,7-len(pinned))]
+    # The English group records range from transcripts to participant recollections.
+    # For a comparison of their openings, cite each group's checked account directly.
+    if (mode == ESOTERIC and not focus and lesson_id in (None,'10.8')
+            and (lesson_id or re.search(r'king.s chamber|pyramid|giza|mat[ií]as|stefano|chamber groups?',q,re.I))
+            and re.search(r'\b(?:start\w*|began|begin\w*|opening\w*|compare|differ\w*|versus|vs|what did|what happened)\b',q,re.I)
+            and not re.search(r'bassforge|hancock|ancient|architect|frequency|frequencies|astral|Hertz',q,re.I)):
+        keys = chamber_group_keys(q)
+        if keys:
+            citations = (refs[:1] if lesson_id else []) + comparison_records(CASES['md-chamber'],keys)
+            offset = 2 if lesson_id else 1
+            paragraphs = [f"Group {int(key[3:])}. {SOURCES[key]['Observation']} [{n}]"
+                          for n,key in enumerate(keys,offset)]
+            return {'answer':'\n\n'.join(paragraphs),'sources':citations,'notice':None}
     # The suggested follow-up compares two named figures. Preserve the distinction
     # between Ashby's inward destination and the identification of the adjoining painting.
     asks_about_hand = (lesson_id == '1.5' or re.search(r'\b(?:Ashby|Nefertari|Nefertary)\b',q,re.I))

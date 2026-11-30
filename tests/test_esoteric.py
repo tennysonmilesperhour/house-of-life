@@ -69,3 +69,5 @@ class EsotericFirstTest(unittest.TestCase):
             result=answer('Compare group 2 with groups 5 and 15',ESOTERIC,[],lesson_id='10.8')
         self.assertIn('Lesson 10.8',result['sources'][0]['title'])
         self.assertEqual([r['url'] for r in result['sources'][1:4]],expected)
+        self.assertIn(SOURCES['mdg05']['Observation']+' [3]',result['answer'])
+        self.assertIn(SOURCES['mdg15']['Observation']+' [4]',result['answer'])
