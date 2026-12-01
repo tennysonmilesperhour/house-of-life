@@ -44,6 +44,15 @@ def session_question(q, lesson, state):
     text=q.casefold()
     if re.search(r'\b(pause|overwhelm\w*|uncomfortable|afraid|dizzy|stop)\b',text):
         return 'Pause here. Set the image aside, feel the surface supporting you and look around the room. You can leave this session where it is. If you return, I’ll keep your place.',[]
+    key=state.get('room')
+    if key in ROOMS and re.search(r'from (?:my|a|the) chair|stay seated|remain seated|do this seated|without standing|wheelchair',text):
+        seats={
+            'mendes':'Set your chair north of the open face, looking south into the recess. Place the photograph at your seated eye height. Keep the chair on that mark when the surround comes off.',
+            'address':'For the intact relief, sit opposite the recess. For the cut-card trials, mark a chair position equally distant from the center and side mounts. Turn toward each assigned card from that seat.',
+            'kom':'Place the pouring scene where it meets your gaze on one side and the niche where you can see it after a comfortable head turn. Keep the mounting height level with your seated eyes.',
+            'qv':'Set the chair inside the angle of the two walls. Face the queen, turn toward the corner gate, then look along the next wall to the second gate. Keep both turns within a comfortable range.',
+            'solar':'Place the disk, line and figures together in your seated field of view. Mark the chair legs and exchange the two sheets at the same height.'}
+        return seats[key],source_rows
     if state.get('room') in ROOMS and re.search(r'\b(stream|address|database|chip|information|mechanism)\b',text):
         room=ROOMS[state['room']]
         return room['mechanism']+' '+room['address'],source_rows
