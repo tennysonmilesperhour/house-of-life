@@ -116,14 +116,20 @@ function currentSource(){
 function setup() {
     const r=roomOf(),p=material(),body=el('section');
     if(r){
-        body.append(el('p',r.aim,'guideWords'),printLink(r),el('h3','Place the stations'),el('p',r.layout),diagram(r),el('p',r.materials));
-        for(const st of r.stations)body.append(details(st.key+' · '+st.name,el('p',st.mount),photo(st)));
+        const images=el('div','','wallPlates');
+        for(const st of r.stations.filter(item=>!item.control)){
+            const figure=photo(st),caption=figure.querySelector('figcaption');
+            caption.prepend(el('strong',st.key+' · '+st.name+' '));
+            images.append(figure);
+        }
+        body.append(el('p',r.aim,'guideWords'),printLink(r),images,el('h3','Place the stations'),el('p',r.layout),diagram(r),el('p',r.materials));
+        for(const st of r.stations)body.append(details(st.key+' · '+st.name,el('p',st.mount)));
         body.append(details('Set the room dimensions and viewing position',
             el('p','Enter your usable wall-to-wall dimensions if you want the diagram to reflect the shape of your room. Keep the chair and plates at the same marks across passes.')));
         const d=body.lastChild;
         for(const [k,name] of [['width','Width (metres)'],['length','Length (metres)']]){
             const field=input(d,name,run.plan[k],v=>run.plan[k]=v,{type:'number',min:.1,max:100,step:'.1'});
-            field.onchange=()=>{const f=body.querySelector('figure');if(f)f.replaceWith(diagram(r))}}
+            field.onchange=()=>{const f=body.querySelector('.floorplan')?.closest('figure');if(f)f.replaceWith(diagram(r))}}
         input(d,'Viewing mark, distance and image size',run.plan.position,v=>run.plan.position=v,{hint:'For example, seated 1.2 m from a 25 cm print'});
     }else body.append(el('p',p.opening,'guideWords'));
     if(r){
