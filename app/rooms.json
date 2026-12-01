@@ -28,7 +28,9 @@
       "mendes-film",
       "mendes-court",
       "mendes-photo",
-      "bassforge"
+      "bassforge",
+      "ted-ef",
+      "ted-osl"
     ],
     "next": "address",
     "passage": [
@@ -312,5 +314,71 @@
         "cue": "Let your gaze settle where the route ends for you. Keep that point in view for one quiet interval. Turn from the print and retain the first movement, image or words you experienced, including a still or empty field."
       }
     ]
+  },
+  "dendera": {
+    "name": "Dendera · the light-selected sign",
+    "lesson": "5.9",
+    "pack": "Dendera-light-selected-sign.pdf",
+    "aim": "Keep the whole sky in place. Let one patch of light choose the sign you approach, take one question into it, then use a familiar sound to return.",
+    "basis": "Engle names Dendera at 53:28 and proposes that light selected a pictured passage. He leaves the surface unspecified. I chose Louvre D 38, originally the west half of the ceiling in the central room of the eastern rooftop Osiris chapel. Aubourg’s figure 2 identifies the adjacent Gemini pair and Taurus bull.",
+    "address": "Engle proposes a different stream for each alignment. He gives no contents for Taurus or Gemini. I ask a narrower question: does one address elicit a specific relationship relevant to your question, beyond an echo of the painted sign?",
+    "mechanism": "I assign the lamp the role of selector and the quiet sound the role of a return cue. The field, question, seat and sound stay fixed as the light moves. Mounting the ceiling vertically and using a lamp are modern choices.",
+    "alternative": "The paired figures may prime a thought about a relationship. Altering the point you look at also changes attention. A difference between signs can establish a repeatable cue under your conditions. A claim of information beyond the room needs independently scored targets.",
+    "layout": "Hang only P, the unmarked zodiac, on one flat wall. Face it from a marked seat with both signs visible. Use K to locate the pair and bull, then turn K face-down. Aim the same small, steady light at one sign at a time. Keep the rest of the circle faintly visible. Mark two lamp aim points without marking the print.",
+    "materials": "One wall, P and K printed at the same size, a chair, a dimmable reading light or narrow LED torch, and one quiet bell or rattle. Aim at the paper; keep the lamp out of your sightline. If the patch covers both signs, enlarge the print or narrow the patch.",
+    "metric": "Specificity of a relationship relevant to my fixed question: 0 for no relationship or only naming the sign, 5 for two recognizable things in relation, 10 for a concrete relationship I can independently check.",
+    "prediction": "With the pair lit I predict a more specific relationship relevant to my question than with the bull lit. Merely seeing two people will score zero. This is the Keeper’s prediction, open to revision.",
+    "compare": "A puts the light on Gemini and B on Taurus. Keep the beam width, brightness, duration and sound constant. Repeat on another day. To test the sound separately, fix the sign and compare a return cue with silence; never change both variables in one comparison.",
+    "sources": [
+      "ted-dendera",
+      "mdzodiac",
+      "ddplate",
+      "ddsigns",
+      "mddendera",
+      "dy199"
+    ],
+    "next": "mendes",
+    "stations": [
+      {
+        "key": "P",
+        "name": "Working zodiac",
+        "image": "Dendera-zodiac-field.jpg",
+        "source": "ddplate",
+        "caption": "Description de l’Égypte, 2nd ed., vol. IV, pl. 21 (1822). Public-domain engraving, cropped to the circular field. Print with no modern markers.",
+        "mount": "Put P on the wall at a comfortable eye height. Keep it fixed throughout the session.",
+        "act": "Sit at your mark. Bring the fixed question to mind once. Rest your gaze at the selected patch, then let the whole circle soften into view. At the end of your interval, sound the return cue once, turn away and retain the first distinct response."
+      },
+      {
+        "key": "K",
+        "name": "Setup key · Gemini and Taurus",
+        "image": "Dendera-zodiac-key.jpg",
+        "source": "ddsigns",
+        "caption": "Same public-domain field. Modern locator rings and labels by House of Life, checked against Aubourg 1995, fig. 2. Remove before entering.",
+        "mount": "Use K to find A, the paired standing figures, and B, the bull immediately to their right in this engraving. Turn K face-down before beginning.",
+        "act": "Find the two figures once, then put this setup key away."
+      }
+    ],
+    "passage": [
+      {
+        "plate": "P",
+        "name": "Enter the field",
+        "cue": "Sit opposite the complete circle. Let the supporting figures give it an edge. Find the pair of standing figures below the center in this print. Light that one place while keeping the rest visible. Bring your question to mind in one sentence."
+      },
+      {
+        "plate": "P",
+        "name": "Follow the selected sign",
+        "cue": "Let your attention move from the lit pair back into the circle, as if you could follow the pictured route inward. Keep your place in the chair. Wait a quiet interval. If words, a scene or a sense of movement arrives, hold its first form. Silence is a possible outcome."
+      },
+      {
+        "plate": "P",
+        "name": "Return by sound",
+        "cue": "Sound the bell or rattle once at an ordinary, comfortable level. Let it mark the return to your seat. Turn away from the plate. Give me the first content in your own words before consulting sources or deciding what it means."
+      }
+    ],
+    "conditions": {
+      "A": "Aim the steady spot at the pair of standing figures (Gemini). Leave the full print, viewing mark and return cue in place.",
+      "B": "Aim the same spot at the bull (Taurus), just right of the pair. Keep its size and brightness and the return cue unchanged."
+    },
+    "light": "Steady background light and an equal-sized spot on the assigned sign; the same quiet return cue."
   }
 }

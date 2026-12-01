@@ -20,7 +20,7 @@ def header(c,title,subtitle):
  c.setFillColor(ink);c.setFont('Times-Roman',28);c.drawString(46,H-57,title);return words(c,subtitle,H-82)
 def floor(c,key,x,y,w,h):
  c.setStrokeColor(ink);c.setLineWidth(2);c.rect(x,y,w,h);c.setFont('Helvetica',9)
- points={'mendes':[(.24,.2,'A')],'address':[(.50,.92,'M1'),(.80,.92,'M2')],'kom':[(0.1,.25,'A'),(.5,.93,'B/C')],'qv':[(.45,.08,'A'),(.09,.12,'B'),(.06,.66,'C')],'solar':[(.5,.93,'A/B')]}[key]
+ points={'dendera':[(.5,.92,'P')],'mendes':[(.24,.2,'A')],'address':[(.50,.92,'M1'),(.80,.92,'M2')],'kom':[(0.1,.25,'A'),(.5,.93,'B/C')],'qv':[(.45,.08,'A'),(.09,.12,'B'),(.06,.66,'C')],'solar':[(.5,.93,'A/B')]}[key]
  for xx,yy,tag in points:
   ax=x+xx*w;ay=y+yy*h;c.setFillColor(ink);c.circle(ax,ay,9,fill=1);c.setFillColor(HexColor('#ffffff'));c.setFont('Helvetica-Bold',8);c.drawCentredString(ax,ay-3,tag)
  c.setFillColor(ink);c.setFont('Helvetica',9);c.drawCentredString(x+w*(.24 if key=='mendes' else .65 if key=='address' else .5),y+h*(.62 if key=='mendes' else .46),'viewing mark')
@@ -29,7 +29,9 @@ def copyright_link(c,station):
  if station.get('photo'):return P[station['photo']]
  if station.get('source'):return S[station['source']]['Read']
  return station.get('url','')
-for key,r in rooms.items():
+selected=sys.argv[1:] or rooms
+for key in selected:
+ r=rooms[key]
  c=Canvas(str(O/r['pack']),pagesize=(W,H),pageCompression=1)
  c.setTitle(r['name']+' | House of Life installation plates')
  y=header(c,r['name'],r['aim']);y=words(c,'Set up the room',y-9,size=17,font='Times-Bold')

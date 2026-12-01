@@ -406,6 +406,16 @@
             "Practice calendar · open this day’s page",
             "https://static1.squarespace.com/static/63ce4c44ce21f77f32edc3dc/t/6751fc6168eb3f70d47d608f/1733426279165/YOSOY_DigitalCalender_2024-2025_4_08.pdf#page=19",
             ""
+          ],
+          [
+            "Reception, divine likeness and the naos at Edfu",
+            "https://www.youtube.com/watch?v=LBlrOxqRzoc&t=3925s",
+            ""
+          ],
+          [
+            "What a luminescence signal can disclose",
+            "https://www.usgs.gov/labs/luminescence-dating-laboratory/luminescence-dating-laboratory",
+            ""
           ]
         ],
         "minutes": 12
@@ -1201,6 +1211,48 @@
           ]
         ],
         "minutes": 12
+      },
+      {
+        "id": "5.9",
+        "title": "Dendera · the light-selected sign",
+        "opening": "Keep the whole sky in place. Let one patch of light choose the sign you approach, take one question into it, then use a familiar sound to return.",
+        "context": "Engle names Dendera at 53:28 and proposes that light selected a pictured passage. He leaves the surface unspecified. I chose Louvre D 38, originally the west half of the ceiling in the central room of the eastern rooftop Osiris chapel. Aubourg’s figure 2 identifies the adjacent Gemini pair and Taurus bull.",
+        "practice": "Hang only P, the unmarked zodiac, on one flat wall. Face it from a marked seat with both signs visible. Use K to locate the pair and bull, then turn K face-down. Aim the same small, steady light at one sign at a time. Keep the rest of the circle faintly visible. Mark two lamp aim points without marking the print. Sit at your mark. Bring the fixed question to mind once. Rest your gaze at the selected patch, then let the whole circle soften into view. At the end of your interval, sound the return cue once, turn away and retain the first distinct response.",
+        "check": "A puts the light on Gemini and B on Taurus. Keep the beam width, brightness, duration and sound constant. Repeat on another day. To test the sound separately, fix the sign and compare a return cue with silence; never change both variables in one comparison.",
+        "minutes": 18,
+        "imageCredit": "Description de l’Égypte, vol. IV, pl. 21 · public-domain engraving",
+        "sources": [
+          [
+            "Engle on a beam selecting a pictured passage at Dendera",
+            "https://www.youtube.com/watch?v=LBlrOxqRzoc&t=3208s",
+            ""
+          ],
+          [
+            "Dendera circular zodiac · Louvre D 38",
+            "https://collections.louvre.fr/ark:/53355/cl010028871",
+            ""
+          ],
+          [
+            "Dendera circular zodiac · working engraving",
+            "https://commons.wikimedia.org/wiki/File:Description_of_Egypt._2nd_edition._1822._Vol._4._Pl._21_(Dendera_Circular_Zodiac).png",
+            "library/images/Dendera-zodiac-field.jpg"
+          ],
+          [
+            "Aubourg · Taurus and Gemini on the circular zodiac",
+            "https://www.ifao.egnet.net/bifao/95/1/#page=5",
+            ""
+          ],
+          [
+            "Hathor’s house · singing a Milky Way at Dendera",
+            "https://www.youtube.com/watch?v=hxrfyJIYiF8",
+            ""
+          ],
+          [
+            "Day 199 · Taurus",
+            "https://loriz.io/matias/taurus/",
+            ""
+          ]
+        ]
       }
     ]
   },
@@ -2786,7 +2838,7 @@
         "opening": "De Stefano describes standing at the center while voices moved around him in groups associated with constellations. His Milky Way at Dendera is something a group makes audible together.",
         "context": "The circular zodiac from a roof chapel of Osiris at Dendera survives as Louvre D 38. Look for the figures supporting its celestial field. The guide uses this ceiling as a visual counterpart for the event. The Water Group recording reports hearing the arrangement from its center. On day 199 he imagines the temple enclosing stars. On day 238 he describes seeing the sky depicted overhead and feeling small beside the architecture. Neither passage identifies that panel as the circular zodiac now in the Louvre.",
         "practice": "Pick three figures at different positions in the circle. Tap once for each while following their positions with your gaze. Then reverse the order without changing the taps. First draw an enclosing room from a visitor’s position. Then draw the roof-chapel zodiac as seen from directly below.",
-        "check": "What sense of movement did you supply? Which features would be needed to use the ceiling as a repeatable score?",
+        "check": "What sense of movement did you supply? Which features would be needed to use the ceiling as a repeatable score? In chamber 5.9, hold one return sound constant while light selects the sign. De Stefano’s moving group voices and Engle’s return cue are different uses of sound.",
         "sources": [
           [
             "Hathor’s house · singing a Milky Way at Dendera",
@@ -2811,6 +2863,11 @@
           [
             "Day 238 · Humility",
             "https://loriz.io/matias/humility/",
+            ""
+          ],
+          [
+            "Engle on a beam selecting a pictured passage at Dendera",
+            "https://www.youtube.com/watch?v=LBlrOxqRzoc&t=3208s",
             ""
           ]
         ],

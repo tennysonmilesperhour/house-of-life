@@ -31,7 +31,14 @@ class PhysicalInstallationsTest(unittest.TestCase):
         self.assertTrue(self.rooms['address']['routing'])
 
     def test_chamber_lessons_include_minutes_and_credit_for_their_first_image(self):
-        for key in ('mendes', 'address'):
+        for key in ('mendes', 'address', 'dendera'):
             lesson = self.lessons[self.rooms[key]['lesson']]
             self.assertGreater(lesson['minutes'], 0)
             self.assertTrue(lesson['imageCredit'])
+
+    def test_zodiac_comparison_changes_light_on_one_print(self):
+        room = self.rooms['dendera']
+        self.assertIn('Gemini', room['conditions']['A'])
+        self.assertIn('Taurus', room['conditions']['B'])
+        self.assertEqual({step['plate'] for step in room['passage']}, {'P'})
+        self.assertEqual([plate['key'] for plate in room['stations']], ['P', 'K'])

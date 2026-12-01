@@ -57,7 +57,7 @@ function newRun(key,id,previous=null) {
     const old=entries().find(x=>x.room===key&&x.lesson===id&&!x.finished&&!x.closed);
     if(old&&!previous){run=old;go(old.stage);return}
     run={id:crypto.randomUUID(),room:key,lesson:id,stage:'setup',started:new Date().toISOString(),prior:previous?.id||'',index:0,station:0,records:[],chat:[],
-        plan:previous?Object.assign({},previous.plan):{mode:room?.routing?'routing':'experience',intention:'',prediction:p.prediction||p.hypothesis,metric:p.metric||p.measure,direction:'higher',width:'',length:'',position:'',light:'Steady diffuse light',voice:'Silent question',state:'Ordinary alertness',duration:'60',revised:'',variantA:room?'':p.a,variantB:room?'':p.b},
+        plan:previous?Object.assign({},previous.plan):{mode:room?.routing?'routing':'experience',intention:'',prediction:p.prediction||p.hypothesis,metric:p.metric||p.measure,direction:'higher',width:'',length:'',position:'',light:room?.light||'Steady diffuse light',voice:'Silent question',state:'Ordinary alertness',duration:'60',revised:'',variantA:room?'':p.a,variantB:room?'':p.b},
         draft:{report:'',score:'',state:'',choice:''}};
     save();go('setup')
 }
@@ -77,7 +77,7 @@ function photo(st){
          if(st.rotation){const d=el('div','','rotated');d.append(im);a.append(d)}else a.append(im);fig.append(a)}
     fig.append(el('figcaption',st.caption||'Plain control field.'));return fig;
 }
-const plans={mendes:[['A · SW',24,82]],address:[['M1',50,8],['M2',80,8]],kom:[['A',10,75],['B / C',50,8]],qv:[['A',50,91],['B',8,86],['C',8,31]],solar:[['A / B',50,8]]};
+const plans={dendera:[['P · zodiac',50,8]],mendes:[['A · SW',24,82]],address:[['M1',50,8],['M2',80,8]],kom:[['A',10,75],['B / C',50,8]],qv:[['A',50,91],['B',8,86],['C',8,31]],solar:[['A / B',50,8]]};
 function diagram(r){
     const f=el('figure'),board=el('div','','floorplan'),w=Number(run.plan.width),len=Number(run.plan.length);
     board.setAttribute('role','img');board.setAttribute('aria-label',r.layout);
@@ -102,7 +102,7 @@ function overview(){
     const send=el('button','Speak to the Keeper','primary');send.type='submit';ask.append(send);
     ask.onsubmit=e=>{e.preventDefault();const v=field.value.trim();if(!v)return;
         if(/resume|continue where/i.test(v)&&last){resume(last);return}
-        const key=/mendes|shu|naos|shrine|bassforge.*receiver/i.test(v)?'mendes':/solar|nedjmet|optic|light path/i.test(v)?'solar':/address|database|chip|glyph|switch|center|centre/i.test(v)&&!/hidden|conceal|target/i.test(v)?'address':/gate|portal|hidden|conceal|target|waypoint|nefertari/i.test(v)?'qv':/listen|kom|temple|room|chamber|ritual|initiat|phase (?:one|1)|begin/i.test(v)?'kom':null;
+        const key=/dendera|dendara|zodiac|light.selected sign|third eye drops/i.test(v)?'dendera':/mendes|shu|naos|shrine|bassforge.*receiver/i.test(v)?'mendes':/solar|nedjmet|optic|light path/i.test(v)?'solar':/address|database|chip|glyph|switch|center|centre/i.test(v)&&!/hidden|conceal|target/i.test(v)?'address':/gate|portal|hidden|conceal|target|waypoint|nefertari/i.test(v)?'qv':/listen|kom|temple|room|chamber|ritual|initiat|phase (?:one|1)|begin/i.test(v)?'kom':null;
         if(key){const tracking=entries().some(x=>x.room===key&&!x.finished&&!x.closed);newRun(key,rooms[key].lesson);
             if(!tracking){run.plan.intention=v;if(!rooms[key].routing&&/hidden|conceal|unseen target|external information/i.test(v))run.plan.mode='target';save();render()}return}
         if(routeCommand(v))return;
@@ -255,7 +255,7 @@ function sequence(){
     }
     if(!r)return [{key:'',name:'Your practice',act:a?run.plan.variantA:run.plan.variantB}];
     if(run.room==='kom')return [r.stations[0],r.stations[a?1:2]];
-    if(run.room==='mendes')return [r.stations[0]];
+    if(r.conditions||run.room==='mendes')return [r.stations[0]];
     if(run.room==='solar')return [r.stations[a?0:1]];
     const walk=(st,i)=>Object.assign({},st,{act:i===0?st.act:(i===1?'At the corner, face the plate mounted here. Pause as if permission to continue depended on recognizing who is there.':'Turn along the adjoining wall and meet the last plate. Let a next action, image or silence register. Then return to the starting mark.')});
     return (a?r.stations:[r.stations[0],r.stations[2],r.stations[1]]).map(walk);
@@ -265,7 +265,10 @@ function instruction(){
     if(run.stage==='riteEntry')return 'Bring one question to the intact installation.';
     if(run.stage==='riteRecord')return 'Record what came first and the state in which you perceived it.';
     if(run.stage==='riteClose')return 'Use the intact account to select a comparison for a new run.';
-    if(run.stage==='pass')return sequence()[run.station].act;
+    if(run.stage==='pass'){
+        const assignment=roomOf()?.conditions?.[run.order[run.index]];
+        return [assignment,sequence()[run.station].act].filter(Boolean).join(' ');
+    }
     if(run.stage==='guess')return 'Record the first content you experienced and your actual state before seeing any interpretation. Then commit your score or guess.';
     if(run.stage==='review')return 'Compare your fixed prediction with both conditions. Decide what to retain or revise on a fresh run.';
     if(run.stage==='setup')return roomOf()?.layout||material().opening;
@@ -276,7 +279,7 @@ function pass(){
     const body=el('section');body.append(el('p','Pass '+(run.index+1)+' of '+run.order.length+' · Station '+(run.station+1)+' of '+steps.length,'stamp'));
     if(!run.station&&r){
         const swap=run.order[run.index]==='B';
-        const cue=run.room==='mendes'?(swap?'Remove the top and side wings. Keep the print and seat where they were.':'Put the matte side wings and top in place around the print. Keep the front open.'):
+        const cue=r.conditions?r.conditions[run.order[run.index]]:run.room==='mendes'?(swap?'Remove the top and side wings. Keep the print and seat where they were.':'Put the matte side wings and top in place around the print. Keep the front open.'):
             r.routing?'Mount '+installation(run.order[run.index])+'. Cover the other mount, fold the caption behind the card and set the unassigned print face-down.':run.room==='kom'?(swap?'Cover the far niche with plate C.':'Uncover plate B at the far wall.'):
             run.room==='qv'?(swap?'Put plate C at the corner and B farther along the wall.':'Put plate B at the corner and C farther along the wall.'):
             'Mount only plate '+(swap?'B':'A')+' at the viewing mark.';

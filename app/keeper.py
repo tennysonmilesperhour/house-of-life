@@ -45,11 +45,18 @@ def session_question(q, lesson, state):
     if re.search(r'\b(pause|overwhelm\w*|uncomfortable|afraid|dizzy|stop)\b',text):
         return 'Pause here. Set the image aside, feel the surface supporting you and look around the room. You can leave this session where it is. If you return, I’ll keep your place.',[]
     key=state.get('room')
+    if key=='dendera' and stage=='pass' and re.search(r'which (?:sign|figure)|where.*(?:aim|point)',text):
+        return guide_text,[]
+    if key=='dendera' and re.search(r'\b(sound|bell|rattle|sistrum|return cue)\b',text):
+        return ('Engle gives sound a role in finding the way back. In this room I use one quiet cue at the end of the interval. Choose a bell or a rattle and use the same sound on both passes. If you want to test the sound itself, keep the sign fixed on a separate run.'),source_rows
     if key in ROOMS and re.search(r'\b(lamps?|lighting|brightness|illumination|glare)\b',text) and not re.search(r'ancient|historical|inscription|text says|source',text):
+        if key=='dendera':
+            return ('Keep the whole plate dimly visible. Aim one steady patch at the assigned sign. Mark the two aim points, match the spot width and brightness, and keep the lamp out of your sightline. Remove the marked setup key before entering.'),source_rows
         return ('Use the lamps to light the face of the print evenly. From your viewing mark, move a lamp until glare and hard shadows clear the printed signs. '
                 'Mark both lamp positions and keep their brightness fixed through every pass. This is my lighting control for your reconstruction.'),[]
     if key in ROOMS and re.search(r'from (?:my|a|the) chair|stay seated|remain seated|do this seated|without standing|wheelchair',text):
         seats={
+            'dendera':'Face the unmarked zodiac from one chair. Place both signs within an easy gaze and mark the chair legs. Move the light between signs while the seat stays fixed.',
             'mendes':'Set your chair north of the open face, looking south into the recess. Place the photograph at your seated eye height. Keep the chair on that mark when the surround comes off.',
             'address':'For the intact relief, sit opposite the recess. For the cut-card trials, mark a chair position equally distant from the center and side mounts. Turn toward each assigned card from that seat.',
             'kom':'Place the pouring scene where it meets your gaze on one side and the niche where you can see it after a comfortable head turn. Keep the mounting height level with your seated eyes.',
@@ -73,6 +80,7 @@ def session_question(q, lesson, state):
 
 ROOMS=json.loads(Path(__file__).with_name('rooms.json').read_text())
 BASS_TRAILS=[
+    ['Light selects a sign, sound marks the return · Third Eye Drops, 53:28','https://www.youtube.com/watch?v=LBlrOxqRzoc&t=3208s','Engle’s clearest account of the two distinct operations. Phase 5.9 puts his Dendera proposal into a physical room.'],
     ['How Engle describes a receiver · Matt Beall interview, 56:06','https://www.youtube.com/watch?v=vXmE_PSHEzY&t=3366s','Asked what a download means, Engle uses a Gothic cathedral and inner knowing to explain his proposal.'],
     ['Burial imagery as directions for contact · Engle, 1:12:13','https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s','Engle describes imagery as directions for contact and access to inherited information. The specific eye/ear trial is the Keeper’s synthesis.'],
     ['Receiving knowledge · Mendes, 1:06','https://www.youtube.com/watch?v=ihy1HbvatlU&t=66s','Engle proposes that a shrine could act as a receiver. The surviving north-facing shrine in the southwest part of the Mendes court is attributed to Shu.'],
