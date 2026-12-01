@@ -1,0 +1,316 @@
+{
+  "mendes": {
+    "name": "Mendes · the shrine as receiver",
+    "lesson": "6.8",
+    "pack": "Mendes-receiver-room.pdf",
+    "aim": "Build the open face of the shrine BassForge calls a receiver, address one question to it, and test what the surround contributes.",
+    "basis": "In his Mendes film at 1:06, Tyler Engle proposes a shrine that receives knowledge. Zecchi identifies the standing naos as Shu’s. The opening faces north in the southwest corner of a four-shrine court. Shu is identified on the doorjambs and lintel. The other three recipients were Ra, Geb and Osiris. Reconstructions disagree on the placement of Ra and Osiris.",
+    "address": "A response attributed by a participant to a particular addressee. Preserve any concrete answer word for word. If a statement contains information you could independently check, write the success criterion before looking it up. For an unambiguous accuracy test, use the guide’s concealed targets.",
+    "mechanism": "Engle’s proposal makes the shrine a receiver. A named divine recipient gives that idea a particular address at Mendes. I propose first testing whether restricting the visual field around the same opening makes an answer to a fixed question more specific. Removing the surround at the same station isolates one part of that operation. A tabletop analogue cannot reproduce the acoustic or material properties of the granite naos.",
+    "alternative": "Shading the surround can change contrast and concentration. Knowing the divine name can shape your answer. Match the brightness on the print and the duration. Report private meaning and independently checked information separately.",
+    "layout": "Mark north and the southwest quarter of your space. Place a tabletop and a freestanding open-front surround in that quarter, with the opening facing north. Set the shrine photograph on the backboard. Mark a viewing seat to its north facing south. Keep the sides, light and access comfortable. The print substitutes for the granite front; leave the recess empty. Record whether you used compass north or a room-relative axis.",
+    "materials": "One north mark, a chair, table, matte card backboard and removable top and side wings. Keep the front open and view the model from outside. Print the supplied photograph once.",
+    "stations": [
+      {
+        "key": "A",
+        "name": "Front of Shu’s naos",
+        "source": "mendes-photo",
+        "image": "TellRubaShrine.jpg",
+        "caption": "Roland Unger, Tell el-Rubʿ, 2008. CC BY-SA 3.0. Whole field photograph.",
+        "mount": "Mount the same photograph in both conditions. Add or remove two matte side wings and a removable top while keeping the backboard, light and seat in place. View it from outside.",
+        "act": "From the north viewing mark face the shrine. Let your gaze find the border of the opening and then the empty recess. Address the same question once, using the same voice or silence. Allow an answer or silence to take form, then turn away."
+      }
+    ],
+    "metric": "Specificity of my first response: 0 for none, 5 for an identifiable general image or phrase, 10 for a concrete answer that could be independently checked.",
+    "prediction": "The framed opening will yield a more specific first response than the same print and question with the wings and top removed.",
+    "compare": "Hold the photograph, question, compass direction, viewing position and time steady. Alternate the open surround and plain backboard. On another day repeat with the order reversed.",
+    "sources": [
+      "mendes-film",
+      "mendes-court",
+      "mendes-photo",
+      "bassforge"
+    ],
+    "next": "address",
+    "passage": [
+      {
+        "plate": "A",
+        "name": "Place the address",
+        "cue": "Face the opening from the north and locate the two jambs and the lintel in the photograph. Ancient texts on that frame identify Shu. Speak the name once if you wish. Keep the recess itself empty."
+      },
+      {
+        "plate": "A",
+        "name": "Address the shrine",
+        "cue": "Settle outside the open side of the surround with the whole photographed opening in view. Bring your chosen question to mind. Give it a single, definite form and address it into the recess."
+      },
+      {
+        "plate": "A",
+        "name": "Return with an answer",
+        "cue": "Hold your place for a quiet interval. If anything comes, retain its exact first words or image. Step or turn back beyond the marked station before giving it an interpretation."
+      }
+    ]
+  },
+  "address": {
+    "name": "Kom Ombo · switch the glyph address",
+    "lesson": "10.11",
+    "pack": "Kom-Ombo-glyph-address.pdf",
+    "routing": true,
+    "aim": "If the glyph acts as an address, will switching the eye for the ear change the type of content received? Does that depend on where you mount it?",
+    "basis": "The original rear relief at Kom Ombo places an eye above an ear on both sides of a recess. Minas-Nerpel locates this composition between the local gods and associates it with the hearing of petitions. De Stefano directs attention to the paired senses on this wall. The separate, equal-sized glyph cards in this kit are crops from Rémih’s photograph of that same surface.",
+    "address": "A verbal or auditory stream versus a visual stream. Capture the actual words, sounds or scene before classifying the first distinct impression. Bodily sensation, mixed material and silence are also possible outputs. The experiment makes no presumption that an impression has a source outside you.",
+    "mechanism": "I am treating the eye and ear as candidate selectors. The testable proposal is that the ear biases the first content toward words or sound and the eye toward images, with a stronger split at the mount on the room’s central axis. BassForge supplies the broader conjecture that an icon and chamber work together to select information. He does not identify these two glyphs with these two streams. This mapping is my hypothesis.",
+    "alternative": "Seeing an ear can prompt inner speech and seeing an eye can prompt imagery through ordinary association. Seeing the sign and knowing the hypothesis also allows expectation to shape the report. A glyph effect alone supports cueing. A larger effect at the axial site suggests an additional placement effect worth replicating; it still cannot identify an external source.",
+    "layout": "Place two identical backing boards on the same wall, one on its center line and the other to the side at the same height. Put the chair on the perpendicular bisector of the two mounts so the distances to the eyes are equal. Mark the center line on the floor and keep the same chair position. Remain seated, turning comfortably toward the assigned mount. To compare the axial approach itself on a later run, declare the changed seating position in advance.",
+    "materials": "Print the full rear niche as a setup reference, the two square glyph cards and a plain backing. Use identical mounts, equal print scale and light. Keep the unassigned glyph face-down and cover the unused mount. A helper can change the cards.",
+    "stations": [
+      {
+        "key": "R",
+        "name": "Original rear wall",
+        "image": "Kom-Ombo-hearing-niche.jpg",
+        "source": "mdkphoto",
+        "caption": "Kom Ombo, rear exterior. Rémih, CC BY-SA 3.0. Full reference photograph.",
+        "mount": "Use this to locate each original sign. Remove the reference plate from sight before the eight trials.",
+        "act": "Use the full image to establish the original configuration."
+      },
+      {
+        "key": "E",
+        "name": "Eye glyph",
+        "image": "Kom-Ombo-eye-card.jpg",
+        "source": "mdkphoto",
+        "caption": "Eye at left of the recess, cropped from the photograph by Rémih. Detail adapted under CC BY-SA 3.0.",
+        "mount": "Cut to the square image edge. The card moves between the two mounts.",
+        "act": "Use the selected card at the assigned station."
+      },
+      {
+        "key": "H",
+        "name": "Ear glyph",
+        "image": "Kom-Ombo-ear-card.jpg",
+        "source": "mdkphoto",
+        "caption": "Ear at left of the recess, cropped from the same Rémih photograph at identical scale. Detail adapted under CC BY-SA 3.0.",
+        "mount": "Cut to the square image edge. Use exactly the same visible footprint as the eye.",
+        "act": "Use the selected card at the assigned station."
+      }
+    ],
+    "metric": "First content class, locked after the raw report: words or sound, visual image, body sensation, mixed or other, or no content.",
+    "prediction": "Ear trials will yield more words or sound and eye trials more visual images. That split will be larger at the center mount than at the side mount.",
+    "compare": "Two glyphs crossed with two wall positions, twice each, in shuffled order. Record all eight first impressions. Use a new block before drawing a conclusion about the positional difference.",
+    "sources": [
+      "bassforge",
+      "mdkom",
+      "mdkphoto",
+      "mdkplate",
+      "cow"
+    ],
+    "next": "qv",
+    "passage": [
+      {
+        "plate": "R",
+        "name": "Face the original surface",
+        "cue": "Mount the full relief alone on the central mark. Leave the cut cards face-down. Sit directly opposite the recess at a distance where both pairs of signs are visible together. Mark this seat separately from the equal-distance trial seat. Keep the whole image in view as you settle."
+      },
+      {
+        "plate": "R",
+        "name": "Carry a petition to the recess",
+        "cue": "Find the eye above the ear on one side, then the corresponding pair on the other. Let both sides be in view and finish at the recess. Address your one question there once, silently or in your natural voice. My sequence is a present-day reading of the paired signs and the ancient association with hearing petitions."
+      },
+      {
+        "plate": "R",
+        "name": "Receive and leave",
+        "cue": "Allow the whole relief to stay in view. Give the question one quiet interval without supplying an answer. Turn away before naming what came first. Preserve an exact phrase if there was one, a distinct image if you saw one, or the absence of a response."
+      }
+    ]
+  },
+  "kom": {
+    "name": "Kom Ombo · the listening axis",
+    "lesson": "10.3",
+    "pack": "Kom-Ombo-room.pdf",
+    "aim": "Can a specific arrangement of visible signs direct a silent question toward a distinct kind of response?",
+    "basis": "The southern hypostyle façade shows Horus and Thoth pouring streams over the king in scene 191. The exterior rear niche carries paired eyes and ears around a central axis. On his 2022 visit De Stefano describes moving through the rooms and pausing at the paired rear relief. His day 81 teaching interprets a royal purification motif. These are two surfaces from different parts and periods of one temple.",
+    "address": "An addressed communication. Before entering, choose one question with no answer in its wording. At the rear niche, attend to the form of the first response: words, image, bodily sensation, or silence. Keep the first account even if you later interpret it differently.",
+    "mechanism": "I propose that the paired streams rehearse convergence and that the two sensory signs then narrow attention toward one apparent listener. In the chip analogy, your question is the query, the pair of signs is the address, and the architecture sets the order in which you encounter them. BassForge’s stronger proposal is that an image in a particular chamber might select an information source beyond the viewer. The open question is whether anything arrives beyond what the signs and your expectations already supply.",
+    "alternative": "Bilateral symmetry, the ordinary meaning of an ear, and prior knowledge of the ritual can organize inner speech without access to a separate source.",
+    "layout": "Use two stations and a turn. Mount plate A just inside the entry on a side wall. Mount B centrally on the far wall, with C available to cover it. If using one wall, keep A and B apart and cover B until you turn toward it. This compresses a route from façade to rear exterior into a room. Cardinal alignment and full-scale proportions are untested.",
+    "materials": "Two wall plates, removable clips or tape, a neutral cover the size of B, a chair and one steady room light. A phone can display the plate at one station if you have no printer.",
+    "stations": [
+      {
+        "key": "A",
+        "name": "The pouring pair",
+        "image": "Kom-Ombo-southern-facade-191.jpg",
+        "rotation": 90,
+        "source": "dymorgan",
+        "caption": "South screen wall of the hypostyle façade, scene 191. J. de Morgan and colleagues, 1895, p. 145. Public domain.",
+        "mount": "At the entry, upright, with the vessels above the king. Keep the entire pair and the king visible.",
+        "act": "Stand or sit facing the king. Follow one chain of signs from vessel to recipient. Follow the other. Bring both paths to the same central body. Say your chosen question once, in an ordinary voice or silently. Use that same choice on both passes."
+      },
+      {
+        "key": "B",
+        "name": "The hearing niche",
+        "image": "Kom-Ombo-hearing-niche.jpg",
+        "source": "mdkphoto",
+        "caption": "Rear exterior relief at Kom Ombo. Photograph by Rémih, CC BY-SA 3.0. The photograph preserves the eye and ear on each side of the recess.",
+        "mount": "On the far wall, center the recess at a comfortable eye height. Leave the same chair or floor mark facing it for both passes.",
+        "act": "Turn toward the far station. Settle at the mark and let the question stand without repeating it. Move from one sensory sign to its partner, then rest at the recess. Stay quietly with the arrangement for about one minute; return when you feel ready."
+      },
+      {
+        "key": "C",
+        "name": "Control field",
+        "control": true,
+        "mount": "Cover B with a plain sheet of the same footprint. Keep A, the route, light, voice and position fixed.",
+        "act": "After the same entry sequence return to the same mark. Move your gaze left, right, then center on the plain sheet. Give it the same interval."
+      }
+    ],
+    "metric": "Distinctness of a response to my fixed question: 0 means none, 10 means distinct enough to record verbatim or precisely describe.",
+    "prediction": "With the hearing niche exposed, the first response to my question will be more distinct than with it covered.",
+    "compare": "Niche exposed versus niche covered. This first comparison changes all the visible detail at B. A repeat using a similarly complex, symmetrical non-Egyptian image would isolate semantic content more closely.",
+    "sources": [
+      "dy81",
+      "dymorgan",
+      "mdkom",
+      "mdkphoto",
+      "mdkplate",
+      "bassforge"
+    ],
+    "next": "qv",
+    "passage": [
+      {
+        "plate": "A",
+        "name": "At the pouring pair",
+        "cue": "Stand or sit facing the king. Follow one chain of signs from vessel to recipient. Follow the other. Bring both paths to the same central body. Say your chosen question once, in an ordinary voice or silently. Keep the hearing niche out of sight at the entry."
+      },
+      {
+        "plate": "B",
+        "name": "At the rear axis",
+        "cue": "Turn and approach the hearing niche. If seated, make the turn with your gaze. Find the eyes, the ears below them and the central recess. Move your attention inward from the two sides, keeping the words of the petition in mind."
+      },
+      {
+        "plate": "B",
+        "name": "At the recess",
+        "cue": "Let your gaze rest at the recess for one quiet interval. Turn back toward the entry. Tell me the first thing that followed the petition, even if the room remained silent."
+      }
+    ]
+  },
+  "qv": {
+    "name": "QV66 · the gate address",
+    "lesson": "2.1",
+    "pack": "QV66-gate-room.pdf",
+    "aim": "Does passing the pictured portals in their wall order change the direction or sequence of an inner journey?",
+    "basis": "The Museo Egizio places the queen approaching on the south wall, west side, scene 29. The first portal and its guardians occupy the southwest corner; the second portal is on the west wall in scene 30. These are photographs of Nefertari’s tomb. A ninth-hour Amduat rubric from a different composition explicitly values knowing figures, names and places. The two texts provide separate witnesses.",
+    "address": "Procedural information: whom to approach, what to recognize and where to go next. During the route, attend to a sequence or instruction if one occurs. For an independent information test, use the separate concealed-target mode.",
+    "mechanism": "In Engle’s account, burial imagery could serve a traveler as an address for contact or inherited knowledge. I propose a spatial version: approaching, recognizing the first gate, and then meeting a second boundary could make a sequence available in absorbed attention. The painted placement supports an ordered approach. It does not identify an external database or specify a carrier signal.",
+    "alternative": "Spatial memory and a familiar gate narrative can make a threshold or guardian appear in the next image you imagine. Better recall of a visible picture is a different result from identifying something concealed.",
+    "layout": "Use two adjoining walls. Standing inside the room, assign them ritual south and west. Put A on the south wall close to its west end, B across the shared southwest corner, and C farther along the west wall. Keep the figure’s original rightward orientation. Actual compass south is optional. This reproduces adjacency at a reduced scale.",
+    "materials": "Three unmirrored photographs, removable clips, two adjoining walls or two freestanding boards, one chair and a neutral cover. Choose a position from which a turn makes the next station visible.",
+    "stations": [
+      {
+        "key": "A",
+        "name": "Approach",
+        "image": "C01657.jpg",
+        "photo": "C01657",
+        "caption": "QV66, burial chamber, south wall, west side, scene 29. Museo Egizio, Torino, CC0.",
+        "mount": "On the south wall near the corner, with the queen facing toward the next station.",
+        "act": "Face the standing queen. Take up her line of approach with your gaze. Choose one question whose answer would help you cross a threshold. Keep the words constant on both passes."
+      },
+      {
+        "key": "B",
+        "name": "First portal",
+        "image": "C01619.jpg",
+        "photo": "C01619",
+        "caption": "QV66, burial chamber, southwest corner, scene 29. First portal and its guardians. Museo Egizio, Torino, CC0.",
+        "mount": "Immediately at the turn, on a board across the corner if needed. Leave C out of your direct line of sight from A.",
+        "act": "Turn to the guardians. Pause before the gate as if permission to continue depended on recognizing who is there. Notice any sequence or direction that comes to mind before proceeding."
+      },
+      {
+        "key": "C",
+        "name": "Second portal",
+        "image": "E00512.jpg",
+        "photo": "E00512",
+        "caption": "QV66, burial chamber, west wall, scene 30. Second portal, two guardians visible. Museo Egizio, Torino, CC0.",
+        "mount": "Along the adjoining west wall, beyond B. Leave a comfortable distance for a head turn or a short step.",
+        "act": "Meet the next portal. Let any expected next action arise, including no action. Return to your starting mark before reporting."
+      }
+    ],
+    "metric": "Coherence of an inner sequence: 0 means no sequence, 10 means I can give the successive actions in order.",
+    "prediction": "The documented order of the two gate plates will give me a more coherent inner route than reversing their positions.",
+    "compare": "Keep A fixed. For the comparison pass exchange the first and second portal plates, then follow the identical physical route, question and timing. Both passes use the same visual material. Familiarity with the gate order can influence the outcome.",
+    "sources": [
+      "bassforge",
+      "amduat",
+      "hancock"
+    ],
+    "next": "solar",
+    "passage": [
+      {
+        "plate": "A",
+        "name": "Take the queen’s line of approach",
+        "cue": "Set plate A on the south wall, B across the southwest corner, and C farther down the west wall. Start where you can see A. Face the way the queen approaches and bring to mind the one question that brought you to the threshold."
+      },
+      {
+        "plate": "B",
+        "name": "Meet the first gate",
+        "cue": "Turn toward B and stop at the corner. Look for who holds the threshold. Take in their forms without making up their names. Let the turn itself mark the passage into the next part of the room."
+      },
+      {
+        "plate": "C",
+        "name": "Cross to the second gate",
+        "cue": "Move your attention along the west wall to C. At the second portal, pause before making the next move. If a direction or sequence occurs to you, carry its first form back to your starting point. You can make this whole passage with head turns from a chair."
+      }
+    ]
+  },
+  "solar": {
+    "name": "Nedjmet · the solar passage",
+    "lesson": "8.1",
+    "pack": "Nedjmet-solar-room.pdf",
+    "aim": "Does the specific composition Engle shows organize a recurring perceptual transition when attention is absorbed?",
+    "basis": "At 1:26:40 in his Rogan interview, Engle compares an image to light moving through a sphere. The source is the closing solar scene on sheet 3 of Nedjmet’s funerary papyrus, British Museum EA10490,3. An earlier slide uses sheet 5. The source is a papyrus; mounting it on a wall is our reconstruction.",
+    "address": "Transformation imagery: movement toward a boundary, passage through a disk, or emergence in another form. Before the guided reading, record any quite different scene or lack of imagery on equal terms.",
+    "mechanism": "I propose that the disk, line and towing group can operate as an ordered visual address. Following those relationships might stabilize a particular kind of inner image. Engle uses an optical comparison. A descriptive match between a picture and a light path leaves a further question about whether a physical optical process acts on the participant.",
+    "alternative": "Following any continuous line toward a conspicuous disk can suggest movement or emergence. The framing of the question can supply the anticipated destination.",
+    "layout": "Use one flat wall and a fixed chair. Hang A so the disk, the line and the group can all be seen without changing seats. B is a second photographed sheet from the same papyrus. Replace A with B at the same marks. Match the printed footprint and lighting.",
+    "materials": "Two loose plates, one wall, a chair, one steady diffuse room light. The protocol uses the printed forms in ordinary light.",
+    "stations": [
+      {
+        "key": "A",
+        "name": "The closing solar scene",
+        "image": "Nedjmet-EA10490-3.jpg",
+        "source": "nedjmet",
+        "caption": "Nedjmet, EA10490,3. Exhibition photograph by Tim Sneddon, CC BY-SA 2.0. Study copy.",
+        "mount": "On the fixed wall at the seated eye line. Retain the complete published image and its original direction.",
+        "act": "Take in the whole arrangement, then let your eye follow a continuous route of your choice. Pause where the route seems to end. Give the first movement, scene, words or silence that follow a chance to register."
+      },
+      {
+        "key": "B",
+        "name": "The first cavern",
+        "image": "Nedjmet-EA10490-5.jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Extracts_from_the_Book_of_Caverns_(9174917894).jpg",
+        "caption": "Nedjmet, EA10490,5. Exhibition photograph by Tim Sneddon, CC BY-SA 2.0. Study copy.",
+        "mount": "Use the same wall position when assigned B. Keep A out of view. This is another scene, with different figures and layout.",
+        "act": "Use the identical instruction, time, light and seat with this sheet. Follow a continuous route of your choice and pause at its apparent end."
+      }
+    ],
+    "metric": "Strength of a felt transition or passage: 0 means none, 10 means a distinct transition with a describable beginning and end.",
+    "prediction": "The closing solar composition will produce a stronger sense of passage than the first-cavern composition.",
+    "compare": "Exchange the two sheets at the same wall mark. This tests a whole-composition effect. It does not isolate the disk from every other difference between sheets.",
+    "sources": [
+      "sphere",
+      "nedjmet",
+      "bassforge"
+    ],
+    "next": "kom",
+    "passage": [
+      {
+        "plate": "A",
+        "name": "Set the visual field",
+        "cue": "Mount only sheet 3. Stand or sit far enough back that the disk, connecting line and figures can be seen without moving your head. Use steady light on the print. Bring the question to mind while you still see the whole scene."
+      },
+      {
+        "plate": "A",
+        "name": "Follow the relationship",
+        "cue": "Find the disk, the line and the group drawing it. Trace their visible connection once in one direction with your gaze. Return by the same line. Engle compares this structure to an optical path. This tracing is my way of putting that comparison to work."
+      },
+      {
+        "plate": "A",
+        "name": "At the end of the path",
+        "cue": "Let your gaze settle where the route ends for you. Keep that point in view for one quiet interval. Turn from the print and retain the first movement, image or words you experienced, including a still or empty field."
+      }
+    ]
+  }
+}

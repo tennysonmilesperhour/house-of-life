@@ -1,0 +1,67 @@
+{
+  "1.1": {
+    "title": "Sit with Nefertari before Thoth",
+    "opening": "Sit where you can see the wall comfortably. I want to explore what changes when you take the queen’s place in the encounter. You can keep your eyes open throughout.",
+    "hypothesis": "Taking the standing figure’s point of view will make my next act in the scene clearer than looking from outside it.",
+    "measure": "Clarity of my next act, from 0 (no act comes to mind) to 10 (I could describe and perform it).",
+    "a": "Look at the photograph as if you were standing where the upright figure stands. Follow the direction she faces. Silently finish the words “From here, I would…”",
+    "b": "Look at the same photograph from your ordinary seated position. Let your eye move across the two figures without taking either place. Silently finish the words “From here, I would…”",
+    "image": "library/images/E00616.jpg",
+    "credit": "Nefertari before Thoth, QV66, scene 14 · Museo Egizio, Torino",
+    "lineage": "The photograph gives us the queen, the scribe god and their arrangement. The change of viewpoint is my reconstruction. I chose it to test the idea, explored by Hancock and BassForge, that a living viewer can use a funerary scene as a route.",
+    "sourceKeys": ["hancock", "bassforge"],
+    "rival": "On a second viewing, you may already know where to look. Reversing the order on a repeat can help you notice that effect."
+  },
+  "6.7": {
+    "title": "Trace the two streams at Kom Ombo",
+    "opening": "Bring your attention to the vessels above the king. I’ll guide you through the same image twice. In one pass we’ll add a single spoken syllable.",
+    "hypothesis": "Saying SHa before tracing the streams will make it easier for me to hold both paths in attention than tracing in silence.",
+    "measure": "Ease of following both streams, from 0 (I lost both paths) to 10 (I followed both to their ends).",
+    "a": "Say SHa once in an easy speaking voice. Starting at the two vessels, trace each stream toward the king with your eyes. Let your breathing take its usual course.",
+    "b": "Begin in silence. Starting at the same two vessels, trace each stream toward the king with your eyes. Let your breathing take its usual course.",
+    "image": "library/images/Kom-Ombo-southern-facade-191.jpg",
+    "credit": "Kom Ombo, southern façade, scene 191 · de Morgan and colleagues, 1895, p. 145",
+    "rotate": true,
+    "lineage": "The Kom Ombo drawing records Horus and Thoth pouring over the king. De Stefano reads such a pair as two faculties, and his day 81 recording bears the syllable SHa. His particular photograph remains unidentified. I paired the syllable with this surviving relief as an experiment.",
+    "sourceKeys": ["dy81", "dymorgan"],
+    "rival": "Making any sound could mark the beginning of a task. If the spoken condition differs, repeat with an ordinary syllable of your choice in place of SHa."
+  },
+  "10.3": {
+    "title": "Return to the center at Kom Ombo",
+    "opening": "Look at the niche between the eyes and ears. De Stefano used this place to bring attention back to a center. Let’s see whether the paired details change your experience of returning.",
+    "hypothesis": "Visiting the two sides in turn will make the center easier for me to locate again.",
+    "measure": "Ease of finding the same center again, from 0 (I could not relocate it) to 10 (I returned directly).",
+    "a": "Settle your gaze on the middle of the niche. Visit the detail on the left, then the matching detail on the right, and return to your starting place. Repeat at a comfortable pace.",
+    "b": "Settle your gaze on the same middle point. Visit details around the niche in any order, then return to your starting place. Repeat at a comfortable pace.",
+    "image": "library/images/Kom-Ombo-hearing-niche.jpg",
+    "credit": "Rear niche at Kom Ombo · photograph by Rémih, CC BY-SA 3.0",
+    "lineage": "The paired eyes and ears survive on the rear relief. De Stefano directs visitors to notice this pairing. I chose an ordered pass and an unordered pass to test what the sequence adds.",
+    "sourceKeys": ["mdkom", "mdkphoto"],
+    "rival": "A fixed scanning order can help relocation with any symmetrical picture. A repetition using another paired image would test that alternative."
+  },
+  "4.8": {
+    "title": "Pass through the two lines at Abydos",
+    "opening": "Put six small marks on a sheet of paper in two facing rows of three. I’ll help you try a solitary version of a movement De Stefano describes at the Osireion. A fingertip can stand in for the object passed between people.",
+    "hypothesis": "A zigzag between the two rows will give me a stronger sense of meeting another person than following the rows in sequence.",
+    "measure": "Felt sense of encounter, from 0 (marks only) to 10 (a distinct sense of facing someone).",
+    "a": "Touch the first mark, then the one opposite it. Pass diagonally to the next pair. Keep moving across the gap until you have visited all six, then repeat.",
+    "b": "Use the same fingertip on the same six marks. Move down one row and back along the other. Visit each mark once per circuit, then repeat.",
+    "lineage": "In his June 8 recording De Stefano recounts people facing each other and passing a crystal between their higher hearts. BassForge reports on the sound of the same building. This paper exercise preserves the direction of passing. It leaves out the people, the chamber and the song.",
+    "sourceKeys": ["dy309v", "dybres"],
+    "rival": "The zigzag crosses a gap more often. A difference might follow from the movement itself even without imagining another person."
+  },
+  "5.4": {
+    "title": "Test a hidden target at a painted gate",
+    "opening": "At Nefertari’s first portal, the traveler faces a passage. Let’s give the waypoint hypothesis a question with a checkable answer. I’ll choose a concealed target before each guess and reveal the results together at the end.",
+    "hypothesis": "I will identify more concealed targets while viewing the gate than while viewing a plain field.",
+    "measure": "Correct choices out of four in each condition. Each target is independently selected from four shapes.",
+    "a": "Let your gaze rest on the painted gate for about twenty seconds. Notice any shape that comes to mind, then choose once.",
+    "b": "Let your gaze rest on the plain field for about twenty seconds. Notice any shape that comes to mind, then choose once.",
+    "image": "library/images/C01619.jpg",
+    "credit": "Nefertari’s first portal, QV66 · Museo Egizio, Torino",
+    "lineage": "BassForge proposes that burial-wall images could guide a traveler to information. The QV66 photograph gives us a specific gate. The four shapes, concealed draws and comparison field are my additions for testing that proposal.",
+    "sourceKeys": ["bassforge", "amduat"],
+    "rival": "Chance can readily produce a difference across four guesses per condition. The picture can also prime particular shapes. Repeat complete blocks and keep misses before treating a pattern as repeatable.",
+    "hidden": true
+  }
+}

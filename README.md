@@ -1,12 +1,14 @@
 # House of Life
 
+**Build a physical chamber.** [Install the Mendes receiver](http://127.0.0.1:18765/?room=mendes), [work with Kom Ombo’s eye and ear](http://127.0.0.1:18765/?room=address), or [choose from all five installations](http://127.0.0.1:18765/). Each includes a printable room kit, a guided passage and a comparison. [Read the installation guide](notes/chamber-installations.md).
+
 **Explore the 365 daily teachings.** [Browse by day, theme or site](http://127.0.0.1:18765/daily), [read the wall-by-wall source guide](notes/yosoy-daily-teachings.md) or [begin at Edfu](http://127.0.0.1:18765/?lesson=2.7).
 
 **Walk the Nile with Matías De Stefano.** Follow his instructions at [Kom Ombo’s rear relief](http://127.0.0.1:18765/?lesson=10.3), or take [the ten lessons in order](http://127.0.0.1:18765/?lesson=10.1). The [illustrated reading guide](notes/matias-de-stefano.md) includes his manual, the event songbook, two Nile itineraries and the fifteen King’s Chamber accounts.
 
-**Start with the esoteric guide.** [Enter the guided path](http://127.0.0.1:18765/?lesson=1.1) or [open the readings by purpose and interpreter](notes/esoteric-readings.md). The default guide asks what a particular sign might have enabled a living traveler to do. Try [BassForge on the path of light](http://127.0.0.1:18765/comparisons#optical), [Hancock at the fourth-hour doorway](http://127.0.0.1:18765/comparisons#corridor), or [Ashby on Isis taking Nefertari’s hand](http://127.0.0.1:18765/?lesson=1.5). There are 37 worked readings and [166 annotated public sources](catalogues/comparison-sources.csv).
+**Start with the esoteric guide.** [Enter the guided path](http://127.0.0.1:18765/?lesson=1.1) or [open the readings by purpose and interpreter](notes/esoteric-readings.md). The default guide asks what a particular sign might have enabled a living traveler to do. Try [BassForge on the path of light](http://127.0.0.1:18765/comparisons#optical), [Hancock at the fourth-hour doorway](http://127.0.0.1:18765/comparisons#corridor), or [Ashby on Isis taking Nefertari’s hand](http://127.0.0.1:18765/?lesson=1.5). There are 37 worked readings and [169 annotated public sources](catalogues/comparison-sources.csv).
 
-**Recording research.** Start with [the recording findings and wall comparisons](notes/recording-followup.md). The guide now includes 76 lessons, 95 ranked scenes or comparison groups and 157 timestamped passages from 110 recordings. The [follow-up audit](catalogues/recording-followup.csv) accounts for the nine caption gaps and all 313 previously screened recordings.
+**Recording research.** Start with [the recording findings and wall comparisons](notes/recording-followup.md). The guide now includes 78 lessons, 95 ranked scenes or comparison groups and 157 timestamped passages from 110 recordings. The [follow-up audit](catalogues/recording-followup.csv) accounts for the nine caption gaps and all 313 previously screened recordings.
 
 A private, conversational research library for Egyptian wall art, wisdom literature, and their modern interpreters. Open [Open the Guide.command](Open%20the%20Guide.command) on the prepared Mac. Select a teaching voice and ask a question. The language model and research material are installed locally on the prepared Mac. Follow-up questions use the recent conversation in the current tab.
 
@@ -18,7 +20,7 @@ For BassForge, open the [illustrated investigation of Nedjmet’s papyrus](notes
 
 ## Follow the guided path
 
-Ten phases contain 76 lessons. Begin by looking at Nefertari before Thoth, then learn a sign, read a gate, place scenes in a room, follow the sun’s journey and compare accounts of ritual sound. Later phases include a tabletop model and a viewing exercise, a comparison of dream accounts, and a close reading of the images actually shown in modern recordings. Phase nine asks which ancient words describe a living reader, reciter or ritual performer. Each lesson gives an activity, an identifiable source and a question to carry forward.
+Ten phases contain 78 lessons. Begin by looking at Nefertari before Thoth, then learn a sign, read a gate, place scenes in a room, follow the sun’s journey and compare accounts of ritual sound. Later phases include a tabletop model and a viewing exercise, a comparison of dream accounts, and a close reading of the images actually shown in modern recordings. Phase nine asks which ancient words describe a living reader, reciter or ritual performer. Each lesson gives an activity, an identifiable source and a question to carry forward.
 
 Use “phase two, subphase three,” “next phase,” or “resume my path” from the question boxes. Questions asked inside a lesson carry its source and exercise into the guide’s answer. You can move freely; **Mark complete** records completion separately from navigation. The current lesson, completion marks and optional observations persist in this browser on this computer. Notes stay in the browser and are not included automatically in a model request. Clearing site data removes these records. This is a modern course, and any timing, sequence or exercise is a teaching choice.
 

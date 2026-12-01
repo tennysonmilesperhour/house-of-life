@@ -1444,6 +1444,33 @@
         ],
         "minutes": 12,
         "imageCredit": "The Metropolitan Museum of Art, Rogers Fund, 1911 · Open Access"
+      },
+      {
+        "id": "6.8",
+        "title": "Mendes · the shrine as receiver",
+        "context": "In his Mendes film at 1:06, Tyler Engle proposes a shrine that receives knowledge. Zecchi identifies the standing naos as Shu’s. The opening faces north in the southwest corner of a four-shrine court. Shu is identified on the doorjambs and lintel. The other three recipients were Ra, Geb and Osiris. Reconstructions disagree on the placement of Ra and Osiris.",
+        "opening": "Build the open face of the shrine BassForge calls a receiver, address one question to it, and test what the surround contributes.",
+        "practice": "Mark north and the southwest quarter of your space. Place a tabletop and a freestanding open-front surround in that quarter, with the opening facing north. Set the shrine photograph on the backboard. Mark a viewing seat to its north facing south. Keep the sides, light and access comfortable. The print substitutes for the granite front; leave the recess empty. Record whether you used compass north or a room-relative axis. From the north viewing mark face the shrine. Let your gaze find the border of the opening and then the empty recess. Address the same question once, using the same voice or silence. Allow an answer or silence to take form, then turn away.",
+        "check": "Hold the photograph, question, compass direction, viewing position and time steady. Alternate the open surround and plain backboard. On another day repeat with the order reversed.",
+        "sources": [
+          [
+            "Engle at Mendes · 1:06",
+            "https://www.youtube.com/watch?v=ihy1HbvatlU&t=66s",
+            ""
+          ],
+          [
+            "Zecchi · shrine court",
+            "https://www.sidestone.com/openaccess/9789088907951.pdf#page=83",
+            ""
+          ],
+          [
+            "Unger · Shu shrine photograph",
+            "https://commons.wikimedia.org/wiki/File:TellRubaShrine.jpg",
+            "library/images/TellRubaShrine.jpg"
+          ]
+        ],
+        "minutes": 20,
+        "imageCredit": "Roland Unger · CC BY-SA 3.0"
       }
     ]
   },
@@ -3012,6 +3039,43 @@
           ]
         ],
         "minutes": 8
+      },
+      {
+        "id": "10.11",
+        "title": "Switch the glyph address at Kom Ombo",
+        "opening": "I am treating the eye and ear as candidate selectors. The testable proposal is that the ear biases the first content toward words or sound and the eye toward images, with a stronger split at the mount on the room’s central axis. BassForge supplies the broader conjecture that an icon and chamber work together to select information. He does not identify these two glyphs with these two streams. This mapping is my hypothesis.",
+        "context": "The original rear relief at Kom Ombo places an eye above an ear on both sides of a recess. Minas-Nerpel locates this composition between the local gods and associates it with the hearing of petitions. De Stefano directs attention to the paired senses on this wall. The separate, equal-sized glyph cards in this kit are crops from Rémih’s photograph of that same surface.",
+        "practice": "Mount an eye or ear card at one of two positions. Give one unedited account per trial before choosing its content class. Run all eight assignments with the same starting state and question.",
+        "check": "Which difference survived a change of position? What would count against the proposed mapping?",
+        "sources": [
+          [
+            "BassForge on burial-wall navigation and downloads",
+            "https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s",
+            ""
+          ],
+          [
+            "Kom Ombo · walking the gates and finding the paired senses",
+            "https://www.youtube.com/watch?v=nGTpni1prqw&t=170s",
+            ""
+          ],
+          [
+            "Kom Ombo · eyes and ears beside the rear niche",
+            "https://commons.wikimedia.org/wiki/File:Wall_relief_Kom_Ombo1.JPG",
+            "library/images/Kom-Ombo-hearing-niche.jpg"
+          ],
+          [
+            "Kom Ombo II, scene 938 · rear cult relief",
+            "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5036/1/Minas_Nerpel_The_Contra_Temple_2018.pdf",
+            ""
+          ],
+          [
+            "Book of the Heavenly Cow, rubric in Seti I’s tomb",
+            "https://github.com/simondschweitzer/aed-tei/blob/v1.0/files/WHEOIX5P5ZAVVFU4BGO6OWASV4_st.xml#L269",
+            ""
+          ]
+        ],
+        "minutes": 18,
+        "imageCredit": "Rémih · CC BY-SA 3.0"
       }
     ]
   }

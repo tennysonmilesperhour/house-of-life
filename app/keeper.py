@@ -1,0 +1,75 @@
+"""A single conversational guide grounded in the current exercise and its sources."""
+import json
+import re
+from pathlib import Path
+
+from comparisons import SOURCES
+
+PRACTICES=json.loads(Path(__file__).with_name('practices.json').read_text())
+
+def practice_for(lesson):
+    p=PRACTICES.get(lesson['id'])
+    for room in ROOMS.values():
+        if room['lesson']==lesson['id']:
+            return dict(title=room['name'],opening=room['aim'],hypothesis=room['prediction'],measure=room['metric'],a=room['stations'][0]['act'],b=room['compare'],lineage=room['basis']+' '+room['mechanism'],rival=room['alternative'],sourceKeys=room['sources'])
+    if p:
+        return p
+    return {
+        'title':lesson['title'], 'opening':'I’ll help you try this lesson as a small personal experiment. We can adapt the question before we begin.',
+        'hypothesis':'Following the sequence will give me a clearer account of what changes in the scene than an undirected first reading.',
+        'measure':'Clarity of what changed, from 0 (I could name nothing) to 10 (I could reconstruct the sequence).',
+        'a':lesson['practice'],
+        'b':'Use the same picture, passage or diagram for the same amount of time. Follow it in an order you choose. Then describe what changed in one sentence.',
+        'lineage':lesson['context'], 'rival':'Learning the material on the first pass can affect the next pass. Try the order reversed on a different occasion.'}
+
+def library_for(lesson):
+    p=practice_for(lesson)
+    refs=[[SOURCES[k]['Title'],SOURCES[k]['Read'],SOURCES[k]['Local file']] for k in p.get('sourceKeys',[])]
+    return list({s[1]:s for s in lesson['sources']+refs}.values())
+
+def speaker_note():
+    return ('Speak as the Keeper, one contemporary guide who draws from the archive. Address the participant as you. '
+            'When they ask to practice, give one action and wait for their observation. '
+            'When they ask for a theory, propose a specific mechanism, a competing explanation and a comparison they can actually make. '
+            'Give priority to their question and their own recorded words. Never invent a sensation, agreement or outcome for them. '
+            'Use sources to ground a rite without taking turns impersonating authors.')
+
+def session_question(q, lesson, state):
+    """Only participant-submitted fields enter the prompt, at the point of asking."""
+    p=practice_for(lesson)
+    refs=library_for(lesson)
+    stage=state['stage']
+    guide_text=state.get('instruction','') or p['opening']
+    source_rows=[dict(id=0,title=t,kind='Practice source',body='Source for '+lesson['title']+'.',url=url,local=local,extra='') for t,url,local in refs[:8]]
+    text=q.casefold()
+    if re.search(r'\b(pause|overwhelm\w*|uncomfortable|afraid|dizzy|stop)\b',text):
+        return 'Pause here. Set the image aside, feel the surface supporting you and look around the room. You can leave this session where it is. If you return, I’ll keep your place.',[]
+    if state.get('room') in ROOMS and re.search(r'\b(stream|address|database|chip|information|mechanism)\b',text):
+        room=ROOMS[state['room']]
+        return room['mechanism']+' '+room['address'],source_rows
+    if state.get('room') in ROOMS and re.search(r'where.*(?:put|mount|stand)|orient|layout|position|how.*(?:arrange|set up)',text):
+        return ROOMS[state['room']]['layout'],source_rows
+    if re.search(r'what.*(?:do next|do now)|next step|repeat.*(?:instruction|step)|walk me through|what do i do',text):
+        return guide_text,[]
+    if re.search(r'who|source|where.*come from|ancient|invent|reconstruct',text) and not re.search(r'what if|why|how',text):
+        return p['lineage'],source_rows
+    if re.search(r'nothing|no difference|felt the same|didn.t feel',text):
+        return 'Write down exactly that, even if you expected something vivid. Use the same scoring rule on the next pass. An unchanged experience belongs in your record.',[]
+    if re.search(r'what.*(?:show|prove)|confound|chance|other explanation|validate|what would count',text) and stage!='before':
+        return p['rival']+' I would compare another complete run with the same prediction before revising it.',source_rows
+    return None,source_rows
+
+ROOMS=json.loads(Path(__file__).with_name('rooms.json').read_text())
+BASS_TRAILS=[
+    ['How Engle describes a receiver · Matt Beall interview, 56:06','https://www.youtube.com/watch?v=vXmE_PSHEzY&t=3366s','Asked what a download means, Engle uses a Gothic cathedral and inner knowing to explain his proposal.'],
+    ['Burial imagery as directions for contact · Engle, 1:12:13','https://www.youtube.com/watch?v=ruVJE9po3-U&t=4333s','Engle describes imagery as directions for contact and access to inherited information. The specific eye/ear trial is the Keeper’s synthesis.'],
+    ['Receiving knowledge · Mendes, 1:06','https://www.youtube.com/watch?v=ihy1HbvatlU&t=66s','Engle proposes that a shrine could act as a receiver. The surviving north-facing shrine in the southwest part of the Mendes court is attributed to Shu.'],
+    ['The Mendes court · Zecchi, fig. III.14','https://www.sidestone.com/openaccess/9789088907951.pdf#page=83','The four shrines have distinguishable positions and divine recipients. The court plan supplies a concrete analogy for multiple addresses.'],
+    ['Different rooms, different responses · Osireion, 28:13','https://www.youtube.com/watch?v=Ol9r7YqRMPI&t=1693s','Engle reports 68–137 Hz for larger chambers and 114–137 Hz for side chambers. His own plan concerns architectural locations. No measured glyph-to-frequency table is supplied.'],
+    ['Measured temple acoustics · Dendera research project','https://www.ircam.fr/en/research/projects/144','The Dendera work provides a way to distinguish an acoustic property of a room from the reported experience of a person in it.']]
+def room_data():
+    result={}
+    for key,room in ROOMS.items():
+        sources=[[SOURCES[k]['Title'],SOURCES[k]['Read'],SOURCES[k]['Observation']] for k in room['sources']]
+        result[key]=dict(room,readings=sources)
+    return {'rooms':result,'trails':BASS_TRAILS}

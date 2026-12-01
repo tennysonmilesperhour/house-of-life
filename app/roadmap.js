@@ -23,7 +23,8 @@ function button(title, action, cls) {
 function teach(id, message='') {
     if (!valid(id)) return;
     current = id; savePath();
-    for (const key of ['dialogue','library']) by(key).hidden = true;
+    by('keeperTab').setAttribute('aria-pressed',false);
+    for (const key of ['dialogue','library','initiation']) by(key).hidden = true;
     by('path').hidden = false;
     for (const key of ['consult','browse','pathTab']) by(key).setAttribute('aria-pressed', key === 'pathTab');
     const n = lessons.findIndex(s => s.id === id), step = lessons[n];
@@ -53,6 +54,7 @@ function teach(id, message='') {
     card.append(sources);
     const practice=element('section','','panel');
     practice.append(element('h3','Try it'),element('p',step.practice),element('h3','Before you move on'),element('p',step.check));
+    practice.append(button('Have the Keeper guide me through this',()=>window.startPractice(id),'primary'));
     card.append(practice);
     const label=element('label','Your observation (optional)'); label.htmlFor='pathNote';
     const note=document.createElement('textarea');note.id='pathNote';note.value=notes[id]||'';
