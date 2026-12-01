@@ -45,6 +45,9 @@ def session_question(q, lesson, state):
     if re.search(r'\b(pause|overwhelm\w*|uncomfortable|afraid|dizzy|stop)\b',text):
         return 'Pause here. Set the image aside, feel the surface supporting you and look around the room. You can leave this session where it is. If you return, I’ll keep your place.',[]
     key=state.get('room')
+    if key in ROOMS and re.search(r'\b(lamps?|lighting|brightness|illumination|glare)\b',text) and not re.search(r'ancient|historical|inscription|text says|source',text):
+        return ('Use the lamps to light the face of the print evenly. From your viewing mark, move a lamp until glare and hard shadows clear the printed signs. '
+                'Mark both lamp positions and keep their brightness fixed through every pass. This is my lighting control for your reconstruction.'),[]
     if key in ROOMS and re.search(r'from (?:my|a|the) chair|stay seated|remain seated|do this seated|without standing|wheelchair',text):
         seats={
             'mendes':'Set your chair north of the open face, looking south into the recess. Place the photograph at your seated eye height. Keep the chair on that mark when the surround comes off.',
