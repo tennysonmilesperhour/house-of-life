@@ -1,5 +1,9 @@
 # House of Life
 
+House of Life is a local guide to five physical installations based on Egyptian temples and tombs. You can read the [installation guide](notes/chamber-installations.md) and print the [room kits](library/room-kits) directly from GitHub.
+
+**Run the interactive guide on an Apple Silicon Mac.** Download **House-of-Life-portable-repository.zip** from the [guide and research library release](https://github.com/tennysonmilesperhour/house-of-life/releases/latest), extract it, and open **Open the Guide.command**. The first launch uses an internet connection to install the local model and runner. Once the guide opens, the chamber links below work on that Mac. Session notes stay in your browser.
+
 **Build a physical chamber.** [Install the Mendes receiver](http://127.0.0.1:18765/?room=mendes), [work with Kom Ombo’s eye and ear](http://127.0.0.1:18765/?room=address), or [choose from all five installations](http://127.0.0.1:18765/). Each includes a printable room kit, a guided passage and a comparison. [Read the installation guide](notes/chamber-installations.md).
 
 **Explore the 365 daily teachings.** [Browse by day, theme or site](http://127.0.0.1:18765/daily), [read the wall-by-wall source guide](notes/yosoy-daily-teachings.md) or [begin at Edfu](http://127.0.0.1:18765/?lesson=2.7).
@@ -10,7 +14,7 @@
 
 **Recording research.** Start with [the recording findings and wall comparisons](notes/recording-followup.md). The guide now includes 78 lessons, 95 ranked scenes or comparison groups and 157 timestamped passages from 110 recordings. The [follow-up audit](catalogues/recording-followup.csv) accounts for the nine caption gaps and all 313 previously screened recordings.
 
-A private, conversational research library for Egyptian wall art, wisdom literature, and their modern interpreters. Open [Open the Guide.command](Open%20the%20Guide.command) on the prepared Mac. Select a teaching voice and ask a question. The language model and research material are installed locally on the prepared Mac. Follow-up questions use the recent conversation in the current tab.
+A locally run conversational research library for Egyptian wall art, wisdom literature, and their modern interpreters. Open [Open the Guide.command](Open%20the%20Guide.command) on the prepared Mac. Select a teaching voice and ask a question. The language model and research material are installed locally on the prepared Mac. Follow-up questions use the recent conversation in the current tab.
 
 ## Where to begin
 
