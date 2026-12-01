@@ -18,7 +18,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit, unquote, parse_qs
 from urllib import request
 from comparisons import CASES, VOICE, ESOTERIC, SOURCES, PROTOCOL, comparative, matching_cases, normalized, room
-from keeper import PRACTICES, library_for, practice_for, room_data, ROOMS, session_question, speaker_note
+from keeper import PRACTICES, library_for, practice_for, room_data, ROOMS, WORKINGS, session_question, speaker_note
 from daily import lookup as daily_lookup, named_days, page as daily_page
 from corpus import page as corpus_page, passage_record
 from archive import ROOT, MODES, chamber_group_keys, context, focused_context, search, DB, LOCK, comparison_records
@@ -206,6 +206,10 @@ def answer(q,mode,hist,focus=None,lesson_id=None,session=None):
                 row['body']=entry['Observation']+' '+entry['Boundary']
         refs.insert(0,dict(id=0,title='The Keeper’s installation · '+practice['title'],kind='Modern working reconstruction',
                            body=practice['lineage']+' '+practice['rival'],url='/notes/chamber-installations.md',local='',extra=''))
+        if session['stage'] in ('working','workingClose'):
+            working=WORKINGS[session['room']]
+            refs[0]['title']=working['title']
+            refs[0]['body']=working['lineage']+' '+working['capacity']
     evidence='\n\n'.join(f'[{i}] {r["title"]} | {r["kind"]}\n{r["body"][:1600]}' for i,r in enumerate(refs,1))
     system=('You are a source-grounded digital guide to Egyptian wisdom and imagery. '+MODES[mode]+
         ' The voice is a modern literary reconstruction. Never claim to be an actual deceased person, channel a being, or speak from ancient memory. '
@@ -227,6 +231,10 @@ def answer(q,mode,hist,focus=None,lesson_id=None,session=None):
                  'Answer practical questions about placement or posture with one physical action and a reason. '
                  'Use tentative language for the causal mechanism. Never tell the participant that an image will sharpen perception or identify the source of an impression. '
                  'Cite records for source claims. Give instructions in your own words. For procedural guidance a citation is optional.')
+    if session and session['stage'] in ('working','workingClose'):
+        system+=(' Speak as the Keeper accompanying one ritual. Attend to the question or impression the participant actually gave. '
+                 'Offer one next act specific to this wall. Leave silence and uncertainty available. '
+                 'Use the participant’s own image as their image. Keep divine attribution and supernatural attainment open.')
     if not session and comparative(q,mode):
         system += ' ' + PROTOCOL + ' Use up to four brief paragraphs for this comparison.'
     if not session and mode == ESOTERIC:
@@ -269,6 +277,8 @@ def answer(q,mode,hist,focus=None,lesson_id=None,session=None):
         if session:
             message=('I can take you through the current step. '+session['instruction']+
                      ' If your experience differs from the prediction, write down the difference in your own words.')
+            if session['stage'] in ('working','workingClose'):
+                message=session['instruction']
             error='The live response was unavailable. The guided session is available.'
         elif mode==ESOTERIC and not focus and not lesson_id and matching_cases(q):
             case=matching_cases(q)[0]
@@ -333,7 +343,8 @@ class Handler(BaseHTTPRequestHandler):
             if session is not None:
                 fields={'stage','instruction','intention','prediction','metric','observations','previous','room'}
                 if not lesson or focus or not isinstance(session,dict) or session.keys()-fields:raise ValueError
-                if session.get('stage') not in ('before','pass','guess','review','setup','arrival','riteEntry','ritePass','riteRecord','riteClose') or not isinstance(session.get('instruction'),str):raise ValueError
+                if session.get('stage') not in ('before','pass','guess','review','setup','arrival','riteEntry','ritePass','riteRecord','riteClose','working','workingClose') or not isinstance(session.get('instruction'),str):raise ValueError
+                if session['stage'] in ('working','workingClose') and not session.get('room'):raise ValueError
                 if any(not isinstance(v,str) or len(v)>2200 for v in session.values()):raise ValueError
                 if session.get('room') and (session['room'] not in ROOMS or ROOMS[session['room']]['lesson']!=lesson):raise ValueError
                 mode=ESOTERIC

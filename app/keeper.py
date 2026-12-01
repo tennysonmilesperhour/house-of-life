@@ -45,6 +45,32 @@ def session_question(q, lesson, state):
     if re.search(r'\b(pause|overwhelm\w*|uncomfortable|afraid|dizzy|stop)\b',text):
         return 'Pause here. Set the image aside, feel the surface supporting you and look around the room. You can leave this session where it is. If you return, I’ll keep your place.',[]
     key=state.get('room')
+    if stage in ('working','workingClose') and key in WORKINGS:
+        working=WORKINGS[key]
+        if re.search(r'what.*(?:carry|brought forward|last working)|remind me.*(?:last|previous)',text):
+            previous=state.get('previous','').strip()
+            return ('Your words from the working: “'+previous+'.”' if previous else 'This is the place to begin. Give me the question you brought to the wall.'),[]
+        if re.search(r'(?:how|when).*(?:ready|move on|go deeper)|repeat the working',text):
+            return ('You can stay with this threshold. Repeat the inward act once and keep your first account intact. '+working['inward']+' When you can name what changed or stayed the same, you can close for today.'),[]
+        if re.search(r'purpose|what.*(?:learning|practicing|practising)|why.*(?:this|here)',text):
+            return working['capacity']+' '+guide_text,[]
+        if re.search(r'ancient|historic|source|translated|who wrote|invent|where.*come from',text):
+            for source_key in working.get('sourceKeys',[]):
+                ref=SOURCES[source_key]
+                source_rows.insert(0,dict(id=0,title=ref['Title'],kind='Ritual source',body=ref['Observation'],url=ref['Read'],local='',extra=''))
+            return working['lineage'],source_rows
+        if re.search(r'nothing|quiet|silence|no image|no answer|no vision',text):
+            return working['quiet'],[]
+        if re.search(r'distract|wander|scattered|lost my place',text):
+            return working['tangled'],[]
+        if re.search(r'what.*(?:mean|received)|interpret|was (?:it|that) real|was (?:it|that) (?:a god|shu)',text):
+            observed=state.get('observations','').strip()
+            lead=('You recorded “'+observed[:220]+'.” ') if observed else 'Keep the first impression in your own words. '
+            return lead+working['discern'],[]
+        if re.search(r'what.*(?:say|speak)|words of (?:the|my) (?:rite|invocation)',text):
+            return working['utterance'],[]
+        if re.search(r'next|repeat|what do i do|lead me|guide me|walk me through',text):
+            return guide_text,[]
     if key=='dendera' and stage=='pass' and re.search(r'which (?:sign|figure)|where.*(?:aim|point)',text):
         return guide_text,[]
     if key=='dendera' and re.search(r'\b(sound|bell|rattle|sistrum|return cue)\b',text):
@@ -78,6 +104,7 @@ def session_question(q, lesson, state):
         return p['rival']+' I would compare another complete run with the same prediction before revising it.',source_rows
     return None,source_rows
 
+WORKINGS=json.loads(Path(__file__).with_name('workings.json').read_text())
 ROOMS=json.loads(Path(__file__).with_name('rooms.json').read_text())
 BASS_TRAILS=[
     ['Light selects a sign, sound marks the return · Third Eye Drops, 53:28','https://www.youtube.com/watch?v=LBlrOxqRzoc&t=3208s','Engle’s clearest account of the two distinct operations. Phase 5.9 puts his Dendera proposal into a physical room.'],
@@ -90,6 +117,6 @@ BASS_TRAILS=[
 def room_data():
     result={}
     for key,room in ROOMS.items():
-        sources=[[SOURCES[k]['Title'],SOURCES[k]['Read'],SOURCES[k]['Observation']] for k in room['sources']]
+        sources=[[SOURCES[k]['Title'],SOURCES[k]['Read'],SOURCES[k]['Observation']] for k in room['sources']+WORKINGS[key].get('sourceKeys',[])]
         result[key]=dict(room,readings=sources)
-    return {'rooms':result,'trails':BASS_TRAILS}
+    return {'rooms':result,'trails':BASS_TRAILS,'workings':WORKINGS}

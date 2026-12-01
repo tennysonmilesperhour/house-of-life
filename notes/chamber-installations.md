@@ -1,5 +1,9 @@
 # Build a room and consult the Keeper
 
+**[Begin the six workings with the Keeper](http://127.0.0.1:18765/?initiation=1).** Enter Kom Ombo with a petition, name the three offices at Nefertari’s gate, work by light and sound at Dendera, address Shu at Mendes, animate a figure from Nedjmet’s papyrus in imagination, then return to the listening wall with an act of your own. Each working takes you through the installation one instruction at a time. The Keeper responds to what you report and brings your chosen words into the next room. You can pause and return on another day.
+
+The order, vows and invocations are contemporary compositions unless a translation is identified at the point of use. At Nefertari’s first gate the three English epithets come from the recorded wall text. The Keeper asks you to bring them to the threshold in memory. [Getty Conservation Institute, text panel 13, printed p. 95](https://d2aohiyo3d3idm.cloudfront.net/publications/virtuallibrary/0892364157.pdf#page=101)
+
 Start with the temple or sign you want to work with. The guide gives you a floor plan, print-size plates, a viewing position and spoken or silent instructions. Each installation has a passage you can work through intact and a comparison you can run afterward. The original photograph, inscription or recording sits beside the guide’s interpretation.
 
 | Where to begin | What to install | The proposed stream and what you can test |

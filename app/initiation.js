@@ -14,7 +14,7 @@ function installation(code) {
     return glyphs[glyph]+' at '+mounts[mount];
 }
 let preparing=false;
-let rooms, trails, practices, run = null, kind = 'home', saveIssue = '', thread = 0;
+let rooms, trails, workings, practices, run = null, kind = 'home', saveIssue = '', thread = 0;
 const el = (tag,text='',cls='') => element(tag,text,cls);
 function act(label,fn,primary=false) {
     const b=el('button',label,primary?'primary':''); b.type='button'; b.onclick=fn; return b;
@@ -54,7 +54,7 @@ function err(msg){const node=by('sessionError');if(node){node.textContent=msg;no
 function go(view){kind=view;render();root.scrollIntoView({block:'start'})}
 function newRun(key,id,previous=null) {
     const room=rooms[key],p=room||practices[id];if(!p)return;
-    const old=entries().find(x=>x.room===key&&x.lesson===id&&!x.finished&&!x.closed);
+    const old=entries().find(x=>x.room===key&&x.lesson===id&&x.plan.mode!=='working'&&!x.finished&&!x.closed);
     if(old&&!previous){run=old;go(old.stage);return}
     run={id:crypto.randomUUID(),room:key,lesson:id,stage:'setup',started:new Date().toISOString(),prior:previous?.id||'',index:0,station:0,records:[],chat:[],
         plan:previous?Object.assign({},previous.plan):{mode:room?.routing?'routing':'experience',intention:'',prediction:p.prediction||p.hypothesis,metric:p.metric||p.measure,direction:'higher',width:'',length:'',position:'',light:room?.light||'Steady diffuse light',voice:'Silent question',state:'Ordinary alertness',duration:'60',revised:'',variantA:room?'':p.a,variantB:room?'':p.b},
@@ -65,7 +65,7 @@ function resume(s){run=s;go(run.stage)}
 function setStage(s){run.stage=s;save();go(s)}
 function roomOf(){return rooms[run.room]}
 function material(){return roomOf()||practices[run.lesson]}
-function runName(s){return rooms[s.room]?.name||practices[s.lesson]?.title||'Practice'}
+function runName(s){if(s.plan.mode==='working')return workingTitle(s);return rooms[s.room]?.name||practices[s.lesson]?.title||'Practice'}
 function citationList(refs){
     const list=el('ul');for(const [name,url] of refs){const li=el('li');li.append(link(name,url));list.append(li)}return list;
 }
@@ -86,9 +86,126 @@ function diagram(r){
         const p=el('span',txt,txt==='Viewing mark'?'viewpoint':'mount');p.style.left=x+'%';p.style.top=y+'%';board.append(p)}
     f.append(board,el('figcaption','Relative floor plan. '+(w>0&&len>0?'Your room: '+w+' × '+len+' m. ':'')+'Labels match the printed plates.'));return f;
 }
+// Each working keeps its own account. A cycle carries the participant’s chosen words forward.
+const workingSteps = ['Prepare the space','Gather your attention','Give the address','Turn inward','Receive','Discern','Close the working'];
+const forms = {distinct:'Something distinct came',quiet:'It stayed quiet',tangled:'My attention scattered'};
+function workingOf(){return workings[run.room]}
+function workingNumber(key){return Object.keys(workings).indexOf(key)+1}
+function workingTitle(s){return 'Working '+workingNumber(s.room)+' · '+workings[s.room].title}
+function latestWorking(){return entries().find(s=>s.plan.mode==='working')}
+function newWorking(key,previous=null){
+    const room=rooms[key];
+    const id=crypto.randomUUID();
+    run={id,room:key,lesson:room.lesson,stage:'working',station:0,started:new Date().toISOString(),
+        cycle:previous?.cycle||id,prior:previous?.id||'',carryIn:previous?.conclusion||'',priorAct:previous?.deed||'',
+        plan:{mode:'working',intention:'',prediction:'',metric:''},records:[],chat:[],draft:{report:'',form:'',discernment:''}};
+    save();go('working');
+}
+function takeNext(s){
+    const next=Object.keys(workings)[workingNumber(s.room)];
+    if(!next)return;
+    const existing=entries().find(x=>x.prior===s.id&&x.plan.mode==='working');
+    if(existing)resume(existing);else newWorking(next,s);
+}
+function enterCycle(){
+    const last=latestWorking();
+    if(last)resume(last);else newWorking(Object.keys(workings)[0]);
+}
+function workingCue(){
+    const w=workingOf();
+    return [w.prepare,w.opening,w.utterance,w.inward,'Tell me the first thing you remember as you turned back. A few words are enough.',w[run.draft.form==='distinct'?'discern':run.draft.form]||w.discern,w.integration][run.station];
+}
+function advanceWorking(){
+    run.station++;
+    save();go('working');
+}
+function closeWorking(){
+    run.records.push({condition:'working',report:run.draft.report,state:forms[run.draft.form],discernment:run.draft.discernment,at:new Date().toISOString()});
+    run.finished=new Date().toISOString();setStage('workingClose');
+}
+function cueAudio(s,cue){
+    const speech=window.speechSynthesis;
+    if(!speech||!window.SpeechSynthesisUtterance)return;
+    const voice=speech.getVoices().find(v=>v.localService&&/^en\b/i.test(v.lang));
+    if(!voice)return;
+    const b=act('Hear this instruction',()=>{
+        speech.cancel();const line=new SpeechSynthesisUtterance(cue);line.voice=voice;line.rate=.88;speech.speak(line);
+    });
+    s.append(b);
+}
+function workingView(){
+    const s=el('section'),w=workingOf(),r=roomOf(),i=run.station,cue=workingCue();
+    s.append(el('p','Working '+workingNumber(run.room)+' of '+Object.keys(workings).length+' · '+r.name,'stamp'),
+        el('h3',workingSteps[i]),el('p',cue,'guideWords'));
+    cueAudio(s,cue);
+    if(i===0){
+        s.append(printLink(r),details('See the installation and plates',el('p',r.layout),diagram(r),
+            ...r.stations.filter(st=>!st.control).map(photo)),details('Where this working comes from',el('p',w.lineage),citationList(r.readings)));
+        if(run.carryIn){
+            s.append(el('h3','From the last working'),el('blockquote',run.carryIn),el('p',run.priorAct));
+            input(s,'What happened when I took that into my day? (optional)',run.returnNote,v=>run.returnNote=v,{multi:true});
+        }
+        s.append(el('p',w.invitation));
+        input(s,'What I bring to this working',run.plan.intention,v=>run.plan.intention=v,{multi:true});
+        s.append(act('I am ready at the wall',()=>{
+            if(!run.plan.intention.trim())return err('Give me a few words for what you bring into this room.');
+            advanceWorking();
+        },true));
+    }else if(i<=3){
+        if(i===2)s.append(el('blockquote',run.plan.intention));
+        const plate=r.passage[Math.min(i-1,r.passage.length-1)].plate;
+        s.append(details('See the plate',photo(r.stations.find(st=>st.key===plate))),
+            act(['','I have gathered my attention','I have given the address','I have returned'][i],advanceWorking,true));
+    }else if(i===4){
+        input(s,'My first impression',run.draft.report,v=>run.draft.report=v,{multi:true});
+        s.append(el('p','When you are ready, tell me how it was for you.'));
+        for(const [k,label] of Object.entries(forms))s.append(act(label,()=>{
+            if(!run.draft.report.trim()&&k!=='quiet')return err('Give me the first thing you recall, even if it was a distraction.');
+            if(!run.draft.report.trim())run.draft.report='Silence';
+            run.draft.form=k;advanceWorking();
+        }));
+    }else if(i===5){
+        s.append(el('blockquote',run.draft.report));
+        input(s,'What I notice on a second look (optional)',run.draft.discernment,v=>run.draft.discernment=v,{multi:true});
+        const revisit=details('Stay with this threshold once more',el('p','Return to the same position and repeat the inward act once. Keep the first account intact.'));
+        revisit.append(el('p',w.inward));
+        input(revisit,'What changed or stayed the same on returning? (optional)',run.revisit,v=>run.revisit=v,{multi:true});
+        s.append(revisit,act('Bring me back to the room',advanceWorking,true));
+    }else{
+        s.append(el('p','Face the ordinary room. Name one thing you can see here. You may leave any question unanswered.'));
+        input(s,'My act or occasion to revisit this',run.deed,v=>run.deed=v,{multi:true});
+        input(s,'Words I choose to carry forward',run.conclusion,v=>run.conclusion=v);
+        s.append(act('Close this working',()=>{
+            if(!run.deed?.trim()||!run.conclusion?.trim())return err('Choose a reminder and a time or act. “Leave this open” is a valid choice.');
+            closeWorking();
+        },true));
+    }
+    return s;
+}
+function workingClose(){
+    const s=el('section'),n=workingNumber(run.room),total=Object.keys(workings).length;
+    s.append(el('h3','What you carried out'),el('blockquote',run.conclusion),el('p',run.deed),
+        details('Read my account',el('p',run.plan.intention),el('p',run.draft.report),el('p',run.draft.discernment),el('p',run.revisit||'')));
+    if(n<total)s.append(el('p','Return when you have had the chance to take this working into your day.'),
+        act('Continue to working '+(n+1)+' · '+Object.values(workings)[n].title,()=>takeNext(run),true));
+    else{
+        s.append(el('h3','The six workings in your words'));
+        const cycle=entries().filter(x=>x.cycle===run.cycle&&x.finished).sort((a,b)=>workingNumber(a.room)-workingNumber(b.room));
+        for(const item of cycle)s.append(section(workings[item.room].title,item.conclusion+' — '+item.deed));
+        s.append(el('p','After the occasion you chose, come back to your first petition. What can you hear in it now that you missed at the beginning?'));
+        input(s,'After taking the last working into my day',run.followThrough,v=>run.followThrough=v,{multi:true});
+        s.append(act('Export my six workings',()=>download(entries().filter(x=>x.cycle===run.cycle))),act('Begin a fresh cycle',()=>newWorking(Object.keys(workings)[0])));
+    }
+    s.append(act('Export this working',()=>download([run])));return s;
+}
+
 function overview(){
     screen();root.replaceChildren();const last=entries().find(s=>!s.finished&&!s.closed);
-    if(last)root.append(group(act('Resume · '+runName(last),()=>resume(last),true)));
+    const cycle=latestWorking();
+    root.append(el('h2','The six workings'),el('p',cycle?'Your words from each working travel with you. Return to the point where you paused.':'Begin at Kom Ombo with a petition you have never quite managed to say. I will meet you at the wall, give you the words for the first address, and wait while you listen.'),
+        group(act(cycle?'Return to my initiation':'Begin my initiation',enterCycle,true)),
+        details('The route through the six workings',...Object.values(workings).map((w,i)=>section((i+1)+' · '+w.title,w.capacity))));
+    if(last&&last.plan.mode!=='working')root.append(group(act('Resume · '+runName(last),()=>resume(last),true)));
     root.append(el('h2','Choose a chamber'));
     const cards=el('div','','roomCards');
     for(const [key,r] of Object.entries(rooms)){
@@ -101,9 +218,10 @@ function overview(){
     const ask=el('form','','panel');ask.append(el('label','Tell me what you want to do'));const field=el('textarea');field.setAttribute('aria-label','Tell the Keeper what you want to do');field.placeholder='Take me through the gate, help me set up the listening chamber, or test whether a glyph gives access to hidden information.';ask.append(field);
     const send=el('button','Speak to the Keeper','primary');send.type='submit';ask.append(send);
     ask.onsubmit=e=>{e.preventDefault();const v=field.value.trim();if(!v)return;
+        if(window.routeInitiation(v))return;
         if(/resume|continue where/i.test(v)&&last){resume(last);return}
         const key=/dendera|dendara|zodiac|light.selected sign|third eye drops/i.test(v)?'dendera':/mendes|shu|naos|shrine|bassforge.*receiver/i.test(v)?'mendes':/solar|nedjmet|optic|light path/i.test(v)?'solar':/address|database|chip|glyph|switch|center|centre/i.test(v)&&!/hidden|conceal|target/i.test(v)?'address':/gate|portal|hidden|conceal|target|waypoint|nefertari/i.test(v)?'qv':/listen|kom|temple|room|chamber|ritual|initiat|phase (?:one|1)|begin/i.test(v)?'kom':null;
-        if(key){const tracking=entries().some(x=>x.room===key&&!x.finished&&!x.closed);newRun(key,rooms[key].lesson);
+        if(key){const tracking=entries().some(x=>x.room===key&&x.plan.mode!=='working'&&!x.finished&&!x.closed);newRun(key,rooms[key].lesson);
             if(!tracking){run.plan.intention=v;if(!rooms[key].routing&&/hidden|conceal|unseen target|external information/i.test(v))run.plan.mode='target';save();render()}return}
         if(routeCommand(v))return;
         tab(true);by('mode').value='Esoteric guide';by('question').value=v;by('ask').requestSubmit()};
@@ -134,7 +252,7 @@ function setup() {
     }else body.append(el('p',p.opening,'guideWords'));
     if(r){
         body.append(section('What this arrangement could give access to',r.address),currentSource(),
-            group(act('Lead me through the intact arrangement',()=>{run.plan.mode='passage';setStage('riteEntry')},true),
+            group(act('Enter the six workings',enterCycle),act('Lead me through the intact arrangement',()=>{run.plan.mode='passage';setStage('riteEntry')},true),
                   act('Test the arrangement with a comparison',()=>setStage('before'))));
     }else body.append(currentSource(),act('Enter the practice',()=>setStage('before'),true));
     return body;
@@ -261,6 +379,8 @@ function sequence(){
     return (a?r.stations:[r.stations[0],r.stations[2],r.stations[1]]).map(walk);
 }
 function instruction(){
+    if(run.stage==='working')return workingCue();
+    if(run.stage==='workingClose')return 'Return to the act you chose and recall what happened in your day.';
     if(run.stage==='ritePass')return roomOf().passage[run.station].cue;
     if(run.stage==='riteEntry')return 'Bring one question to the intact installation.';
     if(run.stage==='riteRecord')return 'Record what came first and the state in which you perceived it.';
@@ -323,6 +443,7 @@ function response(){
     },true));return s;
 }
 function result(s){
+    if(s.plan.mode==='working')return s.conclusion+' — '+s.deed;
     if(s.plan.mode==='passage')return 'Intact passage · '+s.records[0].report;
     if(s.plan.mode==='routing'){
         const hits=(glyph,mount)=>s.records.filter(row=>row.condition===glyph+'-'+mount&&row.value===(glyph==='eye'?'visual':'verbal')).length;
@@ -378,6 +499,10 @@ function askKeeper(){
         e.preventDefault();const q=field.value.trim();if(!q||submit.disabled)return;submit.disabled=true;
         const status=el('p','Considering your question…');msg.append(status);
         const context={stage:active.stage,instruction:instruction(),room:active.room||'',intention:active.plan.intention,prediction:active.plan.mode==='target'?active.plan.targetPrediction||'':active.plan.prediction,metric:active.plan.metric,observations:active.records.map(x=>x.report).join(' / ').slice(-2000),previous:active.conclusion||''};
+        if(active.plan.mode==='working'){
+            context.observations=[active.draft.report,active.draft.discernment,active.revisit].filter(Boolean).join(' / ').slice(0,2000);
+            context.previous=[active.carryIn,active.returnNote,active.conclusion].filter(Boolean).join(' / ').slice(0,2000);
+        }
         try{
             const res=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json','X-Guide-Token':token},body:JSON.stringify({q,mode:'Esoteric guide',lesson:active.lesson,session:context,history:active.chat.slice(-3)})});
             if(!res.ok)throw Error();const d=await res.json();
@@ -389,23 +514,31 @@ function askKeeper(){
     };return s;
 }
 function render(){
-    screen();root.replaceChildren();
+    window.speechSynthesis?.cancel();screen();root.replaceChildren();
+    panel.querySelector('h1').hidden=kind==='working'||kind==='workingClose';
+    panel.querySelector('.sub').hidden=kind==='working'||kind==='workingClose';
     if(kind==='home'){overview();return}
     if(kind==='journal'){journal();return}
     if(!run){overview();return}
-    const labels={riteEntry:'Prepare to enter',ritePass:'Inside the room',riteRecord:'Return to the threshold',riteClose:'Passage completed',setup:'Build the chamber',before:'Fix the experiment',arrival:'Enter the chamber',pass:'At the station',guess:'Receive and record',review:'Read the result'};
+    const labels={working:'Initiation with the Keeper',workingClose:'Working closed',riteEntry:'Prepare to enter',ritePass:'Inside the room',riteRecord:'Return to the threshold',riteClose:'Passage completed',setup:'Build the chamber',before:'Fix the experiment',arrival:'Enter the chamber',pass:'At the station',guess:'Receive and record',review:'Read the result'};
     root.append(el('p',labels[kind],'stamp'),el('h2',runName(run)));
-    const views={setup,riteEntry,ritePass,riteRecord,riteClose,before:prepare,arrival,pass,guess:response,review};
+    const views={working:workingView,workingClose,setup,riteEntry,ritePass,riteRecord,riteClose,before:prepare,arrival,pass,guess:response,review};
     root.append(views[kind](),askKeeper(),el('p','','feedback'));root.lastChild.id='sessionError';root.lastChild.setAttribute('role','alert');
-    const footer=group(act('Pause and return to chambers',()=>{save();go('home')}),act('My practice journal',()=>go('journal')));
+    const footer=group(act(kind==='working'?'Pause this working':'Pause and return to chambers',()=>{save();go('home')}),act('My practice journal',()=>go('journal')));
     const status=el('small',saveIssue,'feedback');status.id='journalStatus';root.append(footer,status);
 }
 async function init(){
     const r=await fetch('/chamber-data'),p=await fetch('/practice-data');
-    if(!r.ok||!p.ok)throw Error();const data=await r.json();rooms=data.rooms;trails=data.trails;practices=await p.json();
+    if(!r.ok||!p.ok)throw Error();const data=await r.json();rooms=data.rooms;trails=data.trails;workings=data.workings;practices=await p.json();
+    window.routeInitiation=text=>{
+        if(/^(?:please )?(?:initiate me|take me|lead me|guide me) (?:into|through) (?:phase|working) (?:one|1)(?: of (?:my|the) initiation)?[.!?]?$/i.test(text.trim())){enterCycle();return true}
+        if(!/^(?:initiate me(?:\s+(?:into|in|through)\s+(?:true magick|the six workings|higher awareness))?|(?:please |i want to |i would like to |let.s |take me through |guide me through |walk me through |begin |start |resume |continue |practice |practise |learn |enter |my |the )*(?:initiation|six workings|true magick|ritual magick|initiatory path))(?: please)?[.!?]?$/i.test(text.trim()))return false;
+        enterCycle();return true;
+    };
     window.startPractice=id=>{const pair=Object.entries(rooms).find(([,r])=>r.lesson===id);newRun(pair?.[0]||'',id)};
     by('keeperTab').onclick=()=>go('home');
     const par=new URLSearchParams(location.search);
+    if(par.get('initiation')==='1'){enterCycle();return}
     if(rooms[par.get('room')]){newRun(par.get('room'),rooms[par.get('room')].lesson);return}
     if(practices[par.get('session')]){window.startPractice(par.get('session'));return}
     if(valid(linkedLesson)||location.hash==='#path')return;

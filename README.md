@@ -1,5 +1,7 @@
 # House of Life
 
+**[Begin the six workings with the Keeper](http://127.0.0.1:18765/?initiation=1).** Enter Kom Ombo with a petition, name the three offices at Nefertari’s gate, work by light and sound at Dendera, address Shu at Mendes, animate a figure from Nedjmet’s papyrus in imagination, then return to the listening wall with an act of your own. Each working takes you through the installation one instruction at a time. The Keeper responds to what you report and brings your chosen words into the next room. You can pause and return on another day.
+
 House of Life is a local guide to six physical installations based on Egyptian temples and tombs. You can read the [installation guide](notes/chamber-installations.md) and print the [room kits](library/room-kits) directly from GitHub.
 
 **Run the interactive guide on an Apple Silicon Mac.** Download **House-of-Life-portable-repository.zip** from the [guide and research library release](https://github.com/tennysonmilesperhour/house-of-life/releases/latest), extract it, and open **Open the Guide.command**. The first launch uses an internet connection to install the local model and runner. Once the guide opens, the chamber links below work on that Mac. Session notes stay in your browser.
@@ -12,7 +14,7 @@ House of Life is a local guide to six physical installations based on Egyptian t
 
 **Walk the Nile with Matías De Stefano.** Follow his instructions at [Kom Ombo’s rear relief](http://127.0.0.1:18765/?lesson=10.3), or take [the ten lessons in order](http://127.0.0.1:18765/?lesson=10.1). The [illustrated reading guide](notes/matias-de-stefano.md) includes his manual, the event songbook, two Nile itineraries and the fifteen King’s Chamber accounts.
 
-**Start with the esoteric guide.** [Enter the guided path](http://127.0.0.1:18765/?lesson=1.1) or [open the readings by purpose and interpreter](notes/esoteric-readings.md). The default guide asks what a particular sign might have enabled a living traveler to do. Try [BassForge on the path of light](http://127.0.0.1:18765/comparisons#optical), [Hancock at the fourth-hour doorway](http://127.0.0.1:18765/comparisons#corridor), or [Ashby on Isis taking Nefertari’s hand](http://127.0.0.1:18765/?lesson=1.5). There are 38 worked readings and [195 annotated public sources](catalogues/comparison-sources.csv).
+**Start with the esoteric guide.** [Enter the guided path](http://127.0.0.1:18765/?lesson=1.1) or [open the readings by purpose and interpreter](notes/esoteric-readings.md). The default guide asks what a particular sign might have enabled a living traveler to do. Try [BassForge on the path of light](http://127.0.0.1:18765/comparisons#optical), [Hancock at the fourth-hour doorway](http://127.0.0.1:18765/comparisons#corridor), or [Ashby on Isis taking Nefertari’s hand](http://127.0.0.1:18765/?lesson=1.5). There are 38 worked readings and [196 annotated public sources](catalogues/comparison-sources.csv).
 
 **Modern ritual reception.** [Read 14 practitioner accounts and comparison leads](notes/modern-ritual-reception.md), with Florence Farr, Olivia Robertson, Paul Brunton, and Murry Hope flagged for further reading. The notes distinguish firsthand results, reconstructions, and fiction.
 

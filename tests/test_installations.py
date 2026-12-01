@@ -42,3 +42,14 @@ class PhysicalInstallationsTest(unittest.TestCase):
         self.assertIn('Taurus', room['conditions']['B'])
         self.assertEqual({step['plate'] for step in room['passage']}, {'P'})
         self.assertEqual([plate['key'] for plate in room['stations']], ['P', 'K'])
+
+    def test_each_working_has_an_intact_wall_and_three_ways_to_continue(self):
+        workings = json.loads((ROOT / 'app/workings.json').read_text())
+        self.assertEqual(list(workings), ['kom', 'qv', 'dendera', 'mendes', 'solar', 'address'])
+        self.assertEqual(set(workings), set(self.rooms))
+        for key, working in workings.items():
+            with self.subTest(room=key):
+                for field in ('opening', 'utterance', 'inward', 'integration', 'lineage'):
+                    self.assertTrue(working[field].strip())
+                self.assertEqual(len({working[k] for k in ('discern', 'quiet', 'tangled')}), 3)
+        self.assertIn('qv-first-gate-names', workings['qv']['sourceKeys'])
