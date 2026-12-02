@@ -1,0 +1,138 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Walk the studio · House of Life</title>
+<style>
+:root{color-scheme:dark;font:15px/1.5 system-ui;color:#f1e6cf;background:#171410}*{box-sizing:border-box}body{margin:0}main{max-width:1440px;margin:auto;padding:1rem 2vw 2rem}a{color:#efd19a}header{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1{font:clamp(2rem,5vw,4rem)/1 Georgia,serif;margin:.3rem 0}h2{font:1.5rem Georgia,serif;margin:.35rem 0}.eyebrow{letter-spacing:.17em;text-transform:uppercase;font-size:.74rem;color:#deb77b}.layout{display:grid;grid-template-columns:minmax(0,1fr) 285px;gap:1rem;margin-top:1rem}.view{position:relative;min-width:0;background:#0d1015;border:1px solid #716045}canvas{display:block;width:100%;height:clamp(360px,67vh,800px);touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.badge{position:absolute;top:.7rem;left:.7rem;background:#131411e8;padding:.38rem .65rem;border:1px solid #9e7b47;pointer-events:none}.panel{border-top:2px solid #b28d55;padding:.8rem 0}.control{display:flex;gap:.35rem;flex-wrap:wrap;margin:.55rem 0}button,select{font:inherit;border:1px solid #88714d;background:#30281c;padding:.45rem .65rem;color:inherit;border-radius:.23rem;cursor:pointer}button[aria-pressed=true]{background:#e6bc77;color:#21180d}button:focus-visible,canvas:focus-visible,select:focus-visible{outline:3px solid #f7d592;outline-offset:2px}.walk button{min-width:2.8rem;touch-action:none}.muted,small{color:#cec1a9}select{width:100%}.plan{background:#241f19;border:1px solid #78654b;width:100%;height:110px}.plan rect{fill:none;stroke:#8e7651;stroke-width:1}.plan circle{fill:#ffe09d}.plan line{stroke:#ffe09d;stroke-width:2}.plan text{font:9px system-ui;fill:#ecdbba}@media(max-width:760px){.layout{grid-template-columns:1fr}canvas{height:51vh;min-height:280px}}
+</style></head><body><main><header><div><div class="eyebrow">House of Life / Receiver Lab</div><h1>Walk the studio</h1></div><nav><a href="receiver-lab.html">Receiver Lab</a> · <a href="studio-receiver-plan.html">Build book</a></nav></header>
+<div class="layout"><div><div class="view"><canvas id="view" tabindex="0" aria-label="3D studio. Drag to look. W A S D to move, arrows to look, or use the on-screen controls."></canvas><span class="badge" id="pose"></span></div><div class="control walk" aria-label="Navigation controls"><button data-key="a" aria-label="Strafe left">←</button><button data-key="w" aria-label="Move forward">↑</button><button data-key="s" aria-label="Move backward">↓</button><button data-key="d" aria-label="Strafe right">→</button><button id="up">Look up</button><button id="reset">Reset view</button></div><small>Drag to look · WASD to walk · arrows to turn and tilt · tap a panel to inspect. Touch users can drag and hold the movement buttons.</small></div>
+<aside><div class="panel"><div class="eyebrow">Jump to a view</div><div class="control"><button data-view="entry">Entry</button><button data-view="seat">Working seat</button><button data-view="sky">Ceiling</button><button data-view="shrine">Shrine</button></div><label for="bay">Inspect a wall bay</label><select id="bay"><option value="">Choose W01–W13</option></select></div>
+<div class="panel"><div class="eyebrow">Light study</div><div class="control"><button data-light="room" aria-pressed="true">Room</button><button data-light="gemini" aria-pressed="false">Aim A</button><button data-light="taurus" aria-pressed="false">Aim B</button></div><small>Illustrative beam studies, not a light survey or measured location of either zodiac figure.</small></div>
+<div class="panel" aria-live="polite"><div class="eyebrow">Selected surface</div><h2 id="title">Studio overview</h2><div id="detail">The full-scale mockup uses the proposed 24 × 18 ft ceiling field and an assumed 10 ft height. The 13 wall markers are compressed to show the route, not scaled 8 × 4 ft wall panels. Their motifs guide placement, not stencil cutting.</div></div>
+<svg class="plan" viewBox="0 0 240 110" role="img" aria-label="Overhead map with camera position and heading"><rect x="32" y="7" width="176" height="94"/><text x="94" y="19">LISTENING WALL</text><text x="102" y="96">ENTRY</text><line id="heading"/><circle id="dot" r="4"/></svg><small>Provisional geometry. Orientation, ceiling height, entry location and all bay locations can change after measurement.</small></aside></div></main>
+<script>
+'use strict';
+const canvas=document.querySelector('#view'), ctx=canvas.getContext('2d');
+const W=24,D=18,H=10, eye=5.4, near=.09;
+const bays=[
+ ['Entry & purification','Kom Ombo purification relief','left',5],
+ ['Threshold turn','Nefertari QV66 · first gate','left',9],
+ ['Solar address','Seti I KV17 · Litany of Ra','left',13],
+ ['Enter the night','Thutmose III KV34 · Amduat opening','back',2.4],
+ ['Travel & obstruction','KV34 · Amduat fourth hour','back',7.2],
+ ['Protected passage','KV34 · Amduat seventh hour','back',12],
+ ['Named gates','Seti I KV17 · Book of Gates','back',16.8],
+ ['Hidden depths','Ramesses VI KV9 · Book of Caverns','right',15],
+ ['Earth & emergence','KV9 · Book of the Earth','right',12],
+ ['Night into day','KV9 · Books of Day and Night','right',9],
+ ['Support & ascent','Seti I KV17 · Book of the Heavenly Cow','right',6],
+ ['Address & return','Kom Ombo · complete eye-and-ear composition','back',21.6],
+ ['Interchangeable shrine','Mendes Shu-naos surround · removable','right',3]
+];
+const cam={x:12,z:2,yaw:0,pitch:.13};
+const points={entry:[12,2,.13,0],seat:[15.5,10,.04,.65],sky:[12,6,1.00,0],shrine:[18,3,.02,Math.PI/2]};
+const aim={gemini:[10.7,H,8.4],taurus:[13.35,H,10.15]};
+let light='room', active='', faces=[], hits=[], width=1,height=1;
+const el=id=>document.getElementById(id), clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
+const label=(i)=>'W'+String(i+1).padStart(2,'0');
+const q=(pts,fill,stroke='',id='',msg='')=>faces.push({pts,fill,stroke,id,msg});
+function horizontal(x,z,w,d,y,fill,stroke,id,msg){q([[x,y,z],[x+w,y,z],[x+w,y,z+d],[x,y,z+d]],fill,stroke,id,msg);}
+function drawingWall(side,t,y){return side==='back'?[t,y,D-.025]:side==='left'?[.025,y,t]:[W-.025,y,t];}
+function wallPanel(side,t,y,w,h,fill,stroke,id,msg){q([drawingWall(side,t-w/2,y),drawingWall(side,t+w/2,y),drawingWall(side,t+w/2,y+h),drawingWall(side,t-w/2,y+h)],fill,stroke,id,msg);}
+function ring(x,z,y,r,fill,stroke,id=''){q(Array.from({length:48},(_,i)=>[x+r*Math.cos(i*Math.PI/24),y,z+r*Math.sin(i*Math.PI/24)]),fill,stroke,id);}
+function build(){
+ faces=[];
+ const dim=light!=='room';
+ for(let z=0;z<6;z++)for(let x=0;x<6;x++){
+   horizontal(x*4,z*3,4,3,0,dim?'#28231c':(x+z)%2?'#594b37':'#60513b','#302820');
+   const row='ABCDEF'[z],id=row+(x+1), sky=(z===2||z===3)&&(x===2||x===3), tomb=(z===1||z===4)&&(x===2||x===3);
+   horizontal(x*4,z*3,4,3,H,sky?'#25394a':tomb?(dim?'#413321':'#816132'):dim?'#363029':'#8a806d',dim?'#171614':'#544e43',id,id);
+ }
+ q([[0,0,D],[W,0,D],[W,H,D],[0,H,D]],dim?'#4c3927':'#98774f');
+ q([[0,0,0],[0,0,D],[0,H,D],[0,H,0]],dim?'#59412e':'#a8875c');
+ q([[W,0,0],[W,0,D],[W,H,D],[W,H,0]],dim?'#453725':'#876a49');
+ q([[0,0,0],[W,0,0],[W,H,0],[0,H,0]],dim?'#4d3c2a':'#957a53');
+ q([[10.5,0,.025],[13.5,0,.025],[13.5,7,.025],[10.5,7,.025]],'#211c18','#9a7648');
+ bays.forEach((row,i)=>{
+   const [name,source,side,t]=row,id=label(i), wide=side==='back'?4.35:side==='right'?2.7:3.65;
+   const colors=['#cfab69','#ac804b','#dbb579','#b98c56'];
+   wallPanel(side,t,3,wide,4.8,i===12?'#393022':dim?'#70583d':colors[i%4],active===id?'#fff0a9':'#4d3a26',id,id);
+   for(let j=0;j<3;j++)wallPanel(side,t+(j-1)*wide*.25,4.25+((j+i)%2)*.23,wide*.13,.92,dim?'#3c3025':'#79583a','',id);
+   wallPanel(side,t,5.65,wide*.75,.12,dim?'#372a20':'#764e31','',id);
+   wallPanel(side,t,3.65,wide*.75,.12,dim?'#372a20':'#764e31','',id);
+ });
+ ring(12,9,H-.025,2.78,'#263b51','#c29b5d','Zodiac');
+ for(let i=0;i<12;i++){
+   const a=i*Math.PI/6; ring(12+2.26*Math.cos(a),9+2.26*Math.sin(a),H-.03,.12,'#c8a66a','','Zodiac');
+ }
+ ring(12,9,H-.035,.55,'#9b7341','#d4b678','Zodiac');
+ if(dim){
+   const [x,y,z]=aim[light];ring(x,z,y-.048,.64,'rgba(255,213,134,.46)','#fbd691','Zodiac');
+ }
+ ring(15.5,10,.025,.68,'#866c40','#e3c382','Seat');
+}
+function transform([x,y,z]){
+ const dx=x-cam.x,dy=y-eye,dz=z-cam.z,c=Math.cos(cam.yaw),s=Math.sin(cam.yaw),p=Math.cos(cam.pitch),t=Math.sin(cam.pitch);
+ const forward=dx*s+dz*c;
+ return [dx*c-dz*s,dy*p-forward*t,forward*p+dy*t];
+}
+function clip(arr){const out=[];for(let i=0;i<arr.length;i++){const a=arr[i],b=arr[(i+1)%arr.length],A=a[2]>=near,B=b[2]>=near;if(A)out.push(a);if(A!==B){const t=(near-a[2])/(b[2]-a[2]);out.push(a.map((v,j)=>v+t*(b[j]-v)));}}return out;}
+function project([x,y,z]){const f=Math.min(height*.84,width*.81);return [width/2+f*x/z,height/2-f*y/z];}
+function draw(){
+ build();ctx.fillStyle='#17181a';ctx.fillRect(0,0,width,height);hits=[];
+ // The room shell is drawn first. All dressings lie on an interior surface.
+ for(const f of faces){
+   const coords=clip(f.pts.map(transform));if(coords.length<3)continue;
+   const poly=coords.map(project);ctx.beginPath();poly.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();
+   ctx.fillStyle=f.fill;ctx.fill();
+   if(f.stroke){ctx.strokeStyle=f.stroke;ctx.lineWidth=f.id===active?2.5:1;ctx.stroke();}
+   if(f.id)hits.push([f.id,poly]);
+   if(f.msg){
+     const c=transform(f.pts.reduce((a,p)=>a.map((v,i)=>v+p[i]/f.pts.length),[0,0,0]));
+     if(c[2]>.65){const [x,y]=project(c);ctx.font=Math.round(clamp(134/c[2],11,22))+'px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#fff2ce';ctx.fillText(f.msg,x,y);}
+   }
+ }
+ el('dot').setAttribute('cx',32+cam.x/W*176);el('dot').setAttribute('cy',101-cam.z/D*94);
+ const x=32+cam.x/W*176,y=101-cam.z/D*94,l=el('heading');
+ for(const [k,v] of Object.entries({x1:x,y1:y,x2:x+13*Math.sin(cam.yaw),y2:y-13*Math.cos(cam.yaw)}))l.setAttribute(k,v);
+ el('pose').textContent=cam.x.toFixed(1)+' ft × '+cam.z.toFixed(1)+' ft · '+(light==='room'?'room light':'aim '+(light==='gemini'?'A':'B'));
+}
+function resize(){const r=canvas.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);width=r.width;height=r.height;canvas.width=Math.max(1,Math.round(width*d));canvas.height=Math.max(1,Math.round(height*d));ctx.setTransform(d,0,0,d,0,0);draw();}
+function setView(name){[cam.x,cam.z,cam.pitch,cam.yaw]=points[name];draw();}
+function inspect(id, go=false){
+ active=id;const i=bays.findIndex((_,i)=>label(i)===id);el('bay').value=i>=0?id:'';
+ if(i>=0){
+   const [name,source,side,t]=bays[i];el('title').textContent=id+' · '+name;
+   el('detail').textContent=source+'. Panel geometry is schematic. See the build book for the source and fabrication status.';
+   if(go){cam.pitch=.02;if(side==='back'){cam.x=t;cam.z=D-6;cam.yaw=0;}else{cam.x=side==='left'?6:W-6;cam.z=t;cam.yaw=side==='left'?-Math.PI/2:Math.PI/2;}}
+ }else{
+   el('title').textContent=id==='Zodiac'?'Dendera · overhead field':id==='Seat'?'Working position':'Ceiling tile '+id;
+   el('detail').textContent=id==='Zodiac'?'Four reserved tiles carry one continuous field. The circle and aim patches are placement placeholders, not a traced plate.':id==='Seat'?'Provisional mark for the address, overhead look and return cue.':'Nominal 3 × 4 ft. Check the build book for this tile’s proposed role.';
+ }
+ draw();
+}
+bays.forEach(([name],i)=>{const o=document.createElement('option');o.value=label(i);o.textContent=label(i)+' · '+name;el('bay').append(o);});
+el('bay').onchange=e=>{if(e.target.value)inspect(e.target.value,true);};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));
+document.querySelectorAll('[data-light]').forEach(b=>b.onclick=()=>{light=b.dataset.light;document.querySelectorAll('[data-light]').forEach(v=>v.setAttribute('aria-pressed',String(v===b)));if(light!=='room')setView('sky');else draw();});
+el('up').onclick=()=>{cam.pitch=cam.pitch>.72?.08:1.05;draw();};el('reset').onclick=()=>setView('entry');
+const pressed=new Set(), keyNames=['w','a','s','d','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'];
+window.addEventListener('keydown',e=>{const key=e.key.length===1?e.key.toLowerCase():e.key;if(!keyNames.includes(key)||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA|BUTTON|A/.test(document.activeElement.tagName)&&document.activeElement!==canvas)return;e.preventDefault();pressed.add(key);});
+window.addEventListener('keyup',e=>pressed.delete(e.key.length===1?e.key.toLowerCase():e.key));window.addEventListener('blur',()=>pressed.clear());
+document.querySelectorAll('[data-key]').forEach(b=>{
+ const start=e=>{b.setPointerCapture(e.pointerId);pressed.add(b.dataset.key);};const stop=()=>pressed.delete(b.dataset.key);
+ b.onpointerdown=start;b.onpointerup=stop;b.onpointercancel=stop;b.onlostpointercapture=stop;
+ b.onclick=e=>{if(!e.detail){const forward=b.dataset.key==='w'?1:b.dataset.key==='s'?-1:0, side=b.dataset.key==='d'?1:b.dataset.key==='a'?-1:0;move(forward,side,.8);draw();}};
+});
+function move(f,s,d){cam.x=clamp(cam.x+d*(f*Math.sin(cam.yaw)+s*Math.cos(cam.yaw)),.5,W-.5);cam.z=clamp(cam.z+d*(f*Math.cos(cam.yaw)-s*Math.sin(cam.yaw)),.5,D-.5);}
+let last=0;
+function tick(t){const dt=Math.min(.05,(t-last)/1000);last=t;if(pressed.size){
+ const has=k=>Number(pressed.has(k));
+ cam.yaw+=(has('ArrowRight')-has('ArrowLeft'))*dt*1.65;cam.pitch=clamp(cam.pitch+(has('ArrowUp')-has('ArrowDown'))*dt*1.3,-1.37,1.37);
+ const f=has('w')-has('s'),s=has('d')-has('a');move(f,s,dt*5/Math.max(1,Math.hypot(f,s)));draw();
+ }requestAnimationFrame(tick);}
+let drag=null;
+canvas.onpointerdown=e=>{canvas.focus({preventScroll:true});canvas.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,i:e.pointerId,total:0};};
+canvas.onpointermove=e=>{if(!drag||e.pointerId!==drag.i)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.total+=Math.abs(dx)+Math.abs(dy);drag.x=e.clientX;drag.y=e.clientY;cam.yaw+=dx*.006;cam.pitch=clamp(cam.pitch-dy*.006,-1.37,1.37);draw();};
+function contains(poly,x,y){let on=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const [a,b]=poly[i],[c,d]=poly[j];if((b>y)!==(d>y)&&x<(c-a)*(y-b)/(d-b)+a)on=!on;}return on;}
+canvas.onpointerup=e=>{if(!drag||e.pointerId!==drag.i)return;if(drag.total<6){const r=canvas.getBoundingClientRect(),hit=[...hits].reverse().find(([,p])=>contains(p,e.clientX-r.left,e.clientY-r.top));if(hit)inspect(hit[0]);}drag=null;};
+canvas.onpointercancel=()=>{drag=null;};
+new ResizeObserver(resize).observe(canvas);resize();requestAnimationFrame(tick);
+</script></body></html>
