@@ -2,7 +2,33 @@
 
 These field notes distinguish full caption review, timestamped samples and descriptions. They are original notes for House of Life. The [coverage ledger](bassforge-classroom-coverage.md) also lists all items whose recording has not been inspected. No private member contributions, transcripts or player links are reproduced.
 
-**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its announcement link but no playable video in this inspection. Transcript export was checked for all 18 embedded recordings. Sixteen returned “no transcript available,” one (Dec. 2, 2024) timed out while waiting for captions, and one (Jan. 5, 2025) returned only a local transcript-file path. Browser security blocked opening that local file, so its text was not reviewed. The Oct. 14, 2024 lesson page showed no playable recording. This audit confirms page and player metadata, not the spoken content or visuals. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
+## Supplemental automated video abstracts (December 3, 2026)
+
+The summaries below came from a video-page audio extraction and summary pass. They are machine-generated, have no transcript or timecodes, and have not been checked against the full recording. Use them to identify topics for a later review; keep claims attributed to the speaker and verify them against primary sources before using them as historical or scientific findings. The classroom link is the stable source reference; direct video identifiers and transcript copies are not reproduced.
+
+| Lesson | Automated abstract |
+|---|---|
+| [8-15-24] Conscious Expansion, Code of Coherence | Introduces the Code of Coherence and consciousness as a course framework combining ancient traditions with modern metaphysical language. Emphasizes community discussion and balancing spiritual ideas with practical application. |
+| [8-25-24] Ancient Civilizations Conference | Recaps conference presentations associated with Randall, William Henry, Nesh, and Robert Grant, including claims about climate history, Egyptian-Christian links, population genetics and Vedic narratives, and pyramid harmonics. These are reported interpretations, not verified conclusions. |
+| [9-01-24] Esoteric Symbolism | Announces an esoteric-symbolism course and discusses the book *Geometrics*, historical and contemporary symbolism, and a capstone in which learners analyze and create symbols. |
+| [9-15-24] Christian Sumerian Connection | Covers course updates, symbolism and meditation, the Mental Monastery and Gateway Process, and proposed connections among Christian theology, Sumerian narratives, geometry, resonance, and consciousness. |
+| [9-29-24] Mental Monastery & Gateway Process | Describes meditation methods including hypnosis, self-hypnosis, Transcendental Meditation, biofeedback, and binaural beats. A guest recounts a subjective out-of-body experience associated with the Great Pyramid. |
+| [10-14-24] Esoteric Toolkit | The automated abstract describes crowdsourced esoteric research, reinterpretation of symbols and texts, a forthcoming book, and community learning. This is a summary of the linked video reference; no inline player was visible in the classroom view. |
+| [10-21-24] Sacred Geometry & Periodic Wave | The abstract mentions audience questions about cerebrospinal fluid, DMT and non-duality; Russell's periodic chart; sound and tuning in meditation; and proposed sound- and water-based healing. Separate each topic and claim during a full review. |
+| [10-28-24] Cymatics Overview & Deep Dive | Discusses organizing vibration and sound topics into a cymatics course, collaboration with other creators, sound-pattern comparisons with art and history, and practical research activities. |
+| [11-11-24] Plasma Aliens, Vibration, Dale Pond | The abstract reports discussion of plasma and consciousness, NASA footage, plasmoids and Earth's magnetic field, sound healing, and extraterrestrial interpretations. Those interpretations require independent evidence. |
+| [11-17-24] Ancient Rabbit Hole of Doom | Surveys lesser-known sites, including rock-cut caves in India, the Tomb of the Kings in Cyprus, examples from Peru, Italy and Greece, and megalithic structures. The abstract frames these as alternative-history questions, not established archaeological conclusions. |
+| [12-02-24] Antiquitex & Global Mission | No substantive abstract was returned; the page metadata identified the livestream title and duration only. |
+| [12-08-24] Decoding Alchemy: The Keys | Discusses alchemical texts and symbolism, life-and-death cycles, near-death experiences, the King James Bible, geometry, and using AI to explore interpretations. Historical text, modern reading, and empirical claim remain separate. |
+| [01-05-25] Hermetic Philosophy Intro | Presents practical applications of the seven principles named in the livestream—mentalism, correspondence, vibration, polarity, rhythm, cause and effect, and gender—alongside self-awareness, goals, decision-making, and emotional resilience. |
+| [01-19-25] Solfeggio Secrets | Connects Solfeggio frequencies with sacred geometry, Vortex Math, dimensions, and proposed energetic or environmental applications. These relationships are the speaker's framework, not established effects. |
+| [02-16-25] Egypt & Serapeum | The abstract describes an Egypt-trip recap focused on the Serapeum and Step Pyramid at Saqqara, tour logistics, massive sarcophagi, and speculative energy-storage interpretations. Compare this generated abstract with the existing note that identifies the recording as a replay of previously reviewed material. |
+| [07-28-25] Secrets of Breathwork | Introduces the Breath Wave technique with Tyler Engle and Joe Izzo, discussing physiological and emotional effects, consciousness, everyday practice, and suggested resources. Treat benefit claims as claims until checked against evidence. |
+| [07-14-25] Esoteric Q&A | The abstract mentions merkaba and soul geometry, TempleTech, rapid prototyping, dreams and sleep, and community collaboration. These topics need direct recording review before being treated as a complete account. |
+| [04-05-26] Great Reset Ideaology | Frames the Great Reset through “operator” identity, cognition, social media and AI, and critiques of modern architecture and finance. It proposes ancient wisdom as a source for navigating social change. |
+| [04-19-26] Strategic Collapse Theory | Discusses geopolitical strategy, economic and resource dependencies, regional self-sufficiency, and future “Atomic Alchemy” and “Temple Science” frameworks. Predictions and causal claims remain unverified. |
+
+**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen showed an embedded video preview. The Esoteric Toolkit page showed no playable preview, although its lesson metadata contains a YouTube video reference. Transcript export was checked for the 18 embedded recordings: 16 returned “no transcript available,” one (Dec. 2, 2024) timed out while waiting for captions, and one (Jan. 5, 2025) returned only a local transcript-file path. Browser security blocked opening that file. An automated video-page summary was retrieved for 18 of the 19 lesson recordings; the Dec. 2 page returned metadata only. These abstracts are discovery aids, not transcripts or full reviews, and may omit or misstate details. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
 
 ## [8-15-24] Conscious Expansion, Code of Coherence
 
@@ -68,7 +94,7 @@ Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroo
 
 Framing only, media pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1)
 
-49:53. The accompanying announcement presents Antiquitex as a still-revisable publication and proposes collaborative research projects. The stream was located, but readable captions did not appear during this pass. The linked book was not reviewed as part of the stream.
+49:53. The accompanying announcement presents Antiquitex as a still-revisable publication and proposes collaborative research projects. The stream was located, but readable captions did not appear during this pass. Its automated video-page result contained metadata only, not a substantive abstract. The linked book was not reviewed as part of the stream.
 
 ## [12-08-24] Decoding Alchemy: The Keys
 
