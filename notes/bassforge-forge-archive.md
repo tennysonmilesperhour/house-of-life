@@ -1,0 +1,79 @@
+# BassForge Forge Archive
+
+These field notes distinguish full caption review, timestamped samples and descriptions. They are original notes for House of Life. The [coverage ledger](bassforge-classroom-coverage.md) also lists all items whose recording has not been inspected. No private member contributions, transcripts or player links are reproduced.
+
+## [8-15-24] Conscious Expansion, Code of Coherence
+
+Captions reviewed · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=c21f0cfa7419431e93bfbee47763a983)
+
+54:02. From 5:30 Engle walks through the Coherence syllabus and explicitly distinguishes dimensions in a measurable geometric sense from his spiritual vocabulary. From 18:00 he discusses ethical purpose and audience feedback in making BassForge, then uses decay and reorganization to distinguish dark symbolism from evil. From 40:30 he describes creative associations emerging in stillness, contrasting his own experience with stronger claims about channeling. The ending favors hands-on geometry exercises alongside written foundations. For House of Life, pair a reader’s conceptual route with a short embodied task and record emergent associations as reports before interpreting their origin. The talk’s analogy to altered states and its speculative entities do not corroborate an ancient mechanism.
+
+## [8-25-24] Ancient Civilizations Conference
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=8233e3d2c9224e388073868e079fcc45)
+
+1:03:56; sampled at 9:10, 17:10, 26:50, 38:20 and 59:30. The conference recap proposes linking population history to stories about wars, discusses why scale and human placement matter to a pyramid chamber demonstration, describes a resonant cathedral as an anchor, and speculates about a planetary power circuit and Egyptian offerings. Retain the testable question about scaling dimensions, geometry, frequency and operator position. Neither matching timelines nor a conical depiction identifies a particular cause, material or historical technology.
+
+## [9-01-24] Esoteric Symbolism
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=5af264006bcc4ddc8e1d577756515da8)
+
+58:45; sampled at 16:20, 25:00, 45:20 and 53:20. Engle frames the symbolism course as learning from a clue rather than accepting a meaning, then communicating an insight in a medium suited to the audience. He also discusses how a symbol can be repurposed as persuasion. For House of Life, give the source witness before the interpretation, and let visitors distinguish earlier uses from later appropriation.
+
+## [9-15-24] Christian Sumerian Connection
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=398b5eac3cfd44cfb8b8eedde190366a)
+
+1:02:14; sampled at 10:10, 18:35, 37:00 and 58:30. Engle uses painted sculpture, monument alignments and a geometric overlay on an Assyrian tree relief as examples. A visible trace, its date and its interpretation are separate findings. His own caveat that camera angle changes alignment makes a rectified image and preselected landmarks good requirements for any overlay. The sampled physiological and stellar claims are not operational instructions or evidence of a mechanism.
+
+## [9-29-24] Mental Monastery & Gateway Process
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=5a6e186516f345fa95057a0d1023f92f)
+
+1:04:49; sampled at 2:15, 28:40, 38:30, 48:30 and 59:40. Engle previews the meditation course, describes layers of an audio track, recounts a first-person experience with posture and humming, and proposes a pyramid as a selective filter. Use only the distinction between sound design, room response and a reported inner experience. A first-person story does not show that the structure selected external information and does not substitute for the locked course.
+
+## [10-14-24] Esoteric Toolkit
+
+Framing only, media pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=9c06858473d846cb82c9a42b99eb2fb5)
+
+Opened the lesson page. It links to the announcement, but the classroom page did not expose a playable recording in the inspected view.
+
+## [10-21-24] Sacred Geometry & Periodic Wave
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=bc292a67c4954133a08971a165c6aedf)
+
+55:10; sampled at 8:30, 13:28, 19:30 and 33:00. Engle compares Russell’s periodic-wave picture with the conventional table, recounts a speculative interpretation of the ankh and djed as a signal system, and demonstrates correspondences between circles and lines of perspective. Geometry can make a construction reproducible. A diagram or analogy does not supply a particle-physics model or validate a healing claim.
+
+## [10-28-24] Cymatics Overview & Deep Dive
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=de79d12fb46240cf85a265bd9d560b04)
+
+52:57; sampled at 3:10, 9:00, 15:30, 22:30, 29:10, 36:50, 43:30 and 49:50. Examples distinguish single and combined drive patterns, nodal groupings and spokes, and bright and dark components in composite images. Engle compares them with wheels, spirals and built ceilings. Capture a classified baseline and specify which layers the composite combines. A shape match to an artifact remains a candidate comparison, not a frequency identification or chronology.
+
+## [11-11-24] Plasma Aliens, Vibration, Dale Pond
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=99fdf846f0dd491ba3bbeef57528d976)
+
+52:00; sampled at 3:00, 8:45, 15:50, 24:10, 33:20 and 48:10. Engle distinguishes plasma formations from alleged agency, then compares footage with organisms and moves into cross-spectrum and Keely discussion. Record whether movement is a controlled physical observation, an analogy or an extraordinary interpretation. A similar trajectory is not evidence of consciousness, extraterrestrial origin or a healing effect.
+
+## [11-17-24] Ancient Rabbit Hole of Doom
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=4bd2a0ef8c724074858deb48206a13c2)
+
+50:51; sampled at 9:20, 15:30, 21:40, 29:00, 36:20 and 43:30. A tour of lesser-known rock-cut and masonry sites contrasts Greek cyclopean work with Peruvian polygonal fitting. Engle suggests a seismic rationale, asks about false-door placement and discusses multiple building phases. For an individual site log visible joint geometry, later repair and archaeological context before inferring a shared technique or function.
+
+## [12-02-24] Antiquitex & Global Mission
+
+Framing only, media pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1)
+
+49:53. The accompanying announcement presents Antiquitex as a still-revisable publication and proposes collaborative research projects. The stream was located, but readable captions did not appear during this pass. The linked book was not reviewed as part of the stream.
+
+## [12-08-24] Decoding Alchemy: The Keys
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=a28ea69d0c1b4e17bc5fe62f26b8693a)
+
+49:56; sampled at 9:10, 15:05, 22:40, 28:20, 36:50 and 43:50. Engle combines nested circles and proportional overlays with a Hermetic reading of Genesis and comparisons to anatomy and alchemical illustrations. A later computational aid is used for generating interpretive alternatives. Keep image construction, what a historical text says, and modern symbolic readings in separate fields. Generate counterreadings without giving any one reading automatic authority.
+
+## What to carry into the build
+
+Pair each explanation with a small action the participant can try. For light, sound and pattern comparisons, name the input, boundary conditions, geometry and component layers before showing an apparent match. When working with a photo or a drawing, fix the view and landmarks before comparing. Keep artifacts, physical measurements, participant reports and claims about hidden causes independently retrievable. Use a stream as a lead to the primary object or recording, not as independent confirmation of a related classroom claim.
