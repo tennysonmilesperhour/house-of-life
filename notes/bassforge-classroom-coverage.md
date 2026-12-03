@@ -6,9 +6,9 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 |---|---:|---|
 | Text reviewed | 8 | Main written page read. Linked materials are independent work. |
 | Text sampled | 26 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
-| Framing only, media pending | 18 | The written description or introduction was reviewed, not the embedded media. |
-| Recording reviewed | 1 | Full caption sequence and key visual moments reviewed. |
-| Video pending | 11 | Media page and runtime observed. No claim drawn from the recording. |
+| Framing only, media pending | 14 | The written description or introduction was reviewed, not the embedded media. |
+| Recording reviewed | 7 | Full caption sequence and key visual moments reviewed. |
+| Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
 | Index only | 19 | Linked from the archive sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
@@ -100,13 +100,13 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Walkthrough: Serapeum](https://www.skool.com/bassforge/classroom/7401f851?md=1612c8a5c6c5442693569af6c9fb2be8) | Video pending | 30:11 recording. Identify corridor and box before attributing a functional claim. |
-| [Walkthrough: Dendera](https://www.skool.com/bassforge/classroom/7401f851?md=d2626b0eccda4966a8fddebd65744dd2) | Framing only, media pending | 40:59 recording. Engle identifies the Hathor temple in the page note. The external recording had no accessible transcript in this review. |
-| [Walkthrough: Osireion](https://www.skool.com/bassforge/classroom/7401f851?md=8480fb6a888d47329d8c136551d66f73) | Framing only, media pending | 32:04 recording. The page describes the structure as a component rather than a standalone temple. |
-| [Walkthrough: Abydos](https://www.skool.com/bassforge/classroom/7401f851?md=d5166ff386bc45ad990de75afc257f83) | Framing only, media pending | 30:41 recording. Page proposes at least four architectural layers. Check building and phase before using this figure. |
-| [Walkthrough: Esna](https://www.skool.com/bassforge/classroom/7401f851?md=f30fdee1aa004ea383b761066f87e886) | Video pending | 42:48 recording. A potential lead for the ceiling, inscriptions and changing sightlines. |
+| [Walkthrough: Serapeum](https://www.skool.com/bassforge/classroom/7401f851?md=1612c8a5c6c5442693569af6c9fb2be8) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#serapeum). |
+| [Walkthrough: Dendera](https://www.skool.com/bassforge/classroom/7401f851?md=d2626b0eccda4966a8fddebd65744dd2) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#dendera). |
+| [Walkthrough: Osireion](https://www.skool.com/bassforge/classroom/7401f851?md=8480fb6a888d47329d8c136551d66f73) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#osireion). |
+| [Walkthrough: Abydos](https://www.skool.com/bassforge/classroom/7401f851?md=d5166ff386bc45ad990de75afc257f83) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#abydos). |
+| [Walkthrough: Esna](https://www.skool.com/bassforge/classroom/7401f851?md=f30fdee1aa004ea383b761066f87e886) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#esna). |
 | [Walkthrough: Edfu](https://www.skool.com/bassforge/classroom/7401f851?md=1d06321657c449c7bd64659e41da9af1) | Recording reviewed | Full caption sequence and key frames reviewed. [Timecoded note](bassforge-edfu-walkthrough.md) separates the room path, light and sound observations, and proposed receiving mechanism. |
-| [Walkthrough: Philae](https://www.skool.com/bassforge/classroom/7401f851?md=4d8042ab595c432dbc278a27fd2608dc) | Framing only, media pending | 28:21 recording. The page describes the serial project and gaps, not specific walkthrough findings. |
+| [Walkthrough: Philae](https://www.skool.com/bassforge/classroom/7401f851?md=4d8042ab595c432dbc278a27fd2608dc) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#philae). |
 | [Resources](https://www.skool.com/bassforge/classroom/7401f851?md=4de4e8bc53be4f11874e84bb3701b3ed) | Text reviewed | Points to the Egypt Exploration Society’s 1925 and Dumbarton Oaks’ 1920 Abydos photo sets. Individual photographs not yet reviewed. |
 
 ### Geomatrix: The Sacred Geometry of Space and Time (2)
@@ -175,6 +175,6 @@ Source links point to the classroom and may require membership. Only original no
 ## Next review pass
 
 1. Check collapsed sections in Geomatrix, Esoteric Symbolism and Feature Friday against the ledger. Add missing lesson addresses before changing the course counts.
-2. Prioritize Dendera, Abydos, Osireion and Saqqara recordings, plus the Cymatics overview. Use available captions, instructor notes or timecoded review. Dendera’s linked player did not provide a usable transcript on this pass.
+2. Continue with the Cymatics overview, Geomatrix and the archives. The seven current Unfiltered Egypt recordings have caption reviews and key frame checks. Use the timestamped notes for the exact limits.
 3. Identify the actual image, room or object for each new claim. Keep a locator and validate only that claim against an independent source. Treat a stream and an embedded copy of that stream as one source.
 4. Return to sampled texts and other recordings. Upgrade coverage only after reading or inspecting the rest. Log unreviewed locked material as unavailable until legitimately accessible.
