@@ -1,6 +1,8 @@
 # BassForge classroom coverage
 
-Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 108 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. All 13 open course sidebars were checked after expanding the available folders. Lesson and archive counts refer to that visible classroom snapshot, not to unlisted or locked content.
+Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026, with an access audit of *Streams: The Forge Archive* on December 3. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 108 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. All 13 open course sidebars were checked after expanding the available folders. Lesson and archive counts refer to that visible classroom snapshot, not to unlisted or locked content.
+
+On December 3, all 19 archive lesson pages were reopened and their visible lesson entries and media durations checked. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its linked announcement but no playable recording in this inspection. Transcript export returned no transcript for two representative videos. This metadata pass does not upgrade recording coverage. No lesson was marked complete on the strength of a page visit or title.
 
 | Status | Items | What it means |
 |---|---:|---|
