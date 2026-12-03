@@ -44,6 +44,8 @@ This is a **House of Life adaptation**, not a course exercise.
 
 **Unfiltered Egypt source comparisons.** The [six timecoded walkthrough notes](bassforge-unfiltered-egypt.md) add Dendera's aperture and sound observations, Abydos' chapel routes, the Osireion's material and circuit analogy, Serapeum containers, Esna's floral forms and Philae's succession reading. Use them as contrasting candidates, with each site’s original material and reconstruction history kept separate.
 
+The [foundation course notes](bassforge-foundations.md) add two entry paths, a comparison discipline for stories of origins, and a witness-first workflow for stone, joints and tool traces. Use them when deciding what should enter a working and what belongs in the research archive.
+
 ## Supporting lenses
 
 ### Sound and geometry
