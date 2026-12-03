@@ -2,7 +2,7 @@
 
 Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026, with an access audit of *Streams: The Forge Archive* on December 3. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 108 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. All 13 open course sidebars were checked after expanding the available folders. Lesson and archive counts refer to that visible classroom snapshot, not to unlisted or locked content.
 
-On December 3, all 19 archive lesson pages were reopened and their visible lesson entries and media durations checked. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its linked announcement but no playable recording in this inspection. Transcript export returned no transcript for five representative recordings (Aug. 15, 2024; Sep. 1, 2024; Sep. 15, 2024; Sep. 29, 2024; and Apr. 19, 2026). For Jan. 5, 2025, export returned only a local file path, and browser security blocked access to that file, so its text remains unread. This metadata pass does not upgrade recording coverage. No lesson was marked complete on the strength of a page visit or title.
+On December 3, all 19 archive lesson pages were reopened and their visible lesson entries and media durations checked. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its linked announcement but no playable recording in this inspection. Transcript export was checked for all 18 embedded recordings: 16 returned no transcript, the Dec. 2, 2024 recording timed out while waiting for captions, and the Jan. 5, 2025 lesson returned an inaccessible local export path. The Oct. 14, 2024 page showed no player. This metadata pass does not upgrade recording coverage. No lesson was marked complete on the strength of a page visit or title.
 
 | Status | Items | What it means |
 |---|---:|---|
@@ -178,6 +178,30 @@ Source links point to the classroom and may require membership. Only original no
 | [Cymatic History](https://www.skool.com/bassforge/classroom/c4e7bb60?md=cb55876e0c7c4425b8173597ec3452d2) | Video pending | 19:29. Classroom player identified as The Evolution of Cymatics: The Visible Symphony Documentary. The source player reported closed captions unavailable. No recording content is claimed. |
 
 ### Streams: The Forge Archive (19)
+
+**Transcript export audit, December 3, 2026.** The browser tool returned no transcript for 16 recordings, timed out waiting for captions for the Dec. 2 lesson, and returned a local export path without transcript text for the Jan. 5 lesson. The local file could not be opened under the browser security policy. The Oct. 14 page exposed no player. This table records only the export result; it does not establish that a recording was watched.
+
+| Lesson | Export result |
+|---|---|
+| Aug. 15, 2024 — Conscious Expansion, Code of Coherence | No transcript available |
+| Aug. 25, 2024 — Ancient Civilizations Conference | No transcript available |
+| Sep. 1, 2024 — Esoteric Symbolism | No transcript available |
+| Sep. 15, 2024 — Christian Sumerian Connection | No transcript available |
+| Sep. 29, 2024 — Mental Monastery & Gateway Process | No transcript available |
+| Oct. 14, 2024 — Esoteric Toolkit | No playable recording shown in lesson page |
+| Oct. 21, 2024 — Sacred Geometry & Periodic Wave | No transcript available |
+| Oct. 28, 2024 — Cymatics Overview & Deep Dive | No transcript available |
+| Nov. 11, 2024 — Plasma Aliens, Vibration, Dale Pond | No transcript available |
+| Nov. 17, 2024 — Ancient Rabbit Hole of Doom | No transcript available |
+| Dec. 2, 2024 — Antiquitex & Global Mission | Timed out waiting for captions |
+| Dec. 8, 2024 — Decoding Alchemy: The Keys | No transcript available |
+| Jan. 5, 2025 — Hermetic Philosophy Intro | Transcript export path returned; text inaccessible |
+| Jan. 19, 2025 — Solfeggio Secrets | No transcript available |
+| Feb. 16, 2025 — Egypt & Serapeum | No transcript available |
+| Jul. 14, 2025 — Esoteric Q&A | No transcript available |
+| Jul. 28, 2025 — Secrets of Breathwork | No transcript available |
+| Apr. 5, 2026 — Great Reset Ideaology | No transcript available |
+| Apr. 19, 2026 — Strategic Collapse Theory | No transcript available |
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
