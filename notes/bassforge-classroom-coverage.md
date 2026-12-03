@@ -6,10 +6,11 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 |---|---:|---|
 | Text reviewed | 44 | Main written page read. Linked materials are independent work. |
 | Text sampled | 0 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
-| Framing only, media pending | 11 | The written description or introduction was reviewed, not the embedded media. |
+| Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 14 | Full caption sequence and key visual moments reviewed. |
-| Captions reviewed | 11 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
-| Index only | 28 | Indexed from an open course sidebar. No content review. |
+| Captions reviewed | 12 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
+| Recording sampled | 9 | Selected caption excerpts were reviewed. This is not full coverage. |
+| Index only | 16 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
 
@@ -177,18 +178,18 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [\[8-15-24\] Conscious Expansion, Code of Coherence](https://www.skool.com/bassforge/classroom/21f02276?md=c21f0cfa7419431e93bfbee47763a983) | Index only | Recording not reviewed. |
-| [\[8-25-24\] Ancient Civilizations Conference](https://www.skool.com/bassforge/classroom/21f02276?md=8233e3d2c9224e388073868e079fcc45) | Index only | Recording not reviewed. |
-| [\[9-01-24\] Esoteric Symbolism](https://www.skool.com/bassforge/classroom/21f02276?md=5af264006bcc4ddc8e1d577756515da8) | Index only | Recording not reviewed. |
-| [\[9-15-24\] Christian Sumerian Connection](https://www.skool.com/bassforge/classroom/21f02276?md=398b5eac3cfd44cfb8b8eedde190366a) | Index only | Recording not reviewed. |
-| [\[9-29-24\] Mental Monastery & Gateway Process](https://www.skool.com/bassforge/classroom/21f02276?md=5a6e186516f345fa95057a0d1023f92f) | Index only | Recording not reviewed. |
-| [\[10-14-24\] Esoteric Toolkit](https://www.skool.com/bassforge/classroom/21f02276?md=9c06858473d846cb82c9a42b99eb2fb5) | Index only | Recording not reviewed. |
-| [\[10-21-24\] Sacred Geometry & Periodic Wave](https://www.skool.com/bassforge/classroom/21f02276?md=bc292a67c4954133a08971a165c6aedf) | Index only | Recording not reviewed. |
-| [\[10-28-24\] Cymatics Overview & Deep Dive](https://www.skool.com/bassforge/classroom/21f02276?md=de79d12fb46240cf85a265bd9d560b04) | Index only | Recording not reviewed. |
-| [\[11-11-24\] Plasma Aliens, Vibration, Dale Pond](https://www.skool.com/bassforge/classroom/21f02276?md=99fdf846f0dd491ba3bbeef57528d976) | Index only | Recording not reviewed. |
-| [\[11-17-24\] Ancient Rabbit Hole of Doom](https://www.skool.com/bassforge/classroom/21f02276?md=4bd2a0ef8c724074858deb48206a13c2) | Index only | Recording not reviewed. |
-| [\[12-02-24\] Antiquitex & Global Mission](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1) | Index only | Recording not reviewed. |
-| [\[12-08-24\] Decoding Alchemy: The Keys](https://www.skool.com/bassforge/classroom/21f02276?md=a28ea69d0c1b4e17bc5fe62f26b8693a) | Index only | Recording not reviewed. |
+| [\[8-15-24\] Conscious Expansion, Code of Coherence](https://www.skool.com/bassforge/classroom/21f02276?md=c21f0cfa7419431e93bfbee47763a983) | Captions reviewed | [Full caption notes](bassforge-forge-archive.md). |
+| [\[8-25-24\] Ancient Civilizations Conference](https://www.skool.com/bassforge/classroom/21f02276?md=8233e3d2c9224e388073868e079fcc45) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[9-01-24\] Esoteric Symbolism](https://www.skool.com/bassforge/classroom/21f02276?md=5af264006bcc4ddc8e1d577756515da8) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[9-15-24\] Christian Sumerian Connection](https://www.skool.com/bassforge/classroom/21f02276?md=398b5eac3cfd44cfb8b8eedde190366a) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[9-29-24\] Mental Monastery & Gateway Process](https://www.skool.com/bassforge/classroom/21f02276?md=5a6e186516f345fa95057a0d1023f92f) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[10-14-24\] Esoteric Toolkit](https://www.skool.com/bassforge/classroom/21f02276?md=9c06858473d846cb82c9a42b99eb2fb5) | Framing only, media pending | [Page and media status](bassforge-forge-archive.md). |
+| [\[10-21-24\] Sacred Geometry & Periodic Wave](https://www.skool.com/bassforge/classroom/21f02276?md=bc292a67c4954133a08971a165c6aedf) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[10-28-24\] Cymatics Overview & Deep Dive](https://www.skool.com/bassforge/classroom/21f02276?md=de79d12fb46240cf85a265bd9d560b04) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[11-11-24\] Plasma Aliens, Vibration, Dale Pond](https://www.skool.com/bassforge/classroom/21f02276?md=99fdf846f0dd491ba3bbeef57528d976) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[11-17-24\] Ancient Rabbit Hole of Doom](https://www.skool.com/bassforge/classroom/21f02276?md=4bd2a0ef8c724074858deb48206a13c2) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
+| [\[12-02-24\] Antiquitex & Global Mission](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1) | Framing only, media pending | [Page and media status](bassforge-forge-archive.md). |
+| [\[12-08-24\] Decoding Alchemy: The Keys](https://www.skool.com/bassforge/classroom/21f02276?md=a28ea69d0c1b4e17bc5fe62f26b8693a) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
 | [\[01-05-25\] Hermetic Philosophy Intro](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be) | Index only | Recording not reviewed. |
 | [\[01-19-25\] Solfeggio Secrets](https://www.skool.com/bassforge/classroom/21f02276?md=3fa8a3078b624cf1bce2f19a2d52ef6d) | Index only | Recording not reviewed. |
 | [\[02-16-25\] Egypt & Serapeum](https://www.skool.com/bassforge/classroom/21f02276?md=e6b170946bea45049c1b657a52872437) | Index only | The corresponding Serapeum page points to this event. Confirm recording identity before counting it twice. |
@@ -199,7 +200,7 @@ Source links point to the classroom and may require membership. Only original no
 
 ## Next review pass
 
-1. The expanded Geomatrix and Esoteric Symbolism lessons have been reviewed in text or caption form. Their notes distinguish any visual material still pending. Feature Friday includes additional documentary entries.
-2. Continue with the Cymatics overview, Geomatrix and the archives. The seven current Unfiltered Egypt recordings have caption reviews and key frame checks. Use the timestamped notes for the exact limits.
-3. Identify the actual image, room or object for each new claim. Keep a locator and validate only that claim against an independent source. Treat a stream and an embedded copy of that stream as one source.
-4. Return to sampled texts and other recordings. Upgrade coverage only after reading or inspecting the rest. Log unreviewed locked material as unavailable until legitimately accessible.
+1. Complete the remaining Forge Archive streams and Feature Friday documentaries. The archive notes separate captions from samples and player access. Do not treat a listing or sample as a complete review.
+2. Return to the captions-only and illustrated written lessons to verify the visuals and the linked worksheet separately. The seven current Unfiltered Egypt recordings already have caption reviews and key frame checks.
+3. Identify the actual image, room or object for each new claim, then validate that claim against an independent source. Treat a stream and an embedded copy as one source. Upgrade coverage only for the material actually reviewed.
+4. Leave locked lessons pending until the account has ordinary access.
