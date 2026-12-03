@@ -4,12 +4,12 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 
 | Status | Items | What it means |
 |---|---:|---|
-| Text reviewed | 33 | Main written page read. Linked materials are independent work. |
-| Text sampled | 1 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
+| Text reviewed | 44 | Main written page read. Linked materials are independent work. |
+| Text sampled | 0 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
 | Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 14 | Full caption sequence and key visual moments reviewed. |
 | Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
-| Index only | 38 | Indexed from an open course sidebar. No content review. |
+| Index only | 28 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
 
@@ -127,17 +127,17 @@ Source links point to the classroom and may require membership. Only original no
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
 | [1) Understanding Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=48686e436a0d489ba62b5e627bec7812) | Text reviewed | Differentiates a directive sign from a polyvalent symbol, and public recognition from initiated reading. |
-| [2) Historical Context and Evolution](https://www.skool.com/bassforge/classroom/cd22ca75?md=83072ea8fc26460aa383a921acbae926) | Text sampled | Samples Egyptian, Mesopotamian, Indian, Gnostic and Hermetic examples. Match function and context before proposing transmission. |
-| [3) Hermeticism & Alchemy](https://www.skool.com/bassforge/classroom/cd22ca75?md=6f85c935bd304a61985c39dac5aa0155) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [4) Kabbalistic Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=8c052ca3340f41b090c61806e2cede2f) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [5) Eastern Esotericism](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5a7d94997a849a8ac96f63c260bfca0) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [6) Introduction to Christian Mysticism](https://www.skool.com/bassforge/classroom/cd22ca75?md=116eb415cef94f33bba686e7ae4bfd08) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [7) Freemasonry and Occult Traditions](https://www.skool.com/bassforge/classroom/cd22ca75?md=9d9f5ca25c764e9182d6f96592b0276c) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [8) Symbolism in the Renaissance & Enlightenment](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5c8e2c2fab040f7ae7cee9572e2d51d) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [9) Comparitive Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=07e4621bab27410595966ada701e92e7) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [10) Modern Esoteric Movements](https://www.skool.com/bassforge/classroom/cd22ca75?md=b0b05a90566445b4a86c9b7f40f25180) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [11) Methods of Symbolic Interpretation](https://www.skool.com/bassforge/classroom/cd22ca75?md=0304a026aa4741918008ee943d5bdbca) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [12) Capstone Project Guidelines](https://www.skool.com/bassforge/classroom/cd22ca75?md=a76154f30b184cd3ac18a9f8636ff966) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [2) Historical Context and Evolution](https://www.skool.com/bassforge/classroom/cd22ca75?md=83072ea8fc26460aa383a921acbae926) | Text reviewed | Sections 2.1–2.3 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [3) Hermeticism & Alchemy](https://www.skool.com/bassforge/classroom/cd22ca75?md=6f85c935bd304a61985c39dac5aa0155) | Text reviewed | Sections 3.1–3.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [4) Kabbalistic Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=8c052ca3340f41b090c61806e2cede2f) | Text reviewed | Sections 4.1–4.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [5) Eastern Esotericism](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5a7d94997a849a8ac96f63c260bfca0) | Text reviewed | Sections 5.1–5.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [6) Introduction to Christian Mysticism](https://www.skool.com/bassforge/classroom/cd22ca75?md=116eb415cef94f33bba686e7ae4bfd08) | Text reviewed | Sections 6.1–6.3 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [7) Freemasonry and Occult Traditions](https://www.skool.com/bassforge/classroom/cd22ca75?md=9d9f5ca25c764e9182d6f96592b0276c) | Text reviewed | Sections 7.1–7.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [8) Symbolism in the Renaissance & Enlightenment](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5c8e2c2fab040f7ae7cee9572e2d51d) | Text reviewed | Sections 8.1–8.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [9) Comparitive Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=07e4621bab27410595966ada701e92e7) | Text reviewed | Sections 9.1–9.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [10) Modern Esoteric Movements](https://www.skool.com/bassforge/classroom/cd22ca75?md=b0b05a90566445b4a86c9b7f40f25180) | Text reviewed | Sections 10.1–10.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [11) Methods of Symbolic Interpretation](https://www.skool.com/bassforge/classroom/cd22ca75?md=0304a026aa4741918008ee943d5bdbca) | Text reviewed | Sections 11.1–11.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
+| [12) Capstone Project Guidelines](https://www.skool.com/bassforge/classroom/cd22ca75?md=a76154f30b184cd3ac18a9f8636ff966) | Text reviewed | Sections 12.1–12.2 reviewed. [Chapter notes](bassforge-esoteric-symbolism.md). |
 
 ### Temple Science (4)
 
@@ -199,7 +199,7 @@ Source links point to the classroom and may require membership. Only original no
 
 ## Next review pass
 
-1. Read the additional Geomatrix and Esoteric Symbolism lessons surfaced when their folders were expanded. Feature Friday now includes its additional documentary entries.
+1. The expanded Geomatrix and Esoteric Symbolism lessons have been reviewed in text or caption form. Their notes distinguish any visual material still pending. Feature Friday includes additional documentary entries.
 2. Continue with the Cymatics overview, Geomatrix and the archives. The seven current Unfiltered Egypt recordings have caption reviews and key frame checks. Use the timestamped notes for the exact limits.
 3. Identify the actual image, room or object for each new claim. Keep a locator and validate only that claim against an independent source. Treat a stream and an embedded copy of that stream as one source.
 4. Return to sampled texts and other recordings. Upgrade coverage only after reading or inspecting the rest. Log unreviewed locked material as unavailable until legitimately accessible.
