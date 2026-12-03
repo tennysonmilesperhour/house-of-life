@@ -4,8 +4,8 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 
 | Status | Items | What it means |
 |---|---:|---|
-| Text reviewed | 22 | Main written page read. Linked materials are independent work. |
-| Text sampled | 12 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
+| Text reviewed | 32 | Main written page read. Linked materials are independent work. |
+| Text sampled | 2 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
 | Framing only, media pending | 14 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 7 | Full caption sequence and key visual moments reviewed. |
 | Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
@@ -64,21 +64,21 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Neurons: Connecting the Cosmic Mind](https://www.skool.com/bassforge/classroom/25d615c2?md=459040e14c7e4ca3bd5c4a0c17e646d7) | Text sampled | Speculates about addressable neural events, stellar response, intuition and branching electrical geometry. |
-| [Conscious Braiding: Forging a Personality](https://www.skool.com/bassforge/classroom/25d615c2?md=d2cc5c2293654ffb9c6b2e85734fb693) | Text sampled | Explores natal light as an imprint and distinguishes local solar cycles from deep stellar cycles in its model. |
+| [Neurons: Connecting the Cosmic Mind](https://www.skool.com/bassforge/classroom/25d615c2?md=459040e14c7e4ca3bd5c4a0c17e646d7) | Text reviewed | Speculates about addressable neural events, stellar response, intuition and branching electrical geometry. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Conscious Braiding: Forging a Personality](https://www.skool.com/bassforge/classroom/25d615c2?md=d2cc5c2293654ffb9c6b2e85734fb693) | Text reviewed | Explores natal light as an imprint and distinguishes local solar cycles from deep stellar cycles in its model. [Expanded note](bassforge-coherence-and-cryptex.md). |
 
 ### Code of Coherence: Dimensional Alignment (8)
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [The Dream](https://www.skool.com/bassforge/classroom/9cd304e7?md=42044fbe251c4849a20d1d906d1bc6ae) | Text sampled | Uses dream or appearance comparisons across Advaita, Buddhism, Plato, Gnostic traditions and Zhuangzi. |
-| [Spiritual Entities](https://www.skool.com/bassforge/classroom/9cd304e7?md=d3e26a534caf4385b0a3b7ef374d1104) | Text sampled | Proposes nested agency and a temple as a condition for reception. Comparative religious figures do not validate the mechanism. |
-| [Dimensional Awareness](https://www.skool.com/bassforge/classroom/9cd304e7?md=30ede5c43763412db56f0a92cc68db95) | Text sampled | Esoteric vocabulary maps light/dark, spatial depth, time and imagination across distinct levels. |
-| [Spheres of Creation](https://www.skool.com/bassforge/classroom/9cd304e7?md=ba09403549bb4620b7d217ae019f8edc) | Text sampled | Uses symmetry and examples from physics and nature as analogies for unity and form. |
-| [Plasma Plasmoids & Higher Dimensions](https://www.skool.com/bassforge/classroom/9cd304e7?md=d54da7ec52414c29bd9237db25721440) | Text sampled | Extends vortex and plasma analogies into speculative theories of agency, time and transmutation. |
-| [Celestial Influences](https://www.skool.com/bassforge/classroom/9cd304e7?md=cc3116e0bb024215bad0edc5b0edbc17) | Text sampled | Uses fractal repetition and a navigation metaphor to describe stellar influences on a situated observer. |
-| [Conscious Continuity after Death](https://www.skool.com/bassforge/classroom/9cd304e7?md=bc005881981f4b2c993f3e35f6e8cd85) | Text sampled | Reads walls, nested coffins and Saqqara boxes as components of continuity. The proposed mechanism is not established by the objects. |
-| [Understanding Spiritual and Metaphysical Concepts](https://www.skool.com/bassforge/classroom/9cd304e7?md=50a2b23b15b942ed831b1f2781b3362e) | Text sampled | Identifies reflection, meaningful coincidence and interpretive tools such as language, geometry, sound and rhetoric. |
+| [The Dream](https://www.skool.com/bassforge/classroom/9cd304e7?md=42044fbe251c4849a20d1d906d1bc6ae) | Text reviewed | Uses dream or appearance comparisons across Advaita, Buddhism, Plato, Gnostic traditions and Zhuangzi. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Spiritual Entities](https://www.skool.com/bassforge/classroom/9cd304e7?md=d3e26a534caf4385b0a3b7ef374d1104) | Text reviewed | Proposes nested agency and a temple as a condition for reception. Comparative religious figures do not validate the mechanism. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Dimensional Awareness](https://www.skool.com/bassforge/classroom/9cd304e7?md=30ede5c43763412db56f0a92cc68db95) | Text reviewed | Esoteric vocabulary maps light/dark, spatial depth, time and imagination across distinct levels. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Spheres of Creation](https://www.skool.com/bassforge/classroom/9cd304e7?md=ba09403549bb4620b7d217ae019f8edc) | Text reviewed | Uses symmetry and examples from physics and nature as analogies for unity and form. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Plasma Plasmoids & Higher Dimensions](https://www.skool.com/bassforge/classroom/9cd304e7?md=d54da7ec52414c29bd9237db25721440) | Text reviewed | Extends vortex and plasma analogies into speculative theories of agency, time and transmutation. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Celestial Influences](https://www.skool.com/bassforge/classroom/9cd304e7?md=cc3116e0bb024215bad0edc5b0edbc17) | Text reviewed | Uses fractal repetition and a navigation metaphor to describe stellar influences on a situated observer. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Conscious Continuity after Death](https://www.skool.com/bassforge/classroom/9cd304e7?md=bc005881981f4b2c993f3e35f6e8cd85) | Text reviewed | Reads walls, nested coffins and Saqqara boxes as components of continuity. The proposed mechanism is not established by the objects. [Expanded note](bassforge-coherence-and-cryptex.md). |
+| [Understanding Spiritual and Metaphysical Concepts](https://www.skool.com/bassforge/classroom/9cd304e7?md=50a2b23b15b942ed831b1f2781b3362e) | Text reviewed | Identifies reflection, meaningful coincidence and interpretive tools such as language, geometry, sound and rhetoric. [Expanded note](bassforge-coherence-and-cryptex.md). |
 
 ### Harmonic Alchemy (Legacy 2022) (11)
 
