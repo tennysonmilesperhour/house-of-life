@@ -6,11 +6,11 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 |---|---:|---|
 | Text reviewed | 44 | Main written page read. Linked materials are independent work. |
 | Text sampled | 0 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
-| Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
+| Framing only, media pending | 11 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 15 | Full caption sequence and key visual moments reviewed. |
 | Captions reviewed | 13 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
 | Recording sampled | 10 | Selected caption excerpts were reviewed. This is not full coverage. |
-| Video pending | 3 | Player identified, recording not yet reviewed. |
+| Video pending | 5 | Player identified, recording not yet reviewed. |
 | Index only | 10 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
@@ -156,7 +156,7 @@ Source links point to the classroom and may require membership. Only original no
 |---|---|---|
 | [Megaliths, Forgotten World - The Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=6cb09df308e949ae83141e7a11a1b9bc) | Framing only, media pending | Engle’s introduction highlights British megalithic geometry. Documentary pending. |
 | [BAM - Builders of the Ancient Mysteries](https://www.skool.com/bassforge/classroom/c4e7bb60?md=38c39313ab584651b91999df32e9c63e) | Framing only, media pending | Introduction favours tests and offers a proposed geographic alignment as a lead, not an established result. |
-| [Magical Egypt: Biology of Consciousness](https://www.skool.com/bassforge/classroom/c4e7bb60?md=68390b3d246f4793840dc408e7ce4887) | Framing only, media pending | Engle credits this material with shaping his reading of Egyptian art and inner development. Recording pending. |
+| [Magical Egypt: Biology of Consciousness](https://www.skool.com/bassforge/classroom/c4e7bb60?md=68390b3d246f4793840dc408e7ce4887) | Framing only, media pending | 1:54:54. Classroom introduction reviewed. The embedded documentary was identified, but opening the watch page timed out. Captions and visuals not reviewed. |
 | [The Emerald Tablets of Thoth the Atlantean](https://www.skool.com/bassforge/classroom/c4e7bb60?md=e4b32e62f7df488392d529249fbe4cdd) | Framing only, media pending | Modern animated reception, not the Hermetic Emerald Tablet or a pharaonic source. |
 | [Ruins of Old Earth](https://www.skool.com/bassforge/classroom/c4e7bb60?md=e8c68b032164428f896c38bff72facdb) | Framing only, media pending | Introduction describes an image-based satellite survey. Image anomalies require ground verification. |
 | [Unraveling Nazca](https://www.skool.com/bassforge/classroom/c4e7bb60?md=6786d0c879264aefae37dccab5951288) | Framing only, media pending | Introduction contrasts possible mapping functions and the challenge of explaining different figures. |
@@ -172,8 +172,8 @@ Source links point to the classroom and may require membership. Only original no
 | [Chase Hughes - Engineered Experiences](https://www.skool.com/bassforge/classroom/c4e7bb60?md=b6945e691b744667a067106ca7954119) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
 | [Erich Von Daniken - Return of the Gods](https://www.skool.com/bassforge/classroom/c4e7bb60?md=71c61ea702324fbc813ba0b30f61e0b6) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
 | [Robert Gilbert - Real Magic](https://www.skool.com/bassforge/classroom/c4e7bb60?md=7c5239d5ff0e40d0a29c6b247c62a8e3) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [The Sacred Geometry Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=234eeac00df2482f8487845933f3f49b) | Framing only, media pending | Engle identifies Jordan and Spirit Science as a modern pedagogical influence. |
-| [Cymatic History](https://www.skool.com/bassforge/classroom/c4e7bb60?md=cb55876e0c7c4425b8173597ec3452d2) | Framing only, media pending | Documentary lead for later comparison with the Secrets of Sound methods. |
+| [The Sacred Geometry Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=234eeac00df2482f8487845933f3f49b) | Video pending | 1:44:46. Classroom player identified. Follow-up in the watch player timed out, so caption and visual review remain pending. |
+| [Cymatic History](https://www.skool.com/bassforge/classroom/c4e7bb60?md=cb55876e0c7c4425b8173597ec3452d2) | Video pending | 19:29. Classroom player identified as The Evolution of Cymatics: The Visible Symphony Documentary. The source player reported closed captions unavailable. No recording content is claimed. |
 
 ### Streams: The Forge Archive (19)
 
@@ -201,7 +201,7 @@ Source links point to the classroom and may require membership. Only original no
 
 ## Next review pass
 
-1. Complete the remaining Forge Archive streams and Feature Friday documentaries. The archive notes separate captions from samples and player access. Do not treat a listing or sample as a complete review.
+1. Complete the sampled and pending Forge Archive streams and Feature Friday documentaries. Some documentary player requests timed out and the Cymatic History player reported no captions. Use direct viewing or a legitimately available caption track before changing those entries. The archive notes distinguish caption review, samples and player access.
 2. Return to the captions-only and illustrated written lessons to verify the visuals and the linked worksheet separately. The seven current Unfiltered Egypt recordings already have caption reviews and key frame checks.
 3. Identify the actual image, room or object for each new claim, then validate that claim against an independent source. Treat a stream and an embedded copy as one source. Upgrade coverage only for the material actually reviewed.
 4. Leave locked lessons pending until the account has ordinary access.
