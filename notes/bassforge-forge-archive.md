@@ -2,7 +2,7 @@
 
 These field notes distinguish full caption review, timestamped samples and descriptions. They are original notes for House of Life. The [coverage ledger](bassforge-classroom-coverage.md) also lists all items whose recording has not been inspected. No private member contributions, transcripts or player links are reproduced.
 
-**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its announcement link but no playable video in this inspection. Two representative YouTube transcript-export attempts returned no available transcript. This audit confirms page and player metadata, not the spoken content or visuals. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
+**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its announcement link but no playable video in this inspection. Transcript export returned no transcript for five representative recordings: the Aug. 15, 2024, Apr. 19, 2026, Sep. 1, 2024, Sep. 15, 2024, and Sep. 29, 2024 lessons. For the Jan. 5, 2025 lesson, the exporter returned a local transcript-file path but not its text; browser security blocked opening that local file, so no transcript content was reviewed. This audit confirms page and player metadata, not the spoken content or visuals. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
 
 ## [8-15-24] Conscious Expansion, Code of Coherence
 
@@ -80,7 +80,7 @@ Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroo
 
 Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be)
 
-59:19; sampled at 2:40, 9:50, 18:20, 28:40, 39:50, 47:50 and 55:30. Engle links his Hermetic practice to pausing before reacting, explaining unfamiliar ideas with familiar comparisons, giving a goal a reason and removing steps that make it hard to carry out. He describes periodically revisiting his character design. Use the pause and check for friction without inviting the visitor to suppress emotion or presenting this as a summary of ancient Hermetica.
+59:19; sampled at 2:40, 9:50, 18:20, 28:40, 39:50, 47:50 and 55:30. Engle links his Hermetic practice to pausing before reacting, explaining unfamiliar ideas with familiar comparisons, giving a goal a reason and removing steps that make it hard to carry out. He describes periodically revisiting his character design. Use the pause and check for friction without inviting the visitor to suppress emotion or presenting this as a summary of ancient Hermetica. A transcript export produced a local file path on December 3, 2026, but the transcript text was not available to the review; the recording remains sampled.
 
 ## [01-19-25] Solfeggio Secrets
 
