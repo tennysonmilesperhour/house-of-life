@@ -4,8 +4,8 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 
 | Status | Items | What it means |
 |---|---:|---|
-| Text reviewed | 8 | Main written page read. Linked materials are independent work. |
-| Text sampled | 26 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
+| Text reviewed | 22 | Main written page read. Linked materials are independent work. |
+| Text sampled | 12 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
 | Framing only, media pending | 14 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 7 | Full caption sequence and key visual moments reviewed. |
 | Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
@@ -28,22 +28,22 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Welcome!](https://www.skool.com/bassforge/classroom/276b12a8?md=87bc2c58d1334509a9f47fcaefd6cff7) | Text sampled | Community orientation and discussion norms. |
+| [Welcome!](https://www.skool.com/bassforge/classroom/276b12a8?md=87bc2c58d1334509a9f47fcaefd6cff7) | Text reviewed | Community orientation and discussion norms. [Expanded notes](bassforge-foundations.md). |
 | [Learning & Reading Order](https://www.skool.com/bassforge/classroom/276b12a8?md=90be92b0262c437bbd1b44b272c145cb) | Text reviewed | Engle proposes opposite routes through the same material for practice-first and mechanism-first learners. |
-| [Mission & Roadmap](https://www.skool.com/bassforge/classroom/276b12a8?md=d1669a80e5af472cbd28c03141ae9c4a) | Text sampled | Sensory art, rhetorical education and community are three parts of Engle’s modern project. |
-| [BassForge Origins: My Story](https://www.skool.com/bassforge/classroom/276b12a8?md=a979b617c4e440609bd254888388f95c) | Text sampled | Autobiographical source about Engle’s own development, not independent historical evidence. |
-| [What YOU can Expect...](https://www.skool.com/bassforge/classroom/276b12a8?md=6578d7d65dc244dbb45f4a7566afbf17) | Text sampled | Distinguishes seekers looking for knowledge, personal practice or a creative project. |
+| [Mission & Roadmap](https://www.skool.com/bassforge/classroom/276b12a8?md=d1669a80e5af472cbd28c03141ae9c4a) | Text reviewed | Sensory art, rhetorical education and community are three parts of Engle’s modern project. [Expanded notes](bassforge-foundations.md). |
+| [BassForge Origins: My Story](https://www.skool.com/bassforge/classroom/276b12a8?md=a979b617c4e440609bd254888388f95c) | Text reviewed | Autobiographical source about Engle’s own development, not independent historical evidence. [Expanded notes](bassforge-foundations.md). |
+| [What YOU can Expect...](https://www.skool.com/bassforge/classroom/276b12a8?md=6578d7d65dc244dbb45f4a7566afbf17) | Text reviewed | Distinguishes seekers looking for knowledge, personal practice or a creative project. [Expanded notes](bassforge-foundations.md). |
 
 ### The Great Mystery and Its Schools (6)
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Introduction](https://www.skool.com/bassforge/classroom/b1613e22?md=b40a9438061a4c1a95b428d7010e60f5) | Text sampled | Proposes Atlan and Kumari Kandam as origin centers and the school as training in questioning assumptions. |
-| [Atlan, The Ancients, and Origins](https://www.skool.com/bassforge/classroom/b1613e22?md=bebade71aa6d494b9b10f59ebbbdbc6c) | Text sampled | Juxtaposes Egyptian First Time, Satya Yuga and Mesoamerican first-age narratives. |
-| [Mystery School Origins: The Lost Lands](https://www.skool.com/bassforge/classroom/b1613e22?md=6125e303bd9b4895be1e79155522daf7) | Text sampled | Connects a temple network, priestly transmission, Cassaro’s icon comparisons and Manly P. Hall’s regeneration theme. |
-| [Fall of The Empire](https://www.skool.com/bassforge/classroom/b1613e22?md=d567d626251b48e9aa5055adfd7afdf1) | Text sampled | Presents monopolization of knowledge as a story about the misuse of initiatory authority. |
-| [Mission of the Initiates](https://www.skool.com/bassforge/classroom/b1613e22?md=8c6c56fdd1094e0eb300a4b09623abd4) | Text sampled | Proposes a path from guarded temple instruction to public philosophy and later revival. |
-| [Reincarnation in the Aquarian](https://www.skool.com/bassforge/classroom/b1613e22?md=e553310396f64bcc84ed44bb3374b6d1) | Text sampled | Interprets historical cycles through World Soul, reincarnation and growth, a metaphysical model. |
+| [Introduction](https://www.skool.com/bassforge/classroom/b1613e22?md=b40a9438061a4c1a95b428d7010e60f5) | Text reviewed | Proposes Atlan and Kumari Kandam as origin centers and the school as training in questioning assumptions. [Expanded notes](bassforge-foundations.md). |
+| [Atlan, The Ancients, and Origins](https://www.skool.com/bassforge/classroom/b1613e22?md=bebade71aa6d494b9b10f59ebbbdbc6c) | Text reviewed | Juxtaposes Egyptian First Time, Satya Yuga and Mesoamerican first-age narratives. [Expanded notes](bassforge-foundations.md). |
+| [Mystery School Origins: The Lost Lands](https://www.skool.com/bassforge/classroom/b1613e22?md=6125e303bd9b4895be1e79155522daf7) | Text reviewed | Connects a temple network, priestly transmission, Cassaro’s icon comparisons and Manly P. Hall’s regeneration theme. [Expanded notes](bassforge-foundations.md). |
+| [Fall of The Empire](https://www.skool.com/bassforge/classroom/b1613e22?md=d567d626251b48e9aa5055adfd7afdf1) | Text reviewed | Presents monopolization of knowledge as a story about the misuse of initiatory authority. [Expanded notes](bassforge-foundations.md). |
+| [Mission of the Initiates](https://www.skool.com/bassforge/classroom/b1613e22?md=8c6c56fdd1094e0eb300a4b09623abd4) | Text reviewed | Proposes a path from guarded temple instruction to public philosophy and later revival. [Expanded notes](bassforge-foundations.md). |
+| [Reincarnation in the Aquarian](https://www.skool.com/bassforge/classroom/b1613e22?md=e553310396f64bcc84ed44bb3374b6d1) | Text reviewed | Interprets historical cycles through World Soul, reincarnation and growth, a metaphysical model. [Expanded notes](bassforge-foundations.md). |
 
 ### Secrets of Sound (1)
 
@@ -55,10 +55,10 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Introduction - The Rabbit Hole](https://www.skool.com/bassforge/classroom/741b7991?md=77d142ff1c9645a591c68d0fc863a5db) | Text sampled | Stone survival and the modern Levitated Mass comparison raise questions about durability, logistics and purpose. |
-| [Masonry Styles](https://www.skool.com/bassforge/classroom/741b7991?md=9523916902364d8f869291620ea21fed) | Text sampled | Distinguishes large-stone building and tightly fitted polygonal joints. Structural claims need site-specific data. |
-| [Megalithic Technique](https://www.skool.com/bassforge/classroom/741b7991?md=b15607bb9bfb4092b1d89132f749ca42) | Text sampled | Compares quarry marks and modern handling equipment. Tool traces are the starting observation, not a conclusion about the tool. |
-| [Ancient Location Database](https://www.skool.com/bassforge/classroom/741b7991?md=7f118115d7134d77abf5d67b9a8edd90) | Text sampled | Discovery list spanning quarries, walls, monoliths and rock-cut sites. Verify geography and authenticity before using entries. |
+| [Introduction - The Rabbit Hole](https://www.skool.com/bassforge/classroom/741b7991?md=77d142ff1c9645a591c68d0fc863a5db) | Text reviewed | Stone survival and the modern Levitated Mass comparison raise questions about durability, logistics and purpose. [Expanded notes](bassforge-foundations.md). |
+| [Masonry Styles](https://www.skool.com/bassforge/classroom/741b7991?md=9523916902364d8f869291620ea21fed) | Text reviewed | Distinguishes large-stone building and tightly fitted polygonal joints. Structural claims need site-specific data. [Expanded notes](bassforge-foundations.md). |
+| [Megalithic Technique](https://www.skool.com/bassforge/classroom/741b7991?md=b15607bb9bfb4092b1d89132f749ca42) | Text reviewed | Compares quarry marks and modern handling equipment. Tool traces are the starting observation, not a conclusion about the tool. [Expanded notes](bassforge-foundations.md). |
+| [Ancient Location Database](https://www.skool.com/bassforge/classroom/741b7991?md=7f118115d7134d77abf5d67b9a8edd90) | Text reviewed | Discovery list spanning quarries, walls, monoliths and rock-cut sites. Verify geography and authenticity before using entries. [Expanded notes](bassforge-foundations.md). |
 
 ### Cryptex: Descent (2)
 
