@@ -1,6 +1,6 @@
 # BassForge classroom coverage
 
-Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 83 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. Open-course counts are observed minimums. Some folders and media could not be checked before the browser connection ended.
+Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 108 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. All 13 open course sidebars were checked after expanding the available folders. Lesson and archive counts refer to that visible classroom snapshot, not to unlisted or locked content.
 
 | Status | Items | What it means |
 |---|---:|---|
@@ -9,7 +9,7 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 | Framing only, media pending | 14 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 7 | Full caption sequence and key visual moments reviewed. |
 | Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
-| Index only | 19 | Linked from the archive sidebar. No content review. |
+| Index only | 44 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
 
@@ -109,19 +109,35 @@ Source links point to the classroom and may require membership. Only original no
 | [Walkthrough: Philae](https://www.skool.com/bassforge/classroom/7401f851?md=4d8042ab595c432dbc278a27fd2608dc) | Recording reviewed | Full captions and key frame checked. [Timecoded review](bassforge-unfiltered-egypt.md#philae). |
 | [Resources](https://www.skool.com/bassforge/classroom/7401f851?md=4de4e8bc53be4f11874e84bb3701b3ed) | Text reviewed | Points to the Egypt Exploration Society’s 1925 and Dumbarton Oaks’ 1920 Abydos photo sets. Individual photographs not yet reviewed. |
 
-### Geomatrix: The Sacred Geometry of Space and Time (2)
+### Geomatrix: The Sacred Geometry of Space and Time (8)
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
 | [Introduction](https://www.skool.com/bassforge/classroom/30266d3c?md=6f6bdf4600474b259780e09cb7a34002) | Text reviewed | Frames geometry as a language of order, proportion and pattern across scales. |
 | [Lesson 1 - History, Tools, and Application](https://www.skool.com/bassforge/classroom/30266d3c?md=c5c8c5cc4ec34936a63eefb76287d684) | Text sampled | Inline transcript sampled. Compass and straightedge constructions make radius, symmetry and accumulation of error observable. |
+| [The Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=359f97c9610a4dc2bc56dec0a0bf1e7f) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Harmonics of the Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=475579bcc54a471bb393b9c8b9e86a95) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [The Vesica](https://www.skool.com/bassforge/classroom/30266d3c?md=f46414d35637446991fb23489eadb666) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [The Flower of Life](https://www.skool.com/bassforge/classroom/30266d3c?md=0749d96378fb4449a75d38b93c379f45) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [The Hexagram Codes](https://www.skool.com/bassforge/classroom/30266d3c?md=bb3ad6ae522a4a30b1cb264d50af73c0) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Metatron's Cube](https://www.skool.com/bassforge/classroom/30266d3c?md=7f12c782fe714515ac9fd708d502095b) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
 
-### Hidden History: Esoteric Symbolism (2)
+### Hidden History: Esoteric Symbolism (12)
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
 | [1) Understanding Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=48686e436a0d489ba62b5e627bec7812) | Text reviewed | Differentiates a directive sign from a polyvalent symbol, and public recognition from initiated reading. |
 | [2) Historical Context and Evolution](https://www.skool.com/bassforge/classroom/cd22ca75?md=83072ea8fc26460aa383a921acbae926) | Text sampled | Samples Egyptian, Mesopotamian, Indian, Gnostic and Hermetic examples. Match function and context before proposing transmission. |
+| [3) Hermeticism & Alchemy](https://www.skool.com/bassforge/classroom/cd22ca75?md=6f85c935bd304a61985c39dac5aa0155) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [4) Kabbalistic Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=8c052ca3340f41b090c61806e2cede2f) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [5) Eastern Esotericism](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5a7d94997a849a8ac96f63c260bfca0) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [6) Introduction to Christian Mysticism](https://www.skool.com/bassforge/classroom/cd22ca75?md=116eb415cef94f33bba686e7ae4bfd08) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [7) Freemasonry and Occult Traditions](https://www.skool.com/bassforge/classroom/cd22ca75?md=9d9f5ca25c764e9182d6f96592b0276c) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [8) Symbolism in the Renaissance & Enlightenment](https://www.skool.com/bassforge/classroom/cd22ca75?md=c5c8e2c2fab040f7ae7cee9572e2d51d) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [9) Comparitive Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=07e4621bab27410595966ada701e92e7) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [10) Modern Esoteric Movements](https://www.skool.com/bassforge/classroom/cd22ca75?md=b0b05a90566445b4a86c9b7f40f25180) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [11) Methods of Symbolic Interpretation](https://www.skool.com/bassforge/classroom/cd22ca75?md=0304a026aa4741918008ee943d5bdbca) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [12) Capstone Project Guidelines](https://www.skool.com/bassforge/classroom/cd22ca75?md=a76154f30b184cd3ac18a9f8636ff966) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
 
 ### Temple Science (4)
 
@@ -132,7 +148,7 @@ Source links point to the classroom and may require membership. Only original no
 | [Architecture of Awakening](https://www.skool.com/bassforge/classroom/4bba25f8?md=ecc04769dd214ff5a2cf1b905ec57747) | Text reviewed | Containment, reduced interruption and attention are foregrounded as conditions for initiation. |
 | [The Internal Technology](https://www.skool.com/bassforge/classroom/4bba25f8?md=169cce01572147628564b56e859e6692) | Text reviewed | Separates reception and driving, using selective reinforcement and filtered sensory conditions as proposed components. |
 
-### Feature Friday Documentary Library (11)
+### Feature Friday Documentary Library (20)
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
@@ -145,6 +161,15 @@ Source links point to the classroom and may require membership. Only original no
 | [Ancient Mines of Earth](https://www.skool.com/bassforge/classroom/c4e7bb60?md=a46d1c5e3dc64471a5cf1d8244d55dcf) | Framing only, media pending | Engle explicitly separates useful photographs from some of the presenter’s speculative conclusions. |
 | [The Prosperity Machine](https://www.skool.com/bassforge/classroom/c4e7bb60?md=7184e921e16f45489bf3dd290181bf0a) | Framing only, media pending | Introduces a pyramid and water reconstruction lead. No result verified from the recording. |
 | [Three Fingered Mummies of Peru](https://www.skool.com/bassforge/classroom/c4e7bb60?md=f037ad334e444e019e687104fdc5e67e) | Framing only, media pending | Engle’s introductory endorsement is not provenance or an authenticity determination. No application to the chamber guide. |
+| [Your Plasma Skeleton](https://www.skool.com/bassforge/classroom/c4e7bb60?md=30f9a1b69edd4b4cb070dd886049cc51) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [The 1 Field](https://www.skool.com/bassforge/classroom/c4e7bb60?md=358c7d9611c5494a9a0daccb61689c67) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Panspermia](https://www.skool.com/bassforge/classroom/c4e7bb60?md=805bcf4741394224b60813a3f0c87f5e) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Visions of Alien Life](https://www.skool.com/bassforge/classroom/c4e7bb60?md=6617e1341a3f46d9a3fc3fd0a13f9223) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Intro to Michael Tellinger](https://www.skool.com/bassforge/classroom/c4e7bb60?md=2507d7dc738142c78117932cde12361c) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Sam Ovens - Why Your Brain is Fucked](https://www.skool.com/bassforge/classroom/c4e7bb60?md=425eaea3b5e84317abe8d3d2b1a1954d) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Chase Hughes - Engineered Experiences](https://www.skool.com/bassforge/classroom/c4e7bb60?md=b6945e691b744667a067106ca7954119) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Erich Von Daniken - Return of the Gods](https://www.skool.com/bassforge/classroom/c4e7bb60?md=71c61ea702324fbc813ba0b30f61e0b6) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Robert Gilbert - Real Magic](https://www.skool.com/bassforge/classroom/c4e7bb60?md=7c5239d5ff0e40d0a29c6b247c62a8e3) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
 | [The Sacred Geometry Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=234eeac00df2482f8487845933f3f49b) | Framing only, media pending | Engle identifies Jordan and Spirit Science as a modern pedagogical influence. |
 | [Cymatic History](https://www.skool.com/bassforge/classroom/c4e7bb60?md=cb55876e0c7c4425b8173597ec3452d2) | Framing only, media pending | Documentary lead for later comparison with the Secrets of Sound methods. |
 
@@ -174,7 +199,7 @@ Source links point to the classroom and may require membership. Only original no
 
 ## Next review pass
 
-1. Check collapsed sections in Geomatrix, Esoteric Symbolism and Feature Friday against the ledger. Add missing lesson addresses before changing the course counts.
+1. Read the additional Geomatrix and Esoteric Symbolism lessons surfaced when their folders were expanded. Feature Friday now includes its additional documentary entries.
 2. Continue with the Cymatics overview, Geomatrix and the archives. The seven current Unfiltered Egypt recordings have caption reviews and key frame checks. Use the timestamped notes for the exact limits.
 3. Identify the actual image, room or object for each new claim. Keep a locator and validate only that claim against an independent source. Treat a stream and an embedded copy of that stream as one source.
 4. Return to sampled texts and other recordings. Upgrade coverage only after reading or inspecting the rest. Log unreviewed locked material as unavailable until legitimately accessible.
