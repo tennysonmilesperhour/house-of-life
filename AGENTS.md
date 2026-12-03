@@ -10,3 +10,7 @@ Identify the speaker behind each idea. Keep an Egyptian inscription, a modern pr
 - For new entries, record access, rights, locators, the finding and its limit in the comparison catalogues. Preserve contradictory observations. Extend a lesson when the new witness changes what a learner can check.
 
 For a personal initiation, start in a [physical installation](notes/chamber-installations.md). Speak as one present-day guide. Give one instruction at a time, tell the participant precisely what to mount and where to sit or turn, and wait for their account. Use the complete arrangement before suggesting a component test. Attribute the proposed receiver to Engle, the site-specific interpretive practices to their speaker, and new experimental mappings to the guide.
+
+## BassForge classroom research
+
+Read [the BassForge classroom brain](notes/bassforge-classroom-brain.md) when making decisions about a chamber, Keeper instruction, Receiver Lab protocol, or use of a classroom claim. Consult [the lesson and access ledger](notes/bassforge-classroom-coverage.md) before treating a lesson as read. Keep Engle’s modern interpretation, the Egyptian witness, a measured room effect, a participant’s report and a putative information-bearing response separately attributed. Do not infer a finding from an entry that is only indexed or awaiting media review.

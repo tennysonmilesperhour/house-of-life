@@ -1,0 +1,179 @@
+# BassForge classroom coverage
+
+Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom) reviewed December 2, 2026. See [the synthesis and guide rules](bassforge-classroom-brain.md). The classroom showed 17 course cards. The ledger contains 83 unique lesson or archive links across 13 open cards and records the access limits for four locked cards. Open-course counts are observed minimums. Some folders and media could not be checked before the browser connection ended.
+
+| Status | Items | What it means |
+|---|---:|---|
+| Text reviewed | 8 | Main written page read. Linked materials are independent work. |
+| Text sampled | 26 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
+| Framing only, media pending | 18 | The written description or introduction was reviewed, not the embedded media. |
+| Video pending | 12 | Media page and runtime observed. No claim drawn from the recording. |
+| Index only | 19 | Linked from the archive sidebar. No content review. |
+
+Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
+
+## Locked courses
+
+| Course | Observed requirement |
+|---|---|
+| The Mental Monastery: Advanced Cognitive Training | Level 4 |
+| Harmonic Alchemy Gold: The Inner Empire | Private course |
+| Atomic Alchemy | Private course |
+| CREATRIX: Personal Reality Modification | Paid unlock |
+
+## Lessons and archive entries
+
+### START HERE (Don't Get Expelled) (5)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Welcome!](https://www.skool.com/bassforge/classroom/276b12a8?md=87bc2c58d1334509a9f47fcaefd6cff7) | Text sampled | Community orientation and discussion norms. |
+| [Learning & Reading Order](https://www.skool.com/bassforge/classroom/276b12a8?md=90be92b0262c437bbd1b44b272c145cb) | Text reviewed | Engle proposes opposite routes through the same material for practice-first and mechanism-first learners. |
+| [Mission & Roadmap](https://www.skool.com/bassforge/classroom/276b12a8?md=d1669a80e5af472cbd28c03141ae9c4a) | Text sampled | Sensory art, rhetorical education and community are three parts of Engle’s modern project. |
+| [BassForge Origins: My Story](https://www.skool.com/bassforge/classroom/276b12a8?md=a979b617c4e440609bd254888388f95c) | Text sampled | Autobiographical source about Engle’s own development, not independent historical evidence. |
+| [What YOU can Expect...](https://www.skool.com/bassforge/classroom/276b12a8?md=6578d7d65dc244dbb45f4a7566afbf17) | Text sampled | Distinguishes seekers looking for knowledge, personal practice or a creative project. |
+
+### The Great Mystery and Its Schools (6)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Introduction](https://www.skool.com/bassforge/classroom/b1613e22?md=b40a9438061a4c1a95b428d7010e60f5) | Text sampled | Proposes Atlan and Kumari Kandam as origin centers and the school as training in questioning assumptions. |
+| [Atlan, The Ancients, and Origins](https://www.skool.com/bassforge/classroom/b1613e22?md=bebade71aa6d494b9b10f59ebbbdbc6c) | Text sampled | Juxtaposes Egyptian First Time, Satya Yuga and Mesoamerican first-age narratives. |
+| [Mystery School Origins: The Lost Lands](https://www.skool.com/bassforge/classroom/b1613e22?md=6125e303bd9b4895be1e79155522daf7) | Text sampled | Connects a temple network, priestly transmission, Cassaro’s icon comparisons and Manly P. Hall’s regeneration theme. |
+| [Fall of The Empire](https://www.skool.com/bassforge/classroom/b1613e22?md=d567d626251b48e9aa5055adfd7afdf1) | Text sampled | Presents monopolization of knowledge as a story about the misuse of initiatory authority. |
+| [Mission of the Initiates](https://www.skool.com/bassforge/classroom/b1613e22?md=8c6c56fdd1094e0eb300a4b09623abd4) | Text sampled | Proposes a path from guarded temple instruction to public philosophy and later revival. |
+| [Reincarnation in the Aquarian](https://www.skool.com/bassforge/classroom/b1613e22?md=e553310396f64bcc84ed44bb3374b6d1) | Text sampled | Interprets historical cycles through World Soul, reincarnation and growth, a metaphysical model. |
+
+### Secrets of Sound (1)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Cymatics Overview & Introduction](https://www.skool.com/bassforge/classroom/7255ab24?md=7a40a3c0df9d4729bb672e8ce19ea27e) | Framing only, media pending | Page introduces Chladni, Jenny and Reid and contrasts dry, liquid and digital methods. Recording pending. |
+
+### Hidden History: Megaliths (4)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Introduction - The Rabbit Hole](https://www.skool.com/bassforge/classroom/741b7991?md=77d142ff1c9645a591c68d0fc863a5db) | Text sampled | Stone survival and the modern Levitated Mass comparison raise questions about durability, logistics and purpose. |
+| [Masonry Styles](https://www.skool.com/bassforge/classroom/741b7991?md=9523916902364d8f869291620ea21fed) | Text sampled | Distinguishes large-stone building and tightly fitted polygonal joints. Structural claims need site-specific data. |
+| [Megalithic Technique](https://www.skool.com/bassforge/classroom/741b7991?md=b15607bb9bfb4092b1d89132f749ca42) | Text sampled | Compares quarry marks and modern handling equipment. Tool traces are the starting observation, not a conclusion about the tool. |
+| [Ancient Location Database](https://www.skool.com/bassforge/classroom/741b7991?md=7f118115d7134d77abf5d67b9a8edd90) | Text sampled | Discovery list spanning quarries, walls, monoliths and rock-cut sites. Verify geography and authenticity before using entries. |
+
+### Cryptex: Descent (2)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Neurons: Connecting the Cosmic Mind](https://www.skool.com/bassforge/classroom/25d615c2?md=459040e14c7e4ca3bd5c4a0c17e646d7) | Text sampled | Speculates about addressable neural events, stellar response, intuition and branching electrical geometry. |
+| [Conscious Braiding: Forging a Personality](https://www.skool.com/bassforge/classroom/25d615c2?md=d2cc5c2293654ffb9c6b2e85734fb693) | Text sampled | Explores natal light as an imprint and distinguishes local solar cycles from deep stellar cycles in its model. |
+
+### Code of Coherence: Dimensional Alignment (8)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [The Dream](https://www.skool.com/bassforge/classroom/9cd304e7?md=42044fbe251c4849a20d1d906d1bc6ae) | Text sampled | Uses dream or appearance comparisons across Advaita, Buddhism, Plato, Gnostic traditions and Zhuangzi. |
+| [Spiritual Entities](https://www.skool.com/bassforge/classroom/9cd304e7?md=d3e26a534caf4385b0a3b7ef374d1104) | Text sampled | Proposes nested agency and a temple as a condition for reception. Comparative religious figures do not validate the mechanism. |
+| [Dimensional Awareness](https://www.skool.com/bassforge/classroom/9cd304e7?md=30ede5c43763412db56f0a92cc68db95) | Text sampled | Esoteric vocabulary maps light/dark, spatial depth, time and imagination across distinct levels. |
+| [Spheres of Creation](https://www.skool.com/bassforge/classroom/9cd304e7?md=ba09403549bb4620b7d217ae019f8edc) | Text sampled | Uses symmetry and examples from physics and nature as analogies for unity and form. |
+| [Plasma Plasmoids & Higher Dimensions](https://www.skool.com/bassforge/classroom/9cd304e7?md=d54da7ec52414c29bd9237db25721440) | Text sampled | Extends vortex and plasma analogies into speculative theories of agency, time and transmutation. |
+| [Celestial Influences](https://www.skool.com/bassforge/classroom/9cd304e7?md=cc3116e0bb024215bad0edc5b0edbc17) | Text sampled | Uses fractal repetition and a navigation metaphor to describe stellar influences on a situated observer. |
+| [Conscious Continuity after Death](https://www.skool.com/bassforge/classroom/9cd304e7?md=bc005881981f4b2c993f3e35f6e8cd85) | Text sampled | Reads walls, nested coffins and Saqqara boxes as components of continuity. The proposed mechanism is not established by the objects. |
+| [Understanding Spiritual and Metaphysical Concepts](https://www.skool.com/bassforge/classroom/9cd304e7?md=50a2b23b15b942ed831b1f2781b3362e) | Text sampled | Identifies reflection, meaningful coincidence and interpretive tools such as language, geometry, sound and rhetoric. |
+
+### Harmonic Alchemy (Legacy 2022) (11)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Introduction & Course Flow](https://www.skool.com/bassforge/classroom/730d89ef?md=fc03267e11f046a690331a6607c93870) | Framing only, media pending | Engle identifies the 2022 version as an earlier personal-development course. Recording pending. |
+| [Vibrational Unity](https://www.skool.com/bassforge/classroom/730d89ef?md=514bc2aaf00848c0ac86571b17219d94) | Video pending | 24:54 recording. |
+| [Spirituality Decoded](https://www.skool.com/bassforge/classroom/730d89ef?md=7a1b44e7a24949518f89e2f9f19a347b) | Video pending | 12:13 recording. |
+| [Neuroalchemy: Purifying the Mind](https://www.skool.com/bassforge/classroom/730d89ef?md=e10fcabe53d142c9a5c2fac826813419) | Video pending | 10:27 recording. |
+| [Introduction](https://www.skool.com/bassforge/classroom/730d89ef?md=72cd9a73ca9a4306a187ca8bedf878b1) | Video pending | 3:42 recording in Inner Alchemy. |
+| [Character Design](https://www.skool.com/bassforge/classroom/730d89ef?md=d8559d6f4bb344a7bae5b84de3582514) | Framing only, media pending | 27:15 recording and a linked worksheet. Worksheet contents not reviewed. |
+| [Intro](https://www.skool.com/bassforge/classroom/730d89ef?md=70a3be7258064c81895845b1dfe4c29a) | Video pending | 3:27 recording in Harmonic Alchemy. |
+| [Transmuting Belief](https://www.skool.com/bassforge/classroom/730d89ef?md=62f4e70e0afd4d09a37aaac424adf6ff) | Video pending | 4:01 recording. |
+| [Resolution of Intent](https://www.skool.com/bassforge/classroom/730d89ef?md=15c03c28a11449e6ab44c4a747271219) | Video pending | 2:55 recording. |
+| [Physical Harmony](https://www.skool.com/bassforge/classroom/730d89ef?md=0287550fab2544e2bd87019b04e12578) | Video pending | 2:25 recording. |
+| [Expression](https://www.skool.com/bassforge/classroom/730d89ef?md=db6f71849594412cac4008fbb615a461) | Video pending | 2:52 recording. |
+
+### Unfiltered Egypt (8)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Walkthrough: Serapeum](https://www.skool.com/bassforge/classroom/7401f851?md=1612c8a5c6c5442693569af6c9fb2be8) | Video pending | 30:11 recording. Identify corridor and box before attributing a functional claim. |
+| [Walkthrough: Dendera](https://www.skool.com/bassforge/classroom/7401f851?md=d2626b0eccda4966a8fddebd65744dd2) | Framing only, media pending | 40:59 recording. Engle identifies the Hathor temple in the page note. The external recording had no accessible transcript in this review. |
+| [Walkthrough: Osireion](https://www.skool.com/bassforge/classroom/7401f851?md=8480fb6a888d47329d8c136551d66f73) | Framing only, media pending | 32:04 recording. The page describes the structure as a component rather than a standalone temple. |
+| [Walkthrough: Abydos](https://www.skool.com/bassforge/classroom/7401f851?md=d5166ff386bc45ad990de75afc257f83) | Framing only, media pending | 30:41 recording. Page proposes at least four architectural layers. Check building and phase before using this figure. |
+| [Walkthrough: Esna](https://www.skool.com/bassforge/classroom/7401f851?md=f30fdee1aa004ea383b761066f87e886) | Video pending | 42:48 recording. A potential lead for the ceiling, inscriptions and changing sightlines. |
+| [Walkthrough: Edfu](https://www.skool.com/bassforge/classroom/7401f851?md=1d06321657c449c7bd64659e41da9af1) | Video pending | 40:09 recording. A potential lead for the repository’s next receiver prototype. |
+| [Walkthrough: Philae](https://www.skool.com/bassforge/classroom/7401f851?md=4d8042ab595c432dbc278a27fd2608dc) | Framing only, media pending | 28:21 recording. The page describes the serial project and gaps, not specific walkthrough findings. |
+| [Resources](https://www.skool.com/bassforge/classroom/7401f851?md=4de4e8bc53be4f11874e84bb3701b3ed) | Text reviewed | Points to the Egypt Exploration Society’s 1925 and Dumbarton Oaks’ 1920 Abydos photo sets. Individual photographs not yet reviewed. |
+
+### Geomatrix: The Sacred Geometry of Space and Time (2)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Introduction](https://www.skool.com/bassforge/classroom/30266d3c?md=6f6bdf4600474b259780e09cb7a34002) | Text reviewed | Frames geometry as a language of order, proportion and pattern across scales. |
+| [Lesson 1 - History, Tools, and Application](https://www.skool.com/bassforge/classroom/30266d3c?md=c5c8c5cc4ec34936a63eefb76287d684) | Text sampled | Inline transcript sampled. Compass and straightedge constructions make radius, symmetry and accumulation of error observable. |
+
+### Hidden History: Esoteric Symbolism (2)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [1) Understanding Symbolism](https://www.skool.com/bassforge/classroom/cd22ca75?md=48686e436a0d489ba62b5e627bec7812) | Text reviewed | Differentiates a directive sign from a polyvalent symbol, and public recognition from initiated reading. |
+| [2) Historical Context and Evolution](https://www.skool.com/bassforge/classroom/cd22ca75?md=83072ea8fc26460aa383a921acbae926) | Text sampled | Samples Egyptian, Mesopotamian, Indian, Gnostic and Hermetic examples. Match function and context before proposing transmission. |
+
+### Temple Science (4)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Post-War Amnesia](https://www.skool.com/bassforge/classroom/4bba25f8?md=6dde97a982fd4fa191bd555d470af3ef) | Text reviewed | Architecture as a selective environment, ritual timing and the difference between access to information and direct experience. |
+| [Machines of Perception](https://www.skool.com/bassforge/classroom/4bba25f8?md=a767d9cf2e61483990c4416014da2172) | Text reviewed | Proposes coupled body and architecture, with light marking an event and sound contributing to participant state. |
+| [Architecture of Awakening](https://www.skool.com/bassforge/classroom/4bba25f8?md=ecc04769dd214ff5a2cf1b905ec57747) | Text reviewed | Containment, reduced interruption and attention are foregrounded as conditions for initiation. |
+| [The Internal Technology](https://www.skool.com/bassforge/classroom/4bba25f8?md=169cce01572147628564b56e859e6692) | Text reviewed | Separates reception and driving, using selective reinforcement and filtered sensory conditions as proposed components. |
+
+### Feature Friday Documentary Library (11)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [Megaliths, Forgotten World - The Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=6cb09df308e949ae83141e7a11a1b9bc) | Framing only, media pending | Engle’s introduction highlights British megalithic geometry. Documentary pending. |
+| [BAM - Builders of the Ancient Mysteries](https://www.skool.com/bassforge/classroom/c4e7bb60?md=38c39313ab584651b91999df32e9c63e) | Framing only, media pending | Introduction favours tests and offers a proposed geographic alignment as a lead, not an established result. |
+| [Magical Egypt: Biology of Consciousness](https://www.skool.com/bassforge/classroom/c4e7bb60?md=68390b3d246f4793840dc408e7ce4887) | Framing only, media pending | Engle credits this material with shaping his reading of Egyptian art and inner development. Recording pending. |
+| [The Emerald Tablets of Thoth the Atlantean](https://www.skool.com/bassforge/classroom/c4e7bb60?md=e4b32e62f7df488392d529249fbe4cdd) | Framing only, media pending | Modern animated reception, not the Hermetic Emerald Tablet or a pharaonic source. |
+| [Ruins of Old Earth](https://www.skool.com/bassforge/classroom/c4e7bb60?md=e8c68b032164428f896c38bff72facdb) | Framing only, media pending | Introduction describes an image-based satellite survey. Image anomalies require ground verification. |
+| [Unraveling Nazca](https://www.skool.com/bassforge/classroom/c4e7bb60?md=6786d0c879264aefae37dccab5951288) | Framing only, media pending | Introduction contrasts possible mapping functions and the challenge of explaining different figures. |
+| [Ancient Mines of Earth](https://www.skool.com/bassforge/classroom/c4e7bb60?md=a46d1c5e3dc64471a5cf1d8244d55dcf) | Framing only, media pending | Engle explicitly separates useful photographs from some of the presenter’s speculative conclusions. |
+| [The Prosperity Machine](https://www.skool.com/bassforge/classroom/c4e7bb60?md=7184e921e16f45489bf3dd290181bf0a) | Framing only, media pending | Introduces a pyramid and water reconstruction lead. No result verified from the recording. |
+| [Three Fingered Mummies of Peru](https://www.skool.com/bassforge/classroom/c4e7bb60?md=f037ad334e444e019e687104fdc5e67e) | Framing only, media pending | Engle’s introductory endorsement is not provenance or an authenticity determination. No application to the chamber guide. |
+| [The Sacred Geometry Movie](https://www.skool.com/bassforge/classroom/c4e7bb60?md=234eeac00df2482f8487845933f3f49b) | Framing only, media pending | Engle identifies Jordan and Spirit Science as a modern pedagogical influence. |
+| [Cymatic History](https://www.skool.com/bassforge/classroom/c4e7bb60?md=cb55876e0c7c4425b8173597ec3452d2) | Framing only, media pending | Documentary lead for later comparison with the Secrets of Sound methods. |
+
+### Streams: The Forge Archive (19)
+
+| Lesson | Coverage | Finding or next check |
+|---|---|---|
+| [\[8-15-24\] Conscious Expansion, Code of Coherence](https://www.skool.com/bassforge/classroom/21f02276?md=c21f0cfa7419431e93bfbee47763a983) | Index only | Recording not reviewed. |
+| [\[8-25-24\] Ancient Civilizations Conference](https://www.skool.com/bassforge/classroom/21f02276?md=8233e3d2c9224e388073868e079fcc45) | Index only | Recording not reviewed. |
+| [\[9-01-24\] Esoteric Symbolism](https://www.skool.com/bassforge/classroom/21f02276?md=5af264006bcc4ddc8e1d577756515da8) | Index only | Recording not reviewed. |
+| [\[9-15-24\] Christian Sumerian Connection](https://www.skool.com/bassforge/classroom/21f02276?md=398b5eac3cfd44cfb8b8eedde190366a) | Index only | Recording not reviewed. |
+| [\[9-29-24\] Mental Monastery & Gateway Process](https://www.skool.com/bassforge/classroom/21f02276?md=5a6e186516f345fa95057a0d1023f92f) | Index only | Recording not reviewed. |
+| [\[10-14-24\] Esoteric Toolkit](https://www.skool.com/bassforge/classroom/21f02276?md=9c06858473d846cb82c9a42b99eb2fb5) | Index only | Recording not reviewed. |
+| [\[10-21-24\] Sacred Geometry & Periodic Wave](https://www.skool.com/bassforge/classroom/21f02276?md=bc292a67c4954133a08971a165c6aedf) | Index only | Recording not reviewed. |
+| [\[10-28-24\] Cymatics Overview & Deep Dive](https://www.skool.com/bassforge/classroom/21f02276?md=de79d12fb46240cf85a265bd9d560b04) | Index only | Recording not reviewed. |
+| [\[11-11-24\] Plasma Aliens, Vibration, Dale Pond](https://www.skool.com/bassforge/classroom/21f02276?md=99fdf846f0dd491ba3bbeef57528d976) | Index only | Recording not reviewed. |
+| [\[11-17-24\] Ancient Rabbit Hole of Doom](https://www.skool.com/bassforge/classroom/21f02276?md=4bd2a0ef8c724074858deb48206a13c2) | Index only | Recording not reviewed. |
+| [\[12-02-24\] Antiquitex & Global Mission](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1) | Index only | Recording not reviewed. |
+| [\[12-08-24\] Decoding Alchemy: The Keys](https://www.skool.com/bassforge/classroom/21f02276?md=a28ea69d0c1b4e17bc5fe62f26b8693a) | Index only | Recording not reviewed. |
+| [\[01-05-25\] Hermetic Philosophy Intro](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be) | Index only | Recording not reviewed. |
+| [\[01-19-25\] Solfeggio Secrets](https://www.skool.com/bassforge/classroom/21f02276?md=3fa8a3078b624cf1bce2f19a2d52ef6d) | Index only | Recording not reviewed. |
+| [\[02-16-25\] Egypt & Serapeum](https://www.skool.com/bassforge/classroom/21f02276?md=e6b170946bea45049c1b657a52872437) | Index only | The corresponding Serapeum page points to this event. Confirm recording identity before counting it twice. |
+| [\[07-28-25\] Secrets of Breathwork](https://www.skool.com/bassforge/classroom/21f02276?md=a80191557db04b488b068c513cc8a8f8) | Index only | Recording not reviewed. |
+| [\[07-14-25\] Esoteric Q&A](https://www.skool.com/bassforge/classroom/21f02276?md=e9a35b23a4e34fb99e6e823957b1c1b9) | Index only | Recording not reviewed. |
+| [\[04-05-26\] Great Reset Ideaology](https://www.skool.com/bassforge/classroom/21f02276?md=466327506fa14bd4850dc14ef31ce7e0) | Index only | Recording not reviewed. |
+| [\[04-19-26\] Strategic Collapse Theory](https://www.skool.com/bassforge/classroom/21f02276?md=e8745524985648d38bb4c2401cef641f) | Index only | Recording not reviewed. |
+
+## Next review pass
+
+1. Check collapsed sections in Geomatrix, Esoteric Symbolism and Feature Friday against the ledger. Add missing lesson addresses before changing the course counts.
+2. Prioritize Dendera, Edfu, Abydos, Osireion and Saqqara recordings, plus the Cymatics overview. Use available captions, instructor notes or timecoded review. Dendera’s linked player did not provide a usable transcript on this pass.
+3. Identify the actual image, room or object for each new claim. Keep a locator and validate only that claim against an independent source. Treat a stream and an embedded copy of that stream as one source.
+4. Return to sampled texts and other recordings. Upgrade coverage only after reading or inspecting the rest. Log unreviewed locked material as unavailable until legitimately accessible.
