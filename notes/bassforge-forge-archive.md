@@ -74,6 +74,48 @@ Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroo
 
 49:56; sampled at 9:10, 15:05, 22:40, 28:20, 36:50 and 43:50. Engle combines nested circles and proportional overlays with a Hermetic reading of Genesis and comparisons to anatomy and alchemical illustrations. A later computational aid is used for generating interpretive alternatives. Keep image construction, what a historical text says, and modern symbolic readings in separate fields. Generate counterreadings without giving any one reading automatic authority.
 
+## [01-05-25] Hermetic Philosophy Intro
+
+Recording sampled · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be)
+
+59:19; sampled at 2:40, 9:50, 18:20, 28:40, 39:50, 47:50 and 55:30. Engle links his Hermetic practice to pausing before reacting, explaining unfamiliar ideas with familiar comparisons, giving a goal a reason and removing steps that make it hard to carry out. He describes periodically revisiting his character design. Use the pause and check for friction without inviting the visitor to suppress emotion or presenting this as a summary of ancient Hermetica.
+
+## [01-19-25] Solfeggio Secrets
+
+Captions reviewed · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=3fa8a3078b624cf1bce2f19a2d52ef6d)
+
+21:55. Engle starts with wave ratios, then presents a nine-part Solfeggio diagram constructed from a number grid and digital roots. He interprets each slot as a dimension, connects the pattern to modern vortex arithmetic and discusses scale analogies and contemporary transmutation claims. House of Life can draw and sonify the diagram as a modern symbolic construction. Treat arithmetic as arithmetic, say how units or tuning were chosen, and do not infer physiological effects, ancient tuning, chemical conversion or a dimension-access mechanism from integer patterns. Visual-only details of the diagram were not independently checked.
+
+## [02-16-25] Egypt & Serapeum
+
+Recording reviewed · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=e6b170946bea45049c1b657a52872437)
+
+30:11. The embedded video is identical to the Serapeum walkthrough already reviewed in full captions and key frames. This archive page adds no other lesson material and was checked off. Count the video once as evidence. See [Unfiltered Egypt notes](bassforge-unfiltered-egypt.md).
+
+## [07-28-25] Secrets of Breathwork
+
+Index only · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=a80191557db04b488b068c513cc8a8f8)
+
+The lesson navigation timed out during the archive pass. Recording not reviewed.
+
+## [07-14-25] Esoteric Q&A
+
+Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=e9a35b23a4e34fb99e6e823957b1c1b9)
+
+44:16. The classroom player opened. Caption and visual review still pending.
+
+## [04-05-26] Great Reset Ideaology
+
+Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=466327506fa14bd4850dc14ef31ce7e0)
+
+44:42. The classroom player opened. Caption and visual review still pending.
+
+## [04-19-26] Strategic Collapse Theory
+
+Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=e8745524985648d38bb4c2401cef641f)
+
+29:06. The classroom player opened. Caption and visual review still pending.
+
 ## What to carry into the build
 
 Pair each explanation with a small action the participant can try. For light, sound and pattern comparisons, name the input, boundary conditions, geometry and component layers before showing an apparent match. When working with a photo or a drawing, fix the view and landmarks before comparing. Keep artifacts, physical measurements, participant reports and claims about hidden causes independently retrievable. Use a stream as a lead to the primary object or recording, not as independent confirmation of a related classroom claim.
