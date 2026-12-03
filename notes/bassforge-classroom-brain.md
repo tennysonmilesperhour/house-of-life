@@ -10,6 +10,8 @@ House of Life uses the BassForge classroom as a modern interpretive lens for bui
 4. **Offer two entry routes.** Practice-first visitors can start in a chamber and open the source afterward. Mechanism-first visitors can start in the Lab or comparison, inspect the witness and then try the arrangement. Keep both connected to the same sources without shoehorning learners into an identical sequence or making either route contingent on assent. [Classroom reading order](https://www.skool.com/bassforge/classroom/276b12a8?md=90be92b0262c437bbd1b44b272c145cb)
 5. **Do not let the guide claim authority over the experience.** Preserve an unedited first report, then the participant’s own reading, then a later check. An opt-in interpretation and a null result are valid. A first-person account is evidence of what was reported and is not proof of an ancient technology or an external agent.
 
+The [Forge Archive field notes](bassforge-forge-archive.md) connect the course to demonstrations and later discussion. Use their timestamps to recover the reasoning, and follow the ledger’s distinction between full captions and excerpts before citing them.
+
 ## Primary model from Temple Science
 
 | Lesson | Engle’s model in the classroom | House of Life decision |
