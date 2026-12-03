@@ -7,10 +7,11 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 | Text reviewed | 44 | Main written page read. Linked materials are independent work. |
 | Text sampled | 0 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
 | Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
-| Recording reviewed | 14 | Full caption sequence and key visual moments reviewed. |
-| Captions reviewed | 12 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
-| Recording sampled | 9 | Selected caption excerpts were reviewed. This is not full coverage. |
-| Index only | 16 | Indexed from an open course sidebar. No content review. |
+| Recording reviewed | 15 | Full caption sequence and key visual moments reviewed. |
+| Captions reviewed | 13 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
+| Recording sampled | 10 | Selected caption excerpts were reviewed. This is not full coverage. |
+| Video pending | 3 | Player identified, recording not yet reviewed. |
+| Index only | 10 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
 
@@ -190,13 +191,13 @@ Source links point to the classroom and may require membership. Only original no
 | [\[11-17-24\] Ancient Rabbit Hole of Doom](https://www.skool.com/bassforge/classroom/21f02276?md=4bd2a0ef8c724074858deb48206a13c2) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
 | [\[12-02-24\] Antiquitex & Global Mission](https://www.skool.com/bassforge/classroom/21f02276?md=eb83a2406719430da7ff85a6c38a1fb1) | Framing only, media pending | [Page and media status](bassforge-forge-archive.md). |
 | [\[12-08-24\] Decoding Alchemy: The Keys](https://www.skool.com/bassforge/classroom/21f02276?md=a28ea69d0c1b4e17bc5fe62f26b8693a) | Recording sampled | [Timestamped sample](bassforge-forge-archive.md). |
-| [\[01-05-25\] Hermetic Philosophy Intro](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be) | Index only | Recording not reviewed. |
-| [\[01-19-25\] Solfeggio Secrets](https://www.skool.com/bassforge/classroom/21f02276?md=3fa8a3078b624cf1bce2f19a2d52ef6d) | Index only | Recording not reviewed. |
-| [\[02-16-25\] Egypt & Serapeum](https://www.skool.com/bassforge/classroom/21f02276?md=e6b170946bea45049c1b657a52872437) | Index only | The corresponding Serapeum page points to this event. Confirm recording identity before counting it twice. |
-| [\[07-28-25\] Secrets of Breathwork](https://www.skool.com/bassforge/classroom/21f02276?md=a80191557db04b488b068c513cc8a8f8) | Index only | Recording not reviewed. |
-| [\[07-14-25\] Esoteric Q&A](https://www.skool.com/bassforge/classroom/21f02276?md=e9a35b23a4e34fb99e6e823957b1c1b9) | Index only | Recording not reviewed. |
-| [\[04-05-26\] Great Reset Ideaology](https://www.skool.com/bassforge/classroom/21f02276?md=466327506fa14bd4850dc14ef31ce7e0) | Index only | Recording not reviewed. |
-| [\[04-19-26\] Strategic Collapse Theory](https://www.skool.com/bassforge/classroom/21f02276?md=e8745524985648d38bb4c2401cef641f) | Index only | Recording not reviewed. |
+| [\[01-05-25\] Hermetic Philosophy Intro](https://www.skool.com/bassforge/classroom/21f02276?md=0476a2940ca64114a386c41c8ff4e9be) | Recording sampled | [Archive notes](bassforge-forge-archive.md). |
+| [\[01-19-25\] Solfeggio Secrets](https://www.skool.com/bassforge/classroom/21f02276?md=3fa8a3078b624cf1bce2f19a2d52ef6d) | Captions reviewed | [Archive notes](bassforge-forge-archive.md). |
+| [\[02-16-25\] Egypt & Serapeum](https://www.skool.com/bassforge/classroom/21f02276?md=e6b170946bea45049c1b657a52872437) | Recording reviewed | Exact replay of the already reviewed Serapeum video; not independent evidence. [Archive notes](bassforge-forge-archive.md). |
+| [\[07-28-25\] Secrets of Breathwork](https://www.skool.com/bassforge/classroom/21f02276?md=a80191557db04b488b068c513cc8a8f8) | Index only | [Archive notes](bassforge-forge-archive.md). |
+| [\[07-14-25\] Esoteric Q&A](https://www.skool.com/bassforge/classroom/21f02276?md=e9a35b23a4e34fb99e6e823957b1c1b9) | Video pending | [Archive notes](bassforge-forge-archive.md). |
+| [\[04-05-26\] Great Reset Ideaology](https://www.skool.com/bassforge/classroom/21f02276?md=466327506fa14bd4850dc14ef31ce7e0) | Video pending | [Archive notes](bassforge-forge-archive.md). |
+| [\[04-19-26\] Strategic Collapse Theory](https://www.skool.com/bassforge/classroom/21f02276?md=e8745524985648d38bb4c2401cef641f) | Video pending | [Archive notes](bassforge-forge-archive.md). |
 
 ## Next review pass
 
