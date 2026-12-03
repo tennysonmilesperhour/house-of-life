@@ -42,6 +42,8 @@ This is a **House of Life adaptation**, not a course exercise.
 
 **Abydos and Osireion** — Track date, structure, architectural layer and location before comparing the temple complex with the Osireion. Engle’s written descriptions flag possible layers and a component relationship. Neither the proposed count nor functional coupling is verified here. Pair the walkthroughs with the [Egypt Exploration Society Abydos photography](https://www.flickr.com/photos/egyptexplorationsociety/albums/72157711173809043/) and the [Dumbarton Oaks photo gallery](https://www.doaks.org/resources/online-exhibits/before-byzantium/abydos-gallery). [Walkthrough: Abydos](https://www.skool.com/bassforge/classroom/7401f851?md=d5166ff386bc45ad990de75afc257f83) · [Walkthrough: Osireion](https://www.skool.com/bassforge/classroom/7401f851?md=8480fb6a888d47329d8c136551d66f73)
 
+**Unfiltered Egypt source comparisons.** The [six timecoded walkthrough notes](bassforge-unfiltered-egypt.md) add Dendera's aperture and sound observations, Abydos' chapel routes, the Osireion's material and circuit analogy, Serapeum containers, Esna's floral forms and Philae's succession reading. Use them as contrasting candidates, with each site’s original material and reconstruction history kept separate.
+
 ## Supporting lenses
 
 ### Sound and geometry
