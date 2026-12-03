@@ -2,7 +2,7 @@
 
 These field notes distinguish full caption review, timestamped samples and descriptions. They are original notes for House of Life. The [coverage ledger](bassforge-classroom-coverage.md) also lists all items whose recording has not been inspected. No private member contributions, transcripts or player links are reproduced.
 
-**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its announcement link but no playable video in this inspection. Transcript export returned no transcript for five representative recordings: the Aug. 15, 2024, Apr. 19, 2026, Sep. 1, 2024, Sep. 15, 2024, and Sep. 29, 2024 lessons. For the Jan. 5, 2025 lesson, the exporter returned a local transcript-file path but not its text; browser security blocked opening that local file, so no transcript content was reviewed. This audit confirms page and player metadata, not the spoken content or visuals. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
+**Access audit, December 3, 2026.** All 19 lesson pages in *Streams: The Forge Archive* were reopened. Eighteen pages exposed an embedded video preview; the Esoteric Toolkit page exposed its announcement link but no playable video in this inspection. Transcript export was checked for all 18 embedded recordings. Sixteen returned “no transcript available,” one (Dec. 2, 2024) timed out while waiting for captions, and one (Jan. 5, 2025) returned only a local transcript-file path. Browser security blocked opening that local file, so its text was not reviewed. The Oct. 14, 2024 lesson page showed no playable recording. This audit confirms page and player metadata, not the spoken content or visuals. Existing coverage labels below remain in force; sampled and pending recordings are not treated as completed.
 
 ## [8-15-24] Conscious Expansion, Code of Coherence
 
@@ -98,7 +98,7 @@ Recording reviewed · [Classroom lesson](https://www.skool.com/bassforge/classro
 
 Index only · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=a80191557db04b488b068c513cc8a8f8)
 
-59:23. The lesson page and embedded player were confirmed on December 3, 2026. Recording content and visuals remain unreviewed; no transcript was available in the page text.
+59:23. The lesson page and embedded player were confirmed on December 3, 2026. Recording content and visuals remain unreviewed; transcript export returned no transcript.
 
 ## [07-14-25] Esoteric Q&A
 
@@ -126,16 +126,16 @@ Pair each explanation with a small action the participant can try. For light, so
 
 Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=e9a35b23a4e34fb99e6e823957b1c1b9)
 
-44:16. The embedded player was confirmed on December 3, 2026. The recording and its visuals have not been reviewed. The title alone does not establish which topics or questions were covered.
+44:16. The embedded player was confirmed on December 3, 2026. The recording and its visuals have not been reviewed. Transcript export returned no transcript. The title alone does not establish which topics or questions were covered.
 
 ## [04-05-26] Great Reset Ideaology
 
 Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=466327506fa14bd4850dc14ef31ce7e0)
 
-44:42. The embedded player was confirmed on December 3, 2026. The recording and its visuals have not been reviewed. The title is retained as the classroom labels it.
+44:42. The embedded player was confirmed on December 3, 2026. The recording and its visuals have not been reviewed. The title is retained as the classroom labels it. Transcript export returned no transcript.
 
 ## [04-19-26] Strategic Collapse Theory
 
 Video pending · [Classroom lesson](https://www.skool.com/bassforge/classroom/21f02276?md=e8745524985648d38bb4c2401cef641f)
 
-29:06. The embedded player and Tyler Engle’s linked announcement were confirmed on December 3, 2026. The announcement says the second part of the Great Reset lesson would be prerecorded with custom graphics. The lecture’s argument has not been reviewed; the announcement is not a substitute for it.
+29:06. The embedded player and Tyler Engle’s linked announcement were confirmed on December 3, 2026. The announcement says the second part of the Great Reset lesson would be prerecorded with custom graphics. The lecture’s argument has not been reviewed; the announcement is not a substitute for it. Transcript export returned no transcript.
