@@ -4,12 +4,12 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 
 | Status | Items | What it means |
 |---|---:|---|
-| Text reviewed | 32 | Main written page read. Linked materials are independent work. |
-| Text sampled | 2 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
-| Framing only, media pending | 14 | The written description or introduction was reviewed, not the embedded media. |
-| Recording reviewed | 7 | Full caption sequence and key visual moments reviewed. |
+| Text reviewed | 33 | Main written page read. Linked materials are independent work. |
+| Text sampled | 1 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
+| Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
+| Recording reviewed | 14 | Full caption sequence and key visual moments reviewed. |
 | Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
-| Index only | 44 | Indexed from an open course sidebar. No content review. |
+| Index only | 38 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
 
@@ -49,7 +49,7 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Cymatics Overview & Introduction](https://www.skool.com/bassforge/classroom/7255ab24?md=7a40a3c0df9d4729bb672e8ce19ea27e) | Framing only, media pending | Page introduces Chladni, Jenny and Reid and contrasts dry, liquid and digital methods. Recording pending. |
+| [Cymatics Overview & Introduction](https://www.skool.com/bassforge/classroom/7255ab24?md=7a40a3c0df9d4729bb672e8ce19ea27e) | Recording reviewed | Changing one driver setting and changing one boundary are separate experiments. Report agreement and blind mismatches, not just a compelling example. [Workshop review](bassforge-sound-and-geometry.md). |
 
 ### Hidden History: Megaliths (4)
 
@@ -114,13 +114,13 @@ Source links point to the classroom and may require membership. Only original no
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
 | [Introduction](https://www.skool.com/bassforge/classroom/30266d3c?md=6f6bdf4600474b259780e09cb7a34002) | Text reviewed | Frames geometry as a language of order, proportion and pattern across scales. |
-| [Lesson 1 - History, Tools, and Application](https://www.skool.com/bassforge/classroom/30266d3c?md=c5c8c5cc4ec34936a63eefb76287d684) | Text sampled | Inline transcript sampled. Compass and straightedge constructions make radius, symmetry and accumulation of error observable. |
-| [The Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=359f97c9610a4dc2bc56dec0a0bf1e7f) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [Harmonics of the Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=475579bcc54a471bb393b9c8b9e86a95) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [The Vesica](https://www.skool.com/bassforge/classroom/30266d3c?md=f46414d35637446991fb23489eadb666) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [The Flower of Life](https://www.skool.com/bassforge/classroom/30266d3c?md=0749d96378fb4449a75d38b93c379f45) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [The Hexagram Codes](https://www.skool.com/bassforge/classroom/30266d3c?md=bb3ad6ae522a4a30b1cb264d50af73c0) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
-| [Metatron's Cube](https://www.skool.com/bassforge/classroom/30266d3c?md=7f12c782fe714515ac9fd708d502095b) | Index only | Lesson found inside an expanded classroom folder. Content not yet reviewed. |
+| [Lesson 1 - History, Tools, and Application](https://www.skool.com/bassforge/classroom/30266d3c?md=c5c8c5cc4ec34936a63eefb76287d684) | Text reviewed | Qualify apparent matches by fixing a projection, choosing points in advance, measuring tolerance and showing what the overlay misses. [Workshop review](bassforge-sound-and-geometry.md). |
+| [The Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=359f97c9610a4dc2bc56dec0a0bf1e7f) | Recording reviewed | Give mapless visitors one reliable reference point before introducing directions. [Workshop review](bassforge-sound-and-geometry.md). |
+| [Harmonics of the Circle](https://www.skool.com/bassforge/classroom/30266d3c?md=475579bcc54a471bb393b9c8b9e86a95) | Recording reviewed | Draw or measure a reference interval once and reuse it. Show the original and reworked result side by side when a circle drifts. [Workshop review](bassforge-sound-and-geometry.md). |
+| [The Vesica](https://www.skool.com/bassforge/classroom/30266d3c?md=f46414d35637446991fb23489eadb666) | Recording reviewed | Ask the visitor to mark both centers and their intersections, then switch viewpoint. Distinguish an overlap you can draw from an alignment you must measure. [Workshop review](bassforge-sound-and-geometry.md). |
+| [The Flower of Life](https://www.skool.com/bassforge/classroom/30266d3c?md=0749d96378fb4449a75d38b93c379f45) | Recording reviewed | Preserve the first sketch and the corrected sketch. The error is evidence of which reference drifted. Explain what an added ring changes rather than piling on detail. [Workshop review](bassforge-sound-and-geometry.md). |
+| [The Hexagram Codes](https://www.skool.com/bassforge/classroom/30266d3c?md=bb3ad6ae522a4a30b1cb264d50af73c0) | Recording reviewed | Let a learner verify the hexagon and alternating vertices first. Treat projection, ratios, symbolic interpretation and historic use as four separate questions. [Workshop review](bassforge-sound-and-geometry.md). |
+| [Metatron's Cube](https://www.skool.com/bassforge/classroom/30266d3c?md=7f12c782fe714515ac9fd708d502095b) | Recording reviewed | Use a layer switch or a physical drawing sequence so the visitor sees how to go from selected points to a projection, not a pile of unexplained lines. [Workshop review](bassforge-sound-and-geometry.md). |
 
 ### Hidden History: Esoteric Symbolism (12)
 
