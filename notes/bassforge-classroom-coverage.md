@@ -6,9 +6,9 @@ Snapshot of the [BassForge classroom](https://www.skool.com/bassforge/classroom)
 |---|---:|---|
 | Text reviewed | 44 | Main written page read. Linked materials are independent work. |
 | Text sampled | 0 | Part of lesson text or an inline transcript was read. No claim of full coverage. |
-| Framing only, media pending | 13 | The written description or introduction was reviewed, not the embedded media. |
+| Framing only, media pending | 11 | The written description or introduction was reviewed, not the embedded media. |
 | Recording reviewed | 14 | Full caption sequence and key visual moments reviewed. |
-| Video pending | 9 | Media page and runtime observed. No claim drawn from the recording. |
+| Captions reviewed | 11 | Full spoken content reviewed. Visual details or linked materials were not fully verified. |
 | Index only | 28 | Indexed from an open course sidebar. No content review. |
 
 Source links point to the classroom and may require membership. Only original note summaries are included. No course copies, recording mirrors, unlisted player URLs or community member data are included.
@@ -84,17 +84,17 @@ Source links point to the classroom and may require membership. Only original no
 
 | Lesson | Coverage | Finding or next check |
 |---|---|---|
-| [Introduction & Course Flow](https://www.skool.com/bassforge/classroom/730d89ef?md=fc03267e11f046a690331a6607c93870) | Framing only, media pending | Engle identifies the 2022 version as an earlier personal-development course. Recording pending. |
-| [Vibrational Unity](https://www.skool.com/bassforge/classroom/730d89ef?md=514bc2aaf00848c0ac86571b17219d94) | Video pending | 24:54 recording. |
-| [Spirituality Decoded](https://www.skool.com/bassforge/classroom/730d89ef?md=7a1b44e7a24949518f89e2f9f19a347b) | Video pending | 12:13 recording. |
-| [Neuroalchemy: Purifying the Mind](https://www.skool.com/bassforge/classroom/730d89ef?md=e10fcabe53d142c9a5c2fac826813419) | Video pending | 10:27 recording. |
-| [Introduction](https://www.skool.com/bassforge/classroom/730d89ef?md=72cd9a73ca9a4306a187ca8bedf878b1) | Video pending | 3:42 recording in Inner Alchemy. |
-| [Character Design](https://www.skool.com/bassforge/classroom/730d89ef?md=d8559d6f4bb344a7bae5b84de3582514) | Framing only, media pending | 27:15 recording and a linked worksheet. Worksheet contents not reviewed. |
-| [Intro](https://www.skool.com/bassforge/classroom/730d89ef?md=70a3be7258064c81895845b1dfe4c29a) | Video pending | 3:27 recording in Harmonic Alchemy. |
-| [Transmuting Belief](https://www.skool.com/bassforge/classroom/730d89ef?md=62f4e70e0afd4d09a37aaac424adf6ff) | Video pending | 4:01 recording. |
-| [Resolution of Intent](https://www.skool.com/bassforge/classroom/730d89ef?md=15c03c28a11449e6ab44c4a747271219) | Video pending | 2:55 recording. |
-| [Physical Harmony](https://www.skool.com/bassforge/classroom/730d89ef?md=0287550fab2544e2bd87019b04e12578) | Video pending | 2:25 recording. |
-| [Expression](https://www.skool.com/bassforge/classroom/730d89ef?md=db6f71849594412cac4008fbb615a461) | Video pending | 2:52 recording. |
+| [Introduction & Course Flow](https://www.skool.com/bassforge/classroom/730d89ef?md=fc03267e11f046a690331a6607c93870) | Captions reviewed | 7:23 · Engle presents his own creative and engineering practice as a testimonial. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Vibrational Unity](https://www.skool.com/bassforge/classroom/730d89ef?md=514bc2aaf00848c0ac86571b17219d94) | Captions reviewed | 24:49 · The first lessons distinguish oscillation, frequency, amplitude, resonance, harmonic content, damping and interference. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Spirituality Decoded](https://www.skool.com/bassforge/classroom/730d89ef?md=7a1b44e7a24949518f89e2f9f19a347b) | Captions reviewed | 12:01 · Engle frames spirituality as inquiry that a learner can test and religion as adherence, a distinction specific to his presentation. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Neuroalchemy: Purifying the Mind](https://www.skool.com/bassforge/classroom/730d89ef?md=e10fcabe53d142c9a5c2fac826813419) | Captions reviewed | 10:21 · The performer’s pre-task routine is a model for noticing and changing readiness. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Introduction](https://www.skool.com/bassforge/classroom/730d89ef?md=72cd9a73ca9a4306a187ca8bedf878b1) | Captions reviewed | 3:42 · A road-and-rhythm analogy connects a destination, role model, plan and likely ups and downs. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Character Design](https://www.skool.com/bassforge/classroom/730d89ef?md=d8559d6f4bb344a7bae5b84de3582514) | Captions reviewed | 27:15 · After settling attention, the video reframes the past as developmental material and invites a revisable account of present and future behavior. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Intro](https://www.skool.com/bassforge/classroom/730d89ef?md=70a3be7258064c81895845b1dfe4c29a) | Captions reviewed | 3:27 · This section moves from identity and chosen goals through belief, perception and surroundings to speech, behavior, expression and documentation. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Transmuting Belief](https://www.skool.com/bassforge/classroom/730d89ef?md=62f4e70e0afd4d09a37aaac424adf6ff) | Captions reviewed | 4:01 · Ask why repeatedly until a concrete friction point emerges, select a reframe and try an action. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Resolution of Intent](https://www.skool.com/bassforge/classroom/730d89ef?md=15c03c28a11449e6ab44c4a747271219) | Captions reviewed | 2:55 · State the intended outcome, timing and reason. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Physical Harmony](https://www.skool.com/bassforge/classroom/730d89ef?md=0287550fab2544e2bd87019b04e12578) | Captions reviewed | 2:25 · Engle distinguishes reducing interference from making the intended action easy. [Expanded notes](bassforge-harmonic-alchemy.md). |
+| [Expression](https://www.skool.com/bassforge/classroom/730d89ef?md=db6f71849594412cac4008fbb615a461) | Captions reviewed | 2:52 · The participant chooses how to record progress and may keep it private. [Expanded notes](bassforge-harmonic-alchemy.md). |
 
 ### Unfiltered Egypt (8)
 
