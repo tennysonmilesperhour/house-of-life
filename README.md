@@ -1,5 +1,10 @@
 # House of Life
 
+## Practice areas
+
+- [Egyptian practice and research](library/receiver-lab.html) contains the temple installations, studio and ritual research.
+- [Wing Chun & Qigong](library/wing-chun-qigong.html) contains the PAC+ movement and recovery framework, an AI practice prompt and a session worksheet.
+
 **[Enter the Receiver Lab](http://127.0.0.1:18765/library/receiver-lab.html).** Work from Tyler Engle’s literal receiver hypothesis. Start with an intact light-selected address at Dendera and an addressed shrine at Mendes. Use the operator’s log to preserve the first report, interpretation, and later check separately. Edfu is the next prototype. This is a reconstruction track alongside the Keeper’s six workings. [Third Eye Drops interview](https://www.youtube.com/watch?v=LBlrOxqRzoc) · [Timestamped source trail](notes/third-eye-drops-sacred-machines.md) · [Lab source](library/receiver-lab.html)
 
 **[Begin the six workings with the Keeper](http://127.0.0.1:18765/?initiation=1).** Enter Kom Ombo with a petition, name the three offices at Nefertari’s gate, work by light and sound at Dendera, address Shu at Mendes, animate a figure from Nedjmet’s papyrus in imagination, then return to the listening wall with an act of your own. Each working takes you through the installation one instruction at a time. The Keeper responds to what you report and brings your chosen words into the next room. You can pause and return on another day.
