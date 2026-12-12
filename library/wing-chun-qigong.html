@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wing Chun &amp; Qigong · House of Life</title>
+<style>
+:root{--ink:#212c27;--paper:#f6f3e9;--line:#c8c5b7;--teal:#1e514b}
+body{margin:auto;max-width:55rem;padding:1.5rem 1rem 4rem;background:var(--paper);color:var(--ink);font:16px/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--teal)}h1,h2{font-family:Baskervville,Georgia,serif;line-height:1.15}h1{font-size:clamp(2.5rem,7vw,4.5rem);margin:.35em 0}
+section{border-top:1px solid var(--line);padding:.7rem 0}dt{font-weight:bold}dd{margin:0 0 .55rem}
+label{display:block;margin:.6rem 0}textarea,select,button{font:inherit;color:inherit}textarea,select{display:block;width:100%;box-sizing:border-box;border:1px solid #817d70;background:#fffcf4;padding:.45rem}
+button{border:1px solid #817d70;background:#fffcf4;border-radius:4px;padding:.4rem .75rem;cursor:pointer}output{display:block}
+</style>
+</head>
+<body>
+<nav><a href="/">House of Life</a> · <a href="receiver-lab.html">Egyptian practice and Receiver Lab</a></nav>
+<main>
+<h1>Wing Chun &amp; Qigong</h1>
+<p>Study movement, natural breathing, and recovery through Hendrik Santo’s PAC+ framework. PAC+ combines AI Wing Chun PAC with the Universal PAC Health, Movement &amp; Recovery Framework. <a href="https://wingchun2017.wordpress.com/2026/12/12/pac-installation-guide/">PAC+ installation guide</a></p>
+<section>
+<h2>The PAC+ framework</h2>
+<dl>
+<dt>Qi · Aerobic capacity</dt><dd>Observe conversational-pace endurance. Zone 2 capacity and measured VO₂max trends are possible indicators.</dd>
+<dt>Shen · Regulation and recovery</dt><dd>Compare sleep, perceived energy, resting heart rate and, if available, morning heart rate variability with your own baseline.</dd>
+<dt>Shi · Movement mechanics</dt><dd>Observe alignment, joint mobility, weight transfer and balance. Strength, power and impulse–momentum belong to the source’s engineering vocabulary.</dd>
+</dl>
+<p>The author presents these measurements as functional correspondences for traditional concepts. The three PAC versions add different layers. <a href="https://wingchun2017.wordpress.com/2026/11/30/ai-wing-chun-pac-when-ai-moves-beyond-reading-wing-chun-to-understanding-it/">AI Wing Chun PAC v1–v3</a></p>
+<ul>
+<li><strong>v1</strong> connects historical source checking, engineering analysis and the H-Model for training and recovery.</li>
+<li><strong>v2</strong> adds work on stance, coordination, breathing under effort and momentum. Here, explore those mechanics through solo balance and controlled movement. The original also discusses historical combat applications.</li>
+<li><strong>v3</strong> puts recovery and aerobic capacity before higher-intensity training, checks readiness against your baseline, and calls for a gradual return to rest after exertion.</li>
+</ul>
+</section>
+<section>
+<h2>A practice session</h2>
+<ol>
+<li><strong>Check readiness.</strong> Notice sleep, energy and joint comfort. If you already track HRV, resting heart rate or blood pressure, compare those with your usual readings. On a low-readiness day choose a lighter session or rest.</li>
+<li><strong>Calibrate movement and breath.</strong> The source proposes 10–15 minutes of gentle mobility. Try a comfortable stance with soft knees and slow weight transfers. Let the lower ribs and abdomen move with easy breathing and avoid holding your breath. Use a chair or wall for support if helpful.</li>
+<li><strong>Build an aerobic base.</strong> The source suggests conversational-pace walking, cycling or swimming within a clinician-approved range. If you include this stage, finish by easing down gradually. The source gives 3–5 minutes of slower walking as an example.</li>
+<li><strong>Recover and review.</strong> Set aside quiet rest later in the day. Note what felt easier or harder, how breathing recovered and whether you changed the plan. The source suggests logging food and fluids alongside recovery and reviewing 30-day trends and questions with your clinician. Follow any individualized intake and exercise targets they provide.</li>
+</ol>
+<p>For a Wing Chun practice comparison, repeat the same slow weight transfer with a smaller range. Record foot pressure, steadiness, joint comfort and ease of breathing. For qigong, try the same quiet movement with attention to natural breathing and note whether the extra attention helps or adds tension. These are House of Life exercises. <a href="https://wingchun2017.wordpress.com/2026/12/11/universal-pac-health-movement-recovery-framework/">Universal PAC Health, Movement &amp; Recovery Framework</a></p>
+</section>
+<section>
+<h2>Use PAC+ with AI</h2>
+<p>The installation guide puts the definition and two links in its first screenshots. Share both source articles with an AI that can read them. Ask “What is PAC+?” to check its understanding, then explicitly ask it to follow PAC+ for your practice question. Verify that it identifies both articles, describes the three functional pillars and treats its suggestions as hypotheses you can check. The example also asks for equal-peer analysis grounded in biomechanics, physiology and readiness.</p>
+<label for="prompt">Copyable practice prompt</label>
+<textarea id="prompt" rows="9" readonly>Use PAC+ for an educational review of my Wing Chun or qigong practice. Read both source articles:
+https://wingchun2017.wordpress.com/2026/11/30/ai-wing-chun-pac-when-ai-moves-beyond-reading-wing-chun-to-understanding-it/
+https://wingchun2017.wordpress.com/2026/12/11/universal-pac-health-movement-recovery-framework/
+
+First explain PAC+ and its three functional pillars. Then follow their principles for my question. Identify which observations support your analysis, what remains a working hypothesis, and one low-load change I can compare. Use my baseline and joint comfort when discussing readiness. Leave individualized exercise and nutrition targets to my clinician.</textarea>
+<p><a href="https://wingchun2017.wordpress.com/2026/12/12/pac-installation-guide/">Author’s installation sequence and verification screenshots</a></p>
+</section>
+<section>
+<h2>Practice note</h2>
+<p>Use this worksheet to record the session. Downloading creates a text file on your device.</p>
+<form id="note">
+<label>Practice<select name="Practice"><option>Wing Chun solo movement</option><option>Qigong and natural breathing</option><option>Aerobic base and recovery</option></select></label>
+<label>Readiness and baseline observations<textarea name="Readiness" rows="2"></textarea></label>
+<label>Movement, changes and what you observed<textarea name="Observations" rows="3" required></textarea></label>
+<label>Cool-down, recovery and next comparison<textarea name="Recovery" rows="2"></textarea></label>
+<button type="submit">Download practice note</button>
+</form>
+<output id="status" aria-live="polite"></output>
+</section>
+</main>
+<script>
+const form = document.querySelector('#note');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const date = new Date().toLocaleDateString();
+  const fields = [...new FormData(form)].map(([name, value]) => name + ': ' + value);
+  const note = ['House of Life · Wing Chun & Qigong', date, ...fields].join('\n\n');
+  const url = URL.createObjectURL(new Blob([note], {type: 'text/plain;charset=utf-8'}));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'house-of-life-practice-note.txt';
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  document.querySelector('#status').textContent = 'Practice note sent to your downloads.';
+});
+</script>
+</body>
+</html>
