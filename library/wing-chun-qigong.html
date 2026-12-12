@@ -45,12 +45,26 @@ button{border:1px solid #817d70;background:#fffcf4;border-radius:4px;padding:.4r
 <section>
 <h2>Use PAC+ with AI</h2>
 <p>The installation guide puts the definition and two links in its first screenshots. Share both source articles with an AI that can read them. Ask “What is PAC+?” to check its understanding, then explicitly ask it to follow PAC+ for your practice question. Verify that it identifies both articles, describes the three functional pillars and treats its suggestions as hypotheses you can check. The example also asks for equal-peer analysis grounded in biomechanics, physiology and readiness.</p>
+<div id="pac">
+<h3>Ask the on-device AI</h3>
+<p>Run the two checks in order, then ask a practice question. Each answer uses both PAC+ frameworks.</p>
+<button type="button" id="pac-explain">1. What is PAC+?</button>
+<button type="button" id="pac-confirm" disabled>2. Strictly follow PAC+</button>
+<form id="pac-question">
+<label>Practice question<textarea name="question" rows="3" maxlength="1800" required></textarea></label>
+<button type="submit" id="pac-send" disabled>Ask PAC+</button>
+</form>
+<p id="pac-status" role="status"></p>
+<section id="pac-results" aria-label="PAC+ responses"></section>
+</div>
+<details><summary>Use another AI</summary>
 <label for="prompt">Copyable practice prompt</label>
 <textarea id="prompt" rows="9" readonly>Use PAC+ for an educational review of my Wing Chun or qigong practice. Read both source articles:
 https://wingchun2017.wordpress.com/2026/11/30/ai-wing-chun-pac-when-ai-moves-beyond-reading-wing-chun-to-understanding-it/
 https://wingchun2017.wordpress.com/2026/12/11/universal-pac-health-movement-recovery-framework/
 
 First explain PAC+ and its three functional pillars. Then follow their principles for my question. Identify which observations support your analysis, what remains a working hypothesis, and one low-load change I can compare. Use my baseline and joint comfort when discussing readiness. Leave individualized exercise and nutrition targets to my clinician.</textarea>
+</details>
 <p><a href="https://wingchun2017.wordpress.com/2026/12/12/pac-installation-guide/">Author’s installation sequence and verification screenshots</a></p>
 </section>
 <section>
@@ -67,6 +81,56 @@ First explain PAC+ and its three functional pillars. Then follow their principle
 </section>
 </main>
 <script>
+const pacToken = '__PAC_TOKEN__';
+const pacExplain = document.querySelector('#pac-explain');
+const pacConfirm = document.querySelector('#pac-confirm');
+const pacSend = document.querySelector('#pac-send');
+const pacStatus = document.querySelector('#pac-status');
+const pacForm = document.querySelector('#pac-question');
+let pacStage = 0;
+
+async function askPAC(step, title, question = '') {
+  pacExplain.disabled = pacConfirm.disabled = pacSend.disabled = true;
+  pacStatus.textContent = 'Waiting for the local model…';
+  try {
+    const response = await fetch('/pac-ask', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json', 'X-Guide-Token': pacToken},
+      body: JSON.stringify({step, question}),
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || 'The local model could not answer.');
+    const heading = document.createElement('h4');
+    heading.textContent = title;
+    const answer = document.createElement('p');
+    answer.style.whiteSpace = 'pre-wrap';
+    answer.textContent = result.answer;
+    document.querySelector('#pac-results').prepend(heading, answer);
+    if (step < 2) pacStage = step + 1;
+    pacStatus.textContent = step === 0
+      ? 'Check that the answer identifies both frameworks, then confirm.'
+      : step === 1 ? 'Review the confirmation before asking a question.' : 'Answer ready.';
+  } catch (error) {
+    pacStatus.textContent = error.message;
+  } finally {
+    pacExplain.disabled = false;
+    pacConfirm.disabled = pacStage < 1;
+    pacSend.disabled = pacStage < 2;
+  }
+}
+
+if (pacToken.startsWith('__')) {
+  pacExplain.disabled = true;
+  pacStatus.textContent = 'Open this section from the running House of Life app to use the local model.';
+}
+pacExplain.onclick = () => askPAC(0, 'What is PAC+?');
+pacConfirm.onclick = () => askPAC(1, 'Strictly follow PAC+');
+pacForm.onsubmit = event => {
+  event.preventDefault();
+  const question = new FormData(pacForm).get('question').trim();
+  if (pacStage === 2 && question) askPAC(2, question, question);
+};
+
 const form = document.querySelector('#note');
 form.addEventListener('submit', event => {
   event.preventDefault();
