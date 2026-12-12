@@ -288,6 +288,73 @@ def answer(q,mode,hist,focus=None,lesson_id=None,session=None):
             error='From the guide’s reviewed practice notes.'
     sources=[{k:r[k] for k in ('id','title','kind','body','url','extra','local')} for r in refs]
     return {'answer':message,'sources':sources,'notice':error}
+PAC_SOURCES = (
+    ('AI Wing Chun PAC v1–v3',
+     'https://wingchun2017.wordpress.com/2026/11/30/ai-wing-chun-pac-when-ai-moves-beyond-reading-wing-chun-to-understanding-it/'),
+    ('Universal PAC Health, Movement & Recovery Framework',
+     'https://wingchun2017.wordpress.com/2026/12/11/universal-pac-health-movement-recovery-framework/'),
+)
+PAC_REFERENCE = """PAC+ combines both of Hendrik Santo's frameworks below.
+
+[1] AI Wing Chun PAC. Use historical documents and corroboration before making lineage
+claims. Treat the practitioner as an equal peer. Qi concerns aerobic capacity, with
+Zone 2 and VO₂max as indicators. Shen concerns autonomic regulation, with HRV, resting
+heart rate and sleep as indicators. Shi concerns body mechanics, including alignment,
+mobility, balance, coordination and momentum. These measures are functional
+correspondences, and each term has a broader traditional meaning. V2 adds analysis
+of stance, coordination, continuous breathing and movement under effort. V3 builds
+rest and aerobic capacity before higher effort, adjusts load when readiness drops
+relative to baseline, and moves gradually from exertion through light activity to rest.
+
+[2] Universal PAC Health, Movement & Recovery Framework. Prioritize performance,
+preservation and lifelong living. Check sleep, energy and any already-tracked baseline
+metrics. Scale back when readiness is low. Calibrate alignment with gentle mobility
+and natural lower-rib and abdominal breathing without holding the breath. At an
+appropriate workload, use conversational aerobic exercise followed by an active
+cool-down and quiet rest. Track tolerance, food and fluid observations as relevant.
+Use 30-day trends and questions when collaborating with a clinician. Individual
+exercise limits, nutrition and hydration targets belong with the healthcare team.
+
+For this practice section, analyze solo Wing Chun movement, qigong, breathing and
+recovery. Identify observation, working hypothesis and a low-load way to compare it.
+Use joint comfort, breathing recovery and trends in readiness as observational
+feedback. Avoid prescribing biometric thresholds, diagnosis or tactics for injuring
+people. Cite [1] and [2] when drawing on their respective frameworks. Explain
+missing information and avoid inventing measurements or source claims.
+"""
+PAC_SETUP = (
+    'What is PAC+? Identify both source frameworks, explain Qi, Shen and Shi, '
+    'and explain how the practitioner verifies a working hypothesis.',
+    'Strictly follow PAC+ for this practice conversation. Confirm both frameworks '
+    'are your analytical baseline and explain how you will apply equal-peer review '
+    'and treat suggestions as working hypotheses.',
+)
+
+def pac_answer(step, question):
+    with MODEL_LOCK:
+        engine()
+        messages = [
+            {'role': 'system', 'content': PAC_REFERENCE},
+            {'role': 'user', 'content': PAC_SETUP[0]},
+        ]
+        if step > 0:
+            messages.append({'role': 'user', 'content': PAC_SETUP[1]})
+        if step == 2:
+            messages.append({'role': 'user', 'content': question})
+        payload = json.dumps({
+            'model': 'local', 'messages': messages, 'max_tokens': 600,
+            'temperature': 0.2, 'chat_template_kwargs': {'enable_thinking': False},
+        }).encode()
+        req = request.Request(
+            f'http://127.0.0.1:{ENGINE_PORT}/v1/chat/completions', data=payload,
+            headers={'Content-Type': 'application/json', 'Authorization': 'Bearer ' + MODEL_KEY},
+        )
+        with request.urlopen(req, timeout=180) as response:
+            message = json.load(response)['choices'][0]['message']['content'].strip()
+        if not message:
+            raise ValueError('Empty PAC+ response.')
+    return {'answer': message, 'sources': PAC_SOURCES}
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,*args):pass
     def send(self,code,data,ctype):
@@ -303,6 +370,10 @@ class Handler(BaseHTTPRequestHandler):
         if u.path=='/status':return self.json(200,{'app':'house-of-life','root':str(ROOT)})
         if u.path=='/':
             return self.send(200,(ROOT/'app/index.html').read_text().replace('__TOKEN__',TOKEN).replace('__ROADMAP_DATA__',json.dumps(ROADMAP)).replace('__COMPARISON_DATA__',json.dumps({k:c['Question'] for k,c in CASES.items()})).encode(),'text/html; charset=utf-8')
+        if u.path == '/library/wing-chun-qigong.html':
+            page = (ROOT / 'library/wing-chun-qigong.html').read_text(encoding='utf-8')
+            return self.send(200, page.replace('__PAC_TOKEN__', TOKEN).encode('utf-8'),
+                             'text/html; charset=utf-8')
         if u.path=='/initiation.js':
             return self.send(200,(ROOT/'app/initiation.js').read_bytes(),'application/javascript; charset=utf-8')
         if u.path=='/chamber-data':return self.json(200,room_data())
@@ -329,7 +400,32 @@ class Handler(BaseHTTPRequestHandler):
             except (BrokenPipeError,ConnectionResetError):pass
             return
         self.json(404,{})
+    def do_pac_post(self):
+        if not self.allowed_host() or self.headers.get('X-Guide-Token') != TOKEN:
+            return self.json(403, {'error': 'Open the practice section from the local guide.'})
+        try:
+            length = int(self.headers.get('Content-Length', 0))
+            if not 1 <= length <= 12000:
+                raise ValueError
+            body = json.loads(self.rfile.read(length))
+            step = body['step']
+            question = body.get('question', '').strip()
+            if type(step) is not int or step not in (0, 1, 2):
+                raise ValueError
+            if step == 2 and not 1 <= len(question) <= 1800:
+                raise ValueError
+        except (ValueError, KeyError, TypeError, AttributeError):
+            return self.json(400, {'error': 'Choose a setup step or enter a shorter question.'})
+        try:
+            result = pac_answer(step, question)
+        except (OSError, RuntimeError, ValueError, KeyError, IndexError, TypeError, AttributeError,
+                http.client.HTTPException):
+            return self.json(503, {'error': 'The local model could not answer. Check the model installation and try again.'})
+        return self.json(200, result)
+
     def do_POST(self):
+        if self.path == '/pac-ask':
+            return self.do_pac_post()
         if self.path!='/ask' or not self.allowed_host() or self.headers.get('X-Guide-Token')!=TOKEN:return self.json(403,{})
         try:
             n=int(self.headers.get('Content-Length',0))
