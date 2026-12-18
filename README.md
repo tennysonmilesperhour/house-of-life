@@ -4,6 +4,7 @@
 
 - [Egyptian practice and research](library/receiver-lab.html) contains the temple installations, studio and ritual research.
 - [Wing Chun & Qigong](library/wing-chun-qigong.html) contains the PAC+ movement and recovery framework, an AI practice prompt and a session worksheet.
+- [Mikey’s Life Guide](library/life-guide.html) covers Michael D. Ferguson’s 2025 guide and the [seven-day Meal Plan for Life](library/life-guide.html#meals) from 2024, with PDF page references and differences between the books.
 
 **[Enter the Receiver Lab](http://127.0.0.1:18765/library/receiver-lab.html).** Work from Tyler Engle’s literal receiver hypothesis. Start with an intact light-selected address at Dendera and an addressed shrine at Mendes. Use the operator’s log to preserve the first report, interpretation, and later check separately. Edfu is the next prototype. This is a reconstruction track alongside the Keeper’s six workings. [Third Eye Drops interview](https://www.youtube.com/watch?v=LBlrOxqRzoc) · [Timestamped source trail](notes/third-eye-drops-sacred-machines.md) · [Lab source](library/receiver-lab.html)
 
